@@ -1,0 +1,1 @@
+List of available packages. This page is mined to populate `cpm-search(1)`.
