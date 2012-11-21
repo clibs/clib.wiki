@@ -1,1 +1,2 @@
-Welcome to the cpm wiki!
+
+  - [[Packages]] - list of available packages
