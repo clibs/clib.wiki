@@ -1,1 +1,10 @@
 List of available packages. This page is mined to populate `cpm-search(1)`.
+
+ - [visionmedia/hash.c](https://github.com/visionmedia/hash.c) — hash library built on zhash
+ - [visionmedia/rgba.c](https://github.com/visionmedia/rgba.c) — rgba color string parser
+ - [visionmedia/unlikely.c](https://github.com/visionmedia/unlikely.c) — gcc branch prediction macros 
+ - [visionmedia/timestamp.c](https://github.com/visionmedia/timestamp.c) — millisecond resolution timestamps
+ - [visionmedia/commander.c](https://github.com/visionmedia/commander.c) — expressive argument parser 
+ - [visionmedia/ms.c](https://github.com/visionmedia/ms.c) — millisecond parser / formatter util
+ - [visionmedia/bytes.c](https://github.com/visionmedia/bytes.c) — byte-length parser / formatter util
+ - [visionmedia/term.c](https://github.com/visionmedia/term.c) — terminal utilities
