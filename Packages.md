@@ -10,6 +10,7 @@ List of available packages. This page is mined to populate `cpm-search(1)`.
  - [visionmedia/ms.c](https://github.com/visionmedia/ms.c) — millisecond parser / formatter util
  - [visionmedia/bytes.c](https://github.com/visionmedia/bytes.c) — byte-length parser / formatter util
  - [visionmedia/term.c](https://github.com/visionmedia/term.c) — terminal utilities
+ - [visionmedia/buffer.c](https://github.com/visionmedia/buffer.c) — tiny c-string library
 
 ## Executables
 
