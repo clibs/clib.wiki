@@ -12,6 +12,7 @@ List of available packages. This page is mined to populate `cpm-search(1)`.
  - [visionmedia/term.c](https://github.com/visionmedia/term.c) — terminal utilities
  - [visionmedia/buffer.c](https://github.com/visionmedia/buffer.c) — tiny c-string library
  - [nami-doc/trim.c](https://github.com/Nami-Doc/trim.c) - trim a string, in place
+ - [nami-doc/strlen.c](https://github.com/Nami-Doc/strlen.c) - get a string's length
 
 ## Executables
 
