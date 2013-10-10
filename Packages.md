@@ -1,4 +1,4 @@
-List of available packages. This page is mined to populate `cpm-search(1)`.
+List of available packages. This page is mined to populate `clib-search(1)`.
 
 ## Utilities
 
