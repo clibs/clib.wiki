@@ -13,6 +13,10 @@ List of available packages. This page is mined to populate `cpm-search(1)`.
  - [visionmedia/buffer.c](https://github.com/visionmedia/buffer.c) — tiny c-string library
  - [nami-doc/trim.c](https://github.com/Nami-Doc/trim.c) - trim a string, in place
  - [nami-doc/strlen.c](https://github.com/Nami-Doc/strlen.c) - get a string's length
+ - [jwerle/url.h](https://github.com/jwerle/url.h) - Parse URLs in C much like Node's url module.
+ - [jwerle/progress.h](https://github.com/jwerle/progress.h) - Progress display lib for c
+ - [jwerle/fs.h](https://github.com/jwerle/progress.h) - File system API much like Node's fs module
+ - [jwerle/path.h](https://github.com/jwerle/path.h) - Split a delimited path string into a char array like the $PATH variable
 
 ## Executables
 
