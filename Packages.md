@@ -2,15 +2,15 @@ List of available packages. This page is mined to populate `cpm-search(1)`.
 
 ## Utilities
 
- - [visionmedia/hash.c](https://github.com/visionmedia/hash.c) — hash library built on zhash
- - [visionmedia/rgba.c](https://github.com/visionmedia/rgba.c) — rgba color string parser
- - [visionmedia/unlikely.c](https://github.com/visionmedia/unlikely.c) — gcc branch prediction macros 
- - [visionmedia/timestamp.c](https://github.com/visionmedia/timestamp.c) — millisecond resolution timestamps
- - [visionmedia/commander.c](https://github.com/visionmedia/commander.c) — expressive argument parser 
- - [visionmedia/ms.c](https://github.com/visionmedia/ms.c) — millisecond parser / formatter util
- - [visionmedia/bytes.c](https://github.com/visionmedia/bytes.c) — byte-length parser / formatter util
- - [visionmedia/term.c](https://github.com/visionmedia/term.c) — terminal utilities
- - [visionmedia/buffer.c](https://github.com/visionmedia/buffer.c) — tiny c-string library
+ - [clibs/hash](https://github.com/visionmedia/hash.c) — hash library built on zhash
+ - [clibs/rgba](https://github.com/visionmedia/rgba.c) — rgba color string parser
+ - [clibs/unlikely](https://github.com/visionmedia/unlikely.c) — gcc branch prediction macros 
+ - [clibs/timestamp](https://github.com/visionmedia/timestamp.c) — millisecond resolution timestamps
+ - [clibs/commander](https://github.com/visionmedia/commander.c) — expressive argument parser 
+ - [clibs/ms](https://github.com/visionmedia/ms.c) — millisecond parser / formatter util
+ - [clibs/bytes](https://github.com/visionmedia/bytes.c) — byte-length parser / formatter util
+ - [clibs/term](https://github.com/visionmedia/term.c) — terminal utilities
+ - [clibs/buffer](https://github.com/visionmedia/buffer.c) — tiny c-string library
  - [nami-doc/trim.c](https://github.com/Nami-Doc/trim.c) - trim a string, in place
  - [nami-doc/strlen.c](https://github.com/Nami-Doc/strlen.c) - get a string's length
  - [jwerle/url.h](https://github.com/jwerle/url.h) - Parse URLs in C much like Node's url module.
