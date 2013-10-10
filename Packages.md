@@ -17,6 +17,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/progress.h](https://github.com/jwerle/progress.h) - Progress display lib for c
  - [jwerle/fs.h](https://github.com/jwerle/progress.h) - File system API much like Node's fs module
  - [jwerle/path.h](https://github.com/jwerle/path.h) - Split a delimited path string into a char array like the $PATH variable
+ - [stephenmathieson/trim.c](https://github.com/stephenmathieson/trim.c) - string trim with `left` and `right` support
+ - [stpehenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
 
 ## Executables
 
