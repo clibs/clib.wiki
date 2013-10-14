@@ -18,6 +18,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/fs.h](https://github.com/jwerle/progress.h) - File system API much like Node's fs module
  - [jwerle/repl.h](https://github.com/jwerle/repl.h) - Create a repl with eval/print/error hooks with given stdin, stdout, and stderr streams
  - [jwerle/path.h](https://github.com/jwerle/path.h) - Split a delimited path string into a char array like the $PATH variable
+ - [jwerle/throw.h](https://github.com/jwerle/throw.h) - Create and throw errors easily
  - [stephenmathieson/trim.c](https://github.com/stephenmathieson/trim.c) - string trim with `left` and `right` support
  - [stpehenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
 
@@ -27,3 +28,4 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [visionmedia/every](https://github.com/visionmedia/every) — simple crontab alternative
  - [visionmedia/mon](https://github.com/visionmedia/mon) — simple process monitoring
  - [visionmedia/histo](https://github.com/visionmedia/histo/issues/2) — display histograms from static or streaming input
+ - [jwerle/sphia](https://github.com/jwerle/sphia) - Command line utility for operations on a sophia database
