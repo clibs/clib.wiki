@@ -21,6 +21,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/throw.h](https://github.com/jwerle/throw.h) - Create and throw errors easily
  - [stephenmathieson/trim.c](https://github.com/stephenmathieson/trim.c) - string trim with `left` and `right` support
  - [stpehenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
+ - [thlorenz/gumbo-parser.c](https://github.com/thlorenz/gumbo-parser.c) - HTML5 parser
 
 ## Executables
 
