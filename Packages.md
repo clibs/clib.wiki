@@ -20,8 +20,10 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/strsplit.h](https://github.com/jwerle/strsplit.h) - Split a string into a char array by a given delimiter
  - [jwerle/throw.h](https://github.com/jwerle/throw.h) - Create and throw errors easily
  - [stephenmathieson/trim.c](https://github.com/stephenmathieson/trim.c) - string trim with `left` and `right` support
- - [stpehenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
+ - [stephenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
  - [thlorenz/gumbo-parser.c](https://github.com/thlorenz/gumbo-parser.c) - HTML5 parser
+ - [stephenmathieson/path-normalize.c](https://github.com/stephenmathieson/path-normalize.c) - normalize a path
+ - [stephenmathieson/str-copy.c](https://github.com/stephenmathieson/str-copy.c) - drop-in replacement for `strdup` with a less stupid name
 
 ## Executables
 
