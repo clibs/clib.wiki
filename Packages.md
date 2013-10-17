@@ -19,6 +19,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/repl.h](https://github.com/jwerle/repl.h) - Create a repl with eval/print/error hooks with given stdin, stdout, and stderr streams
  - [jwerle/strsplit.h](https://github.com/jwerle/strsplit.h) - Split a string into a char array by a given delimiter
  - [jwerle/throw.h](https://github.com/jwerle/throw.h) - Create and throw errors easily
+ - [jwerle/getch.h](https://github.com/jwerle/getch.h) - getch() implementation
  - [stephenmathieson/trim.c](https://github.com/stephenmathieson/trim.c) - string trim with `left` and `right` support
  - [stephenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
  - [thlorenz/gumbo-parser.c](https://github.com/thlorenz/gumbo-parser.c) - HTML5 parser
