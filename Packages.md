@@ -15,7 +15,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [nami-doc/strlen.c](https://github.com/Nami-Doc/strlen.c) - get a string's length
  - [jwerle/url.h](https://github.com/jwerle/url.h) - Parse URLs in C much like Node's url module.
  - [jwerle/progress.h](https://github.com/jwerle/progress.h) - Progress display lib for c
- - [jwerle/fs.h](https://github.com/jwerle/progress.h) - File system API much like Node's fs module
+ - [jwerle/fs.h](https://github.com/jwerle/fs.h) - File system API much like Node's fs module
  - [jwerle/repl.h](https://github.com/jwerle/repl.h) - Create a repl with eval/print/error hooks with given stdin, stdout, and stderr streams
  - [jwerle/strsplit.h](https://github.com/jwerle/strsplit.h) - Split a string into a char array by a given delimiter
  - [jwerle/throw.h](https://github.com/jwerle/throw.h) - Create and throw errors easily
