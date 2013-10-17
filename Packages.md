@@ -24,6 +24,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [thlorenz/gumbo-parser.c](https://github.com/thlorenz/gumbo-parser.c) - HTML5 parser
  - [stephenmathieson/path-normalize.c](https://github.com/stephenmathieson/path-normalize.c) - normalize a path
  - [stephenmathieson/str-copy.c](https://github.com/stephenmathieson/str-copy.c) - drop-in replacement for `strdup` with a less stupid name
+ - [stephenmathieson/path-join.c](https://github.com/stephenmathieson/path-join.c) - join a path
 
 ## Executables
 
