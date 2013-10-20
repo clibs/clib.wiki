@@ -11,6 +11,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/bytes](https://github.com/visionmedia/bytes.c) — byte-length parser / formatter util
  - [clibs/term](https://github.com/visionmedia/term.c) — terminal utilities
  - [clibs/buffer](https://github.com/visionmedia/buffer.c) — tiny c-string library
+ - [deepak1556/bench.h](https://github.com/deepak1556/bench.h) - get wall and cpu time for benchmarking
  - [nami-doc/trim.c](https://github.com/Nami-Doc/trim.c) - trim a string, in place
  - [nami-doc/strlen.c](https://github.com/Nami-Doc/strlen.c) - get a string's length
  - [jwerle/url.h](https://github.com/jwerle/url.h) - Parse URLs in C much like Node's url module.
@@ -27,6 +28,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/path-normalize.c](https://github.com/stephenmathieson/path-normalize.c) - normalize a path
  - [stephenmathieson/str-copy.c](https://github.com/stephenmathieson/str-copy.c) - drop-in replacement for `strdup` with a less stupid name
  - [stephenmathieson/path-join.c](https://github.com/stephenmathieson/path-join.c) - join a path
+ 
 
 ## Executables
 
