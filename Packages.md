@@ -2,15 +2,16 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 
 ## Utilities
 
- - [clibs/hash](https://github.com/visionmedia/hash.c) — hash library built on zhash
- - [clibs/rgba](https://github.com/visionmedia/rgba.c) — rgba color string parser
- - [clibs/unlikely](https://github.com/visionmedia/unlikely.c) — gcc branch prediction macros 
- - [clibs/timestamp](https://github.com/visionmedia/timestamp.c) — millisecond resolution timestamps
- - [clibs/commander](https://github.com/visionmedia/commander.c) — expressive argument parser 
- - [clibs/ms](https://github.com/visionmedia/ms.c) — millisecond parser / formatter util
- - [clibs/bytes](https://github.com/visionmedia/bytes.c) — byte-length parser / formatter util
- - [clibs/term](https://github.com/visionmedia/term.c) — terminal utilities
- - [clibs/buffer](https://github.com/visionmedia/buffer.c) — tiny c-string library
+ - [clibs/hash](https://github.com/clibs/hash) — hash library built on zhash
+ - [clibs/rgba](https://github.com/clibs/rgba) — rgba color string parser
+ - [clibs/unlikely](https://github.com/clibs/unlikely) — gcc branch prediction macros 
+ - [clibs/timestamp](https://github.com/clibs/timestamp) — millisecond resolution timestamps
+ - [clibs/commander](https://github.com/clibs/commander) — expressive argument parser 
+ - [clibs/ms](https://github.com/clibs/ms) — millisecond parser / formatter util
+ - [clibs/bytes](https://github.com/clibs/bytes) — byte-length parser / formatter util
+ - [clibs/term](https://github.com/clibs/term) — terminal utilities
+ - [clibs/buffer](https://github.com/clibs/buffer) — tiny c-string library
+ - [clibs/list](https://github.com/clibs/list) — simple doubly linked list
  - [deepak1556/bench.h](https://github.com/deepak1556/bench.h) - get wall and cpu time for benchmarking
  - [nami-doc/trim.c](https://github.com/Nami-Doc/trim.c) - trim a string, in place
  - [nami-doc/strlen.c](https://github.com/Nami-Doc/strlen.c) - get a string's length
