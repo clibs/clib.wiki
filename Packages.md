@@ -12,7 +12,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/term](https://github.com/clibs/term) — terminal utilities
  - [clibs/buffer](https://github.com/clibs/buffer) — tiny c-string library
  - [clibs/list](https://github.com/clibs/list) — simple doubly linked list
- - [deepak1556/bench.h](https://github.com/deepak1556/bench.h) - get wall and cpu time for benchmarking
+ - [clibs/bench.h](https://github.com/clibs/bench.h) - get wall and cpu time for benchmarking
  - [nami-doc/trim.c](https://github.com/Nami-Doc/trim.c) - trim a string, in place
  - [nami-doc/strlen.c](https://github.com/Nami-Doc/strlen.c) - get a string's length
  - [jwerle/url.h](https://github.com/jwerle/url.h) - Parse URLs in C much like Node's url module.
