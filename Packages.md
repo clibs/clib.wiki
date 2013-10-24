@@ -30,6 +30,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/str-copy.c](https://github.com/stephenmathieson/str-copy.c) - drop-in replacement for `strdup` with a less stupid name
  - [stephenmathieson/path-join.c](https://github.com/stephenmathieson/path-join.c) - join a path
  - [stephenmathieson/str-replace.c](https://github.com/stephenmathieson/str-replace.c) - string replacement
+ - [thlorenz/tap.c](https://github.com/thlorenz/tap.c) - tap test runner
 
 ## Executables
 
