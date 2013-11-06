@@ -32,6 +32,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/path-join.c](https://github.com/stephenmathieson/path-join.c) - join a path
  - [stephenmathieson/str-replace.c](https://github.com/stephenmathieson/str-replace.c) - string replacement
  - [thlorenz/tap.c](https://github.com/thlorenz/tap.c) - tap test runner
+ - [stephenmathieson/assertion-macros.h](https://github.com/stephenmathieson/assertion-macros.h) - simple assertion macros (assert_equal, assert_str_equal, etc.)
+
 
 ## Executables
 
