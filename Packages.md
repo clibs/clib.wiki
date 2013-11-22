@@ -1,6 +1,6 @@
 List of available packages. This page is mined to populate `clib-search(1)`.
 
-## Utilities
+## Utilitiesasdf
 
  - [clibs/hash](https://github.com/clibs/hash) — hash library built on zhash
  - [clibs/rgba](https://github.com/clibs/rgba) — rgba color string parser
