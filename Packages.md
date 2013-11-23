@@ -33,7 +33,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/str-replace.c](https://github.com/stephenmathieson/str-replace.c) - string replacement
  - [thlorenz/tap.c](https://github.com/thlorenz/tap.c) - tap test runner
  - [stephenmathieson/assertion-macros.h](https://github.com/stephenmathieson/assertion-macros.h) - simple assertion macros (assert_equal, assert_str_equal, etc.)
-
+ - [sciascid/tree](https://github.com/sciascid/tree) - convenient wrapper around BSD sys/tree.h.
 
 ## Executables
 
