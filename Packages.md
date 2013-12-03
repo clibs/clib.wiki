@@ -24,15 +24,25 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/getch.h](https://github.com/jwerle/getch.h) - getch() implementation
  - [jwerle/usleep.h](https://github.com/jwerle/usleep.h) - usleep implementation using poll() or select()
  - [jwerle/async.h](https://github.com/jwerle/async.h) - Asynchronous goodies built on libuv
- - [stephenmathieson/trim.c](https://github.com/stephenmathieson/trim.c) - string trim with `left` and `right` support
- - [stephenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
  - [thlorenz/gumbo-parser.c](https://github.com/thlorenz/gumbo-parser.c) - HTML5 parser
- - [stephenmathieson/path-normalize.c](https://github.com/stephenmathieson/path-normalize.c) - normalize a path
- - [stephenmathieson/str-copy.c](https://github.com/stephenmathieson/str-copy.c) - drop-in replacement for `strdup` with a less stupid name
- - [stephenmathieson/path-join.c](https://github.com/stephenmathieson/path-join.c) - join a path
- - [stephenmathieson/str-replace.c](https://github.com/stephenmathieson/str-replace.c) - string replacement
- - [thlorenz/tap.c](https://github.com/thlorenz/tap.c) - tap test runner
  - [stephenmathieson/assertion-macros.h](https://github.com/stephenmathieson/assertion-macros.h) - simple assertion macros (assert_equal, assert_str_equal, etc.)
+ - [stephenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
+ - [stephenmathieson/describe.h](https://github.com/stephenmathieson/describe.h) - Simple BDD testing utility
+ - [stephenmathieson/is-email.c](https://github.com/stephenmathieson/is-email.c) - Loosely validate an email address
+ - [stephenmathieson/mkdirp.c](https://github.com/stephenmathieson/mkdirp.c) - mkdir -p
+ - [stephenmathieson/occurrences.c](https://github.com/stephenmathieson/occurrences.c) - Count occurrences in a string
+ - [stephenmathieson/path-join.c](https://github.com/stephenmathieson/path-join.c) - join a path
+ - [stephenmathieson/path-normalize.c](https://github.com/stephenmathieson/path-normalize.c) - normalize a path
+ - [stephenmathieson/rimraf.c](https://github.com/stephenmathieson/rimraf.c) - rm -rf
+ - [stephenmathieson/rot13.c](https://github.com/stephenmathieson/rot13.c) - Simple ROT13
+ - [stephenmathieson/str-copy.c](https://github.com/stephenmathieson/str-copy.c) - drop-in replacement for `strdup` with a less stupid name
+ - [stephenmathieson/str-ends-with.c](https://github.com/stephenmathieson/str-ends-with.c) - Check if a string ends with another string
+ - [stephenmathieson/str-flatten.c](https://github.com/stephenmathieson/str-flatten.c) - Flatten a char array
+ - [stephenmathieson/str-replace.c](https://github.com/stephenmathieson/str-replace.c) - string replacement
+ - [stephenmathieson/str-starts-with.c](https://github.com/stephenmathieson/str-starts-with.c) - Check if a string starts with another string
+ - [stephenmathieson/substr.c](https://github.com/stephenmathieson/substr.c) - Get a substring of a string
+ - [stephenmathieson/trim.c](https://github.com/stephenmathieson/trim.c) - string trim with `left` and `right` support
+ - [thlorenz/tap.c](https://github.com/thlorenz/tap.c) - tap test runner
  - [sciascid/tree](https://github.com/sciascid/tree) - convenient wrapper around BSD sys/tree.h.
 
 ## Executables
