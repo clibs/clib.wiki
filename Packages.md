@@ -50,6 +50,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [visionmedia/watch](https://github.com/visionmedia/watch) — periodically execute commands
  - [visionmedia/every](https://github.com/visionmedia/every) — simple crontab alternative
  - [visionmedia/mon](https://github.com/visionmedia/mon) — simple process monitoring
- - [visionmedia/histo](https://github.com/visionmedia/histo/issues/2) — display histograms from static or streaming input
+ - [visionmedia/histo](https://github.com/visionmedia/histo) — display histograms from static or streaming input
  - [sphia/sphia](https://github.com/sphia/sphia) - Command line utility for operations on a sophia database
  - [stephenmathieson/tabs-to-spaces](https://github.com/stephenmathieson/tabs-to-spaces) - convert tabs to spaces in files
