@@ -44,6 +44,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/trim.c](https://github.com/stephenmathieson/trim.c) - string trim with `left` and `right` support
  - [thlorenz/tap.c](https://github.com/thlorenz/tap.c) - tap test runner
  - [sciascid/tree](https://github.com/sciascid/tree) - convenient wrapper around BSD sys/tree.h.
+ - [hkjels/slug.c](https://github.com/hkjels/slug.c) - Create slug from a given string.
 
 ## Executables
 
