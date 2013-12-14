@@ -24,6 +24,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/getch.h](https://github.com/jwerle/getch.h) - getch() implementation
  - [jwerle/usleep.h](https://github.com/jwerle/usleep.h) - usleep implementation using poll() or select()
  - [jwerle/async.h](https://github.com/jwerle/async.h) - Asynchronous goodies built on libuv
+ - [jwerle/libutf8](https://github.com/jwerle/libutf8) - A whatwg compliant UTF8 encoding and decoding library
  - [thlorenz/gumbo-parser.c](https://github.com/thlorenz/gumbo-parser.c) - HTML5 parser
  - [stephenmathieson/assertion-macros.h](https://github.com/stephenmathieson/assertion-macros.h) - simple assertion macros (assert_equal, assert_str_equal, etc.)
  - [stephenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
