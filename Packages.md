@@ -27,7 +27,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/usleep.h](https://github.com/jwerle/usleep.h) - usleep implementation using poll() or select()
  - [jwerle/async.h](https://github.com/jwerle/async.h) - Asynchronous goodies built on libuv
  - [jwerle/libutf8](https://github.com/jwerle/libutf8) - A whatwg compliant UTF8 encoding and decoding library
- - [thlorenz/gumbo-parser.c](https://github.com/thlorenz/gumbo-parser.c) - HTML5 parser
  - [stephenmathieson/assertion-macros.h](https://github.com/stephenmathieson/assertion-macros.h) - simple assertion macros (assert_equal, assert_str_equal, etc.)
  - [stephenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
  - [stephenmathieson/describe.h](https://github.com/stephenmathieson/describe.h) - Simple BDD testing utility
@@ -45,10 +44,12 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/str-starts-with.c](https://github.com/stephenmathieson/str-starts-with.c) - Check if a string starts with another string
  - [stephenmathieson/substr.c](https://github.com/stephenmathieson/substr.c) - Get a substring of a string
  - [stephenmathieson/trim.c](https://github.com/stephenmathieson/trim.c) - string trim with `left` and `right` support
+ - [thlorenz/gumbo-parser.c](https://github.com/thlorenz/gumbo-parser.c) - HTML5 parser
+ - [thlorenz/log.h](https://github.com/thlorenz/log.h) - Minimal yet colorful logging lib.
  - [thlorenz/tap.c](https://github.com/thlorenz/tap.c) - tap test runner
  - [sciascid/tree](https://github.com/sciascid/tree) - convenient wrapper around BSD sys/tree.h.
  - [hkjels/slug.c](https://github.com/hkjels/slug.c) - Create slug from a given string.
- - [thlorenz/log.h](https://github.com/thlorenz/log.h) - Minimal yet colorful logging lib.
+ 
 
 ## Executables
 
