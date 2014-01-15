@@ -48,6 +48,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [thlorenz/tap.c](https://github.com/thlorenz/tap.c) - tap test runner
  - [sciascid/tree](https://github.com/sciascid/tree) - convenient wrapper around BSD sys/tree.h.
  - [hkjels/slug.c](https://github.com/hkjels/slug.c) - Create slug from a given string.
+ - [thlorenz/log.h](https://github.com/thlorenz/log.h) - Minimal yet colorful logging lib.
 
 ## Executables
 
