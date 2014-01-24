@@ -27,6 +27,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/usleep.h](https://github.com/jwerle/usleep.h) - usleep implementation using poll() or select()
  - [jwerle/async.h](https://github.com/jwerle/async.h) - Asynchronous goodies built on libuv
  - [jwerle/libutf8](https://github.com/jwerle/libutf8) - A whatwg compliant UTF8 encoding and decoding library
+ - [jwerle/libok](https://github.com/jwerle/libok) - Super tiny tap output library
  - [stephenmathieson/assertion-macros.h](https://github.com/stephenmathieson/assertion-macros.h) - simple assertion macros (assert_equal, assert_str_equal, etc.)
  - [stephenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
  - [stephenmathieson/describe.h](https://github.com/stephenmathieson/describe.h) - Simple BDD testing utility
