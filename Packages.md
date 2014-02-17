@@ -47,8 +47,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/substr.c](https://github.com/stephenmathieson/substr.c) - Get a substring of a string
  - [stephenmathieson/trim.c](https://github.com/stephenmathieson/trim.c) - string trim with `left` and `right` support
  - [thlorenz/gumbo-parser.c](https://github.com/thlorenz/gumbo-parser.c) - HTML5 parser
- - [thlorenz/log.h](https://github.com/thlorenz/log.h) - Minimal yet colorful logging lib.
- - [thlorenz/ee.c](https://github.com/thlorenz/ee.c) - EventEmitter modeled after [nodejs event emitter](http://nodejs.org/api/events.html).
+ - [thlorenz/log.h](https://github.com/thlorenz/log.h) - Minimal yet colorful logging lib
+ - [thlorenz/ee.c](https://github.com/thlorenz/ee.c) - EventEmitter modeled after [nodejs event emitter](http://nodejs.org/api/events.html)
  - [thlorenz/sync-stream.c](https://github.com/thlorenz/sync-stream.c) - synchronous stream implementation 
  - [thlorenz/tap.c](https://github.com/thlorenz/tap.c) - tap test runner
  - [sciascid/tree](https://github.com/sciascid/tree) - convenient wrapper around BSD sys/tree.h.
