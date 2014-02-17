@@ -36,6 +36,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/occurrences.c](https://github.com/stephenmathieson/occurrences.c) - Count occurrences in a string
  - [stephenmathieson/path-join.c](https://github.com/stephenmathieson/path-join.c) - join a path
  - [stephenmathieson/path-normalize.c](https://github.com/stephenmathieson/path-normalize.c) - normalize a path
+ - [jb55/extname.c](https://github.com/jb55/extname.c) - get the extension of a file from a path
  - [stephenmathieson/rimraf.c](https://github.com/stephenmathieson/rimraf.c) - rm -rf
  - [stephenmathieson/rot13.c](https://github.com/stephenmathieson/rot13.c) - Simple ROT13
  - [stephenmathieson/str-copy.c](https://github.com/stephenmathieson/str-copy.c) - drop-in replacement for `strdup` with a less stupid name
