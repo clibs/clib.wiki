@@ -54,6 +54,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [sciascid/tree](https://github.com/sciascid/tree) - convenient wrapper around BSD sys/tree.h.
  - [hkjels/slug.c](https://github.com/hkjels/slug.c) - Create slug from a given string.
  - [clehner/chains](https://github.com/clehner/chains) - Markov chains
+ - [Constellation/console-colors.c](https://github.com/Constellation/console-colors.c) - Write formatted string to console with colors
  
 
 ## Executables
