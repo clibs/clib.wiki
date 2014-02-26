@@ -65,3 +65,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [visionmedia/histo](https://github.com/visionmedia/histo) — display histograms from static or streaming input
  - [sphia/sphia](https://github.com/sphia/sphia) - Command line utility for operations on a sophia database
  - [stephenmathieson/tabs-to-spaces](https://github.com/stephenmathieson/tabs-to-spaces) - convert tabs to spaces in files
+
+## Plugins
+
+ - [clibs/clib-uninstall](https://github.com/clibs/clib-uninstall) - plugin for uninstalling executables
