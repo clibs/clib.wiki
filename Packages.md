@@ -2,16 +2,16 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 
 ## Utilities
 
- - [clibs/hash](https://github.com/clibs/hash) — hash library built on zhash
- - [clibs/rgba](https://github.com/clibs/rgba) — rgba color string parser
- - [clibs/unlikely](https://github.com/clibs/unlikely) — gcc branch prediction macros 
- - [clibs/timestamp](https://github.com/clibs/timestamp) — millisecond resolution timestamps
- - [clibs/commander](https://github.com/clibs/commander) — expressive argument parser 
- - [clibs/ms](https://github.com/clibs/ms) — millisecond parser / formatter util
- - [clibs/bytes](https://github.com/clibs/bytes) — byte-length parser / formatter util
- - [clibs/term](https://github.com/clibs/term) — terminal utilities
- - [clibs/buffer](https://github.com/clibs/buffer) — tiny c-string library
- - [clibs/list](https://github.com/clibs/list) — simple doubly linked list
+ - [clibs/hash](https://github.com/clibs/hash) - hash library built on zhash
+ - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
+ - [clibs/unlikely](https://github.com/clibs/unlikely) - gcc branch prediction macros 
+ - [clibs/timestamp](https://github.com/clibs/timestamp) - millisecond resolution timestamps
+ - [clibs/commander](https://github.com/clibs/commander) - expressive argument parser 
+ - [clibs/ms](https://github.com/clibs/ms) - millisecond parser / formatter util
+ - [clibs/bytes](https://github.com/clibs/bytes) - byte-length parser / formatter util
+ - [clibs/term](https://github.com/clibs/term) - terminal utilities
+ - [clibs/buffer](https://github.com/clibs/buffer) - tiny c-string library
+ - [clibs/list](https://github.com/clibs/list) - simple doubly linked list
  - [clibs/bench.h](https://github.com/clibs/bench.h) - get wall and cpu time for benchmarking
  - [clibs/timer](https://github.com/clibs/timer) - timer with microsecond resolution
  - [clibs/inih](https://github.com/clibs/inih) - INI parser
@@ -59,10 +59,10 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 
 ## Executables
 
- - [visionmedia/watch](https://github.com/visionmedia/watch) — periodically execute commands
- - [visionmedia/every](https://github.com/visionmedia/every) — simple crontab alternative
- - [visionmedia/mon](https://github.com/visionmedia/mon) — simple process monitoring
- - [visionmedia/histo](https://github.com/visionmedia/histo) — display histograms from static or streaming input
+ - [visionmedia/watch](https://github.com/visionmedia/watch) - periodically execute commands
+ - [visionmedia/every](https://github.com/visionmedia/every) - simple crontab alternative
+ - [visionmedia/mon](https://github.com/visionmedia/mon) - simple process monitoring
+ - [visionmedia/histo](https://github.com/visionmedia/histo) - display histograms from static or streaming input
  - [sphia/sphia](https://github.com/sphia/sphia) - Command line utility for operations on a sophia database
  - [stephenmathieson/tabs-to-spaces](https://github.com/stephenmathieson/tabs-to-spaces) - convert tabs to spaces in files
 
