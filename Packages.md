@@ -56,7 +56,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clehner/chains](https://github.com/clehner/chains) - Markov chains
  - [Constellation/console-colors.c](https://github.com/Constellation/console-colors.c) - Write formatted string to console with colors
  - [dhobsd/vstring](https://github.com/dhobsd/vstring) - A simple string building API for C
- 
+ - [chrisdew/sds] [https://github.com/chrisdew/sds] - Antirez's Simple Dynamic String library
 
 ## Executables
 
