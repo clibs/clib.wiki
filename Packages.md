@@ -55,6 +55,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [hkjels/slug.c](https://github.com/hkjels/slug.c) - Create slug from a given string.
  - [clehner/chains](https://github.com/clehner/chains) - Markov chains
  - [Constellation/console-colors.c](https://github.com/Constellation/console-colors.c) - Write formatted string to console with colors
+- [dhobsd/vstring](https://github.com/dhobsd/vstring) - A simple string building API for C
  
 
 ## Executables
