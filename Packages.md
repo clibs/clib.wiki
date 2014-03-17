@@ -68,6 +68,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jb55/extname](https://github.com/jb55/extname) - get file extensions from arguments, see [jb55/extname.c](https://github.com/jb55/extname.c) for library
  - [sphia/sphia](https://github.com/sphia/sphia) - Command line utility for operations on a sophia database
  - [stephenmathieson/tabs-to-spaces](https://github.com/stephenmathieson/tabs-to-spaces) - convert tabs to spaces in files
+ - [stephenmathieson/sophia-repl](https://github.com/stephenmathieson/sophia-repl) - REPL for Sophia databases
 
 ## Plugins
 
