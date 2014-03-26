@@ -59,6 +59,10 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [chrisdew/sds](https://github.com/chrisdew/sds) - Antirez's Simple Dynamic Strings library
  - [stephenmathieson/emitter.c](https://github.com/stephenmathieson/emitter.c) - Tiny event emitter
 
+## Net
+
+ - [jb55/anet.c](https://github.com/jb55/anet.c) - Basic TCP socket stuff made a bit less boring
+
 ## Executables
 
  - [visionmedia/watch](https://github.com/visionmedia/watch) - periodically execute commands
