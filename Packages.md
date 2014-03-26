@@ -58,6 +58,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [dhobsd/vstring](https://github.com/dhobsd/vstring) - A simple string building API for C
  - [chrisdew/sds](https://github.com/chrisdew/sds) - Antirez's Simple Dynamic Strings library
  - [stephenmathieson/emitter.c](https://github.com/stephenmathieson/emitter.c) - Tiny event emitter
+ - [stephenmathieson/expand-braces.c](https://github.com/stephenmathieson/expand-braces.c) - Simple shell-like brace expansion
 
 ## Net
 
