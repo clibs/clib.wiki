@@ -59,6 +59,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [chrisdew/sds](https://github.com/chrisdew/sds) - Antirez's Simple Dynamic Strings library
  - [stephenmathieson/emitter.c](https://github.com/stephenmathieson/emitter.c) - Tiny event emitter
  - [stephenmathieson/expand-braces.c](https://github.com/stephenmathieson/expand-braces.c) - Simple shell-like brace expansion
+ - [michaelrhodes/path-basename.c](https://github.com/michaelrhodes/path-basename.c) - Find the last portion of a path. Similar to Node’s path.basename method.
 
 ## Net
 
