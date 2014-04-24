@@ -74,6 +74,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [visionmedia/mon](https://github.com/visionmedia/mon) - simple process monitoring
  - [visionmedia/histo](https://github.com/visionmedia/histo) - display histograms from static or streaming input
  - [jb55/extname](https://github.com/jb55/extname) - get file extensions from arguments, see [jb55/extname.c](https://github.com/jb55/extname.c) for library
+ - [jb55/samp](https://github.com/jb55/samp) - Sample input given some probability
  - [sphia/sphia](https://github.com/sphia/sphia) - Command line utility for operations on a sophia database
  - [stephenmathieson/tabs-to-spaces](https://github.com/stephenmathieson/tabs-to-spaces) - convert tabs to spaces in files
  - [stephenmathieson/sophia-repl](https://github.com/stephenmathieson/sophia-repl) - REPL for Sophia databases
