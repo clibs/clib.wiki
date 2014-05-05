@@ -30,6 +30,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/libok](https://github.com/jwerle/libok) - Super tiny tap output library
  - [jwerle/libbacon](https://github.com/jwerle/libbacon) - A C implementation of the Baconian Cipher ! BACON
  - [jwerle/libbeaufort](https://github.com/jwerle/libbeaufort) - A C implementation of the Beaufort Cipher
+ - [jwerle/murmurhash.c](https://github.com/jwerle/murmurhash.c) - MurmurHash3 general hash bashed lookup function implementation
  - [stephenmathieson/assertion-macros.h](https://github.com/stephenmathieson/assertion-macros.h) - simple assertion macros (assert_equal, assert_str_equal, etc.)
  - [stephenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
  - [stephenmathieson/describe.h](https://github.com/stephenmathieson/describe.h) - Simple BDD testing utility
