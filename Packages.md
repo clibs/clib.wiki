@@ -66,6 +66,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [michaelrhodes/path-basename.c](https://github.com/michaelrhodes/path-basename.c) - Find the last portion of a path. Similar to Node’s path.basename method.
  - [movesmyers/prettyf.c](https://github.com/movesmyers/prettyf.c) - Print colored and / or bolded strings to stdout
  - [stephenmathieson/batch.c](https://github.com/stephenmathieson/batch.c) - Simple async batch using pthreads
+ - [movesmyers/str-truncate.c](https://github.com/movesmyers/str-truncate.c) - Simple string truncation
 
 ## Net
 
