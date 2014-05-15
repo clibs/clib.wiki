@@ -72,6 +72,11 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 
  - [jb55/anet.c](https://github.com/jb55/anet.c) - Basic TCP socket stuff made a bit less boring
 
+## Libraries
+
+ - [clibs/uv](https://github.com/clibs/uv) - Cross-platform asychronous I/O
+ - [clibs/leveldb](https://github.com/clibs/leveldb) - LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values
+
 ## Executables
 
  - [visionmedia/watch](https://github.com/visionmedia/watch) - periodically execute commands
