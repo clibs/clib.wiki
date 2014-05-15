@@ -84,6 +84,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/tabs-to-spaces](https://github.com/stephenmathieson/tabs-to-spaces) - convert tabs to spaces in files
  - [stephenmathieson/sophia-repl](https://github.com/stephenmathieson/sophia-repl) - REPL for Sophia databases
  - [hij1nx/ldb](https://github.com/hij1nx/ldb) - A c++ repl for leveldb
+ - [tomerdmnt/levelfs](https://github.com/tomerdmnt/levelfs) - leveldb FUSE filesystem
 
 ## Plugins
 
