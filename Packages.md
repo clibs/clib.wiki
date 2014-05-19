@@ -67,6 +67,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [movesmyers/prettyf.c](https://github.com/movesmyers/prettyf.c) - Print colored and / or bolded strings to stdout
  - [stephenmathieson/batch.c](https://github.com/stephenmathieson/batch.c) - Simple async batch using pthreads
  - [movesmyers/str-truncate.c](https://github.com/movesmyers/str-truncate.c) - Simple string truncation
+ - [xythobuz/serial](https://github.com/xythobuz/serial) - POSIX serial port interface with optional flow control support.
 
 ## Net
 
