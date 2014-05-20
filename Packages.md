@@ -70,7 +70,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 
 ## Data structure
  - [clibs/list](https://github.com/clibs/list) - simple doubly linked list
- - [willemt/bipbuffer](https://github.com/willemt/bipbuffer) - circular buffer alternative 
+ - [willemt/bipbuffer](https://github.com/willemt/bipbuffer) - circular buffer alternative
+ - [willemt/heap](https://github.com/willemt/heap) - heap priority queue
 
 ## Net
 
