@@ -11,7 +11,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/bytes](https://github.com/clibs/bytes) - byte-length parser / formatter util
  - [clibs/term](https://github.com/clibs/term) - terminal utilities
  - [clibs/buffer](https://github.com/clibs/buffer) - tiny c-string library
- - [clibs/list](https://github.com/clibs/list) - simple doubly linked list
  - [clibs/bench.h](https://github.com/clibs/bench.h) - get wall and cpu time for benchmarking
  - [clibs/timer](https://github.com/clibs/timer) - timer with microsecond resolution
  - [clibs/inih](https://github.com/clibs/inih) - INI parser
@@ -68,6 +67,10 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/batch.c](https://github.com/stephenmathieson/batch.c) - Simple async batch using pthreads
  - [movesmyers/str-truncate.c](https://github.com/movesmyers/str-truncate.c) - Simple string truncation
  - [xythobuz/serial](https://github.com/xythobuz/serial) - POSIX serial port interface with optional flow control support.
+
+## Data structure
+ - [clibs/list](https://github.com/clibs/list) - simple doubly linked list
+ - [willemt/bipbuffer](https://github.com/willemt/bipbuffer) - circular buffer alternative 
 
 ## Net
 
