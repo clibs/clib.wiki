@@ -81,6 +81,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 
 ## Serialization
  - [willemt/heapless-bencode](https://github.com/willemt/heapless-bencode) - Bencode reader that doesn't use the heap
+ - [willemt/streaming-bencode](https://github.com/willemt/streaming-bencode) - Bencode reader that loves working with streams
 
 ## Executables
 
