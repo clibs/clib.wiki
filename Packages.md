@@ -76,7 +76,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/heap](https://github.com/willemt/heap) - heap priority queue
  - [willemt/pseudo-lru](https://github.com/willemt/pseudo-lru) - pseudo least recently used cache
  - [willemt/bag](https://github.com/willemt/bag) - data structure which only has put and randomised take operations 
- - [willemt/bitfield](https://github.com/willemt/bitfield) - easily get and set bits in a bitfield 
+ - [willemt/bitfield](https://github.com/willemt/bitfield) - easily get and set bits in a bitfield
+ - [willemt/avl-tree](https://github.com/willemt/avl-tree) - self balancing tree
 
 ## Net
 
