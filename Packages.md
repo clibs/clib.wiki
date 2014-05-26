@@ -1,5 +1,29 @@
 List of available packages. This page is mined to populate `clib-search(1)`.
 
+## String manipulation
+ - [clibs/buffer](https://github.com/clibs/buffer) - tiny c-string library
+ - [nami-doc/trim.c](https://github.com/Nami-Doc/trim.c) - trim a string, in place
+ - [nami-doc/strlen.c](https://github.com/Nami-Doc/strlen.c) - get a string's length
+ - [jwerle/strsplit.h](https://github.com/jwerle/strsplit.h) - Split a string into a char array by a given delimiter
+ - [jwerle/chfreq.c](https://github.com/jwerle/chfreq.c) - Compute character frequency in a string
+ - [stephenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
+ - [stephenmathieson/occurrences.c](https://github.com/stephenmathieson/occurrences.c) - Count occurrences in a string
+ - [stephenmathieson/path-join.c](https://github.com/stephenmathieson/path-join.c) - join a path
+ - [stephenmathieson/path-normalize.c](https://github.com/stephenmathieson/path-normalize.c) - normalize a path
+ - [jb55/extname.c](https://github.com/jb55/extname.c) - get the extension of a file from a path
+ - [stephenmathieson/rot13.c](https://github.com/stephenmathieson/rot13.c) - Simple ROT13
+ - [stephenmathieson/str-copy.c](https://github.com/stephenmathieson/str-copy.c) - drop-in replacement for `strdup` with a less stupid name
+ - [stephenmathieson/str-ends-with.c](https://github.com/stephenmathieson/str-ends-with.c) - Check if a string ends with another string
+ - [stephenmathieson/str-flatten.c](https://github.com/stephenmathieson/str-flatten.c) - Flatten a char array
+ - [stephenmathieson/str-replace.c](https://github.com/stephenmathieson/str-replace.c) - string replacement
+ - [stephenmathieson/str-starts-with.c](https://github.com/stephenmathieson/str-starts-with.c) - Check if a string starts with another string
+ - [stephenmathieson/substr.c](https://github.com/stephenmathieson/substr.c) - Get a substring of a string
+ - [stephenmathieson/trim.c](https://github.com/stephenmathieson/trim.c) - string trim with `left` and `right` support
+ - [dhobsd/vstring](https://github.com/dhobsd/vstring) - A simple string building API for C
+ - [chrisdew/sds](https://github.com/chrisdew/sds) - Antirez's Simple Dynamic Strings library
+ - [michaelrhodes/path-basename.c](https://github.com/michaelrhodes/path-basename.c) - Find the last portion of a path. Similar to Node’s path.basename method.
+ - [movesmyers/str-truncate.c](https://github.com/movesmyers/str-truncate.c) - Simple string truncation
+
 ## Utilities
 
  - [clibs/hash](https://github.com/clibs/hash) - hash library built on zhash
@@ -10,18 +34,14 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/ms](https://github.com/clibs/ms) - millisecond parser / formatter util
  - [clibs/bytes](https://github.com/clibs/bytes) - byte-length parser / formatter util
  - [clibs/term](https://github.com/clibs/term) - terminal utilities
- - [clibs/buffer](https://github.com/clibs/buffer) - tiny c-string library
  - [clibs/bench.h](https://github.com/clibs/bench.h) - get wall and cpu time for benchmarking
  - [clibs/timer](https://github.com/clibs/timer) - timer with microsecond resolution
  - [clibs/inih](https://github.com/clibs/inih) - INI parser
  - [clibs/debug](https://github.com/clibs/debug) - Conditional debug logging for C
- - [nami-doc/trim.c](https://github.com/Nami-Doc/trim.c) - trim a string, in place
- - [nami-doc/strlen.c](https://github.com/Nami-Doc/strlen.c) - get a string's length
  - [jwerle/url.h](https://github.com/jwerle/url.h) - Parse URLs in C much like Node's url module.
  - [jwerle/progress.h](https://github.com/jwerle/progress.h) - Progress display lib for c
  - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
  - [jwerle/repl.h](https://github.com/jwerle/repl.h) - Create a repl with eval/print/error hooks with given stdin, stdout, and stderr streams
- - [jwerle/strsplit.h](https://github.com/jwerle/strsplit.h) - Split a string into a char array by a given delimiter
  - [jwerle/throw.h](https://github.com/jwerle/throw.h) - Create and throw errors easily
  - [jwerle/getch.h](https://github.com/jwerle/getch.h) - getch() implementation
  - [jwerle/usleep.h](https://github.com/jwerle/usleep.h) - usleep implementation using poll() or select()
@@ -31,25 +51,11 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/libbacon](https://github.com/jwerle/libbacon) - A C implementation of the Baconian Cipher ! BACON
  - [jwerle/libbeaufort](https://github.com/jwerle/libbeaufort) - A C implementation of the Beaufort Cipher
  - [jwerle/murmurhash.c](https://github.com/jwerle/murmurhash.c) - MurmurHash3 general hash bashed lookup function implementation
- - [jwerle/chfreq.c](https://github.com/jwerle/chfreq.c) - Compute character frequency in a string
  - [stephenmathieson/assertion-macros.h](https://github.com/stephenmathieson/assertion-macros.h) - simple assertion macros (assert_equal, assert_str_equal, etc.)
- - [stephenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
  - [stephenmathieson/describe.h](https://github.com/stephenmathieson/describe.h) - Simple BDD testing utility
  - [stephenmathieson/is-email.c](https://github.com/stephenmathieson/is-email.c) - Loosely validate an email address
  - [stephenmathieson/mkdirp.c](https://github.com/stephenmathieson/mkdirp.c) - mkdir -p
- - [stephenmathieson/occurrences.c](https://github.com/stephenmathieson/occurrences.c) - Count occurrences in a string
- - [stephenmathieson/path-join.c](https://github.com/stephenmathieson/path-join.c) - join a path
- - [stephenmathieson/path-normalize.c](https://github.com/stephenmathieson/path-normalize.c) - normalize a path
- - [jb55/extname.c](https://github.com/jb55/extname.c) - get the extension of a file from a path
  - [stephenmathieson/rimraf.c](https://github.com/stephenmathieson/rimraf.c) - rm -rf
- - [stephenmathieson/rot13.c](https://github.com/stephenmathieson/rot13.c) - Simple ROT13
- - [stephenmathieson/str-copy.c](https://github.com/stephenmathieson/str-copy.c) - drop-in replacement for `strdup` with a less stupid name
- - [stephenmathieson/str-ends-with.c](https://github.com/stephenmathieson/str-ends-with.c) - Check if a string ends with another string
- - [stephenmathieson/str-flatten.c](https://github.com/stephenmathieson/str-flatten.c) - Flatten a char array
- - [stephenmathieson/str-replace.c](https://github.com/stephenmathieson/str-replace.c) - string replacement
- - [stephenmathieson/str-starts-with.c](https://github.com/stephenmathieson/str-starts-with.c) - Check if a string starts with another string
- - [stephenmathieson/substr.c](https://github.com/stephenmathieson/substr.c) - Get a substring of a string
- - [stephenmathieson/trim.c](https://github.com/stephenmathieson/trim.c) - string trim with `left` and `right` support
  - [thlorenz/gumbo-parser.c](https://github.com/thlorenz/gumbo-parser.c) - HTML5 parser
  - [thlorenz/log.h](https://github.com/thlorenz/log.h) - Minimal yet colorful logging lib
  - [thlorenz/ee.c](https://github.com/thlorenz/ee.c) - EventEmitter modeled after [nodejs event emitter](http://nodejs.org/api/events.html)
@@ -59,14 +65,10 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [hkjels/slug.c](https://github.com/hkjels/slug.c) - Create slug from a given string.
  - [clehner/chains](https://github.com/clehner/chains) - Markov chains
  - [Constellation/console-colors.c](https://github.com/Constellation/console-colors.c) - Write formatted string to console with colors
- - [dhobsd/vstring](https://github.com/dhobsd/vstring) - A simple string building API for C
- - [chrisdew/sds](https://github.com/chrisdew/sds) - Antirez's Simple Dynamic Strings library
  - [stephenmathieson/emitter.c](https://github.com/stephenmathieson/emitter.c) - Tiny event emitter
  - [stephenmathieson/expand-braces.c](https://github.com/stephenmathieson/expand-braces.c) - Simple shell-like brace expansion
- - [michaelrhodes/path-basename.c](https://github.com/michaelrhodes/path-basename.c) - Find the last portion of a path. Similar to Node’s path.basename method.
  - [movesmyers/prettyf.c](https://github.com/movesmyers/prettyf.c) - Print colored and / or bolded strings to stdout
  - [stephenmathieson/batch.c](https://github.com/stephenmathieson/batch.c) - Simple async batch using pthreads
- - [movesmyers/str-truncate.c](https://github.com/movesmyers/str-truncate.c) - Simple string truncation
  - [xythobuz/serial](https://github.com/xythobuz/serial) - POSIX serial port interface with optional flow control support.
  - [lukedeo/cmd-parser](https://github.com/lukedeo/cmd-parser) - A Lightweight, header-only commandline parser
 
