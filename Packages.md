@@ -71,6 +71,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/batch.c](https://github.com/stephenmathieson/batch.c) - Simple async batch using pthreads
  - [xythobuz/serial](https://github.com/xythobuz/serial) - POSIX serial port interface with optional flow control support.
  - [lukedeo/cmd-parser](https://github.com/lukedeo/cmd-parser) - A Lightweight, header-only commandline parser
+ - [clibs/mt19937ar](https://github.com/clibs/mt19937ar) - Mersenne Twister random number generator
 
 ## Data structure
  - [clibs/list](https://github.com/clibs/list) - simple doubly linked list
