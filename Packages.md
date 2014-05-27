@@ -81,7 +81,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/bag](https://github.com/willemt/bag) - data structure which only has put and randomised take operations 
  - [willemt/bitfield](https://github.com/willemt/bitfield) - easily get and set bits in a bitfield
  - [willemt/array-avl-tree](https://github.com/willemt/array-avl-tree) - self balancing tree
- - [willemt/linked-list-hashmap](https://github.com/willemt/linked-list-hashmap) - hashmap using linked list for managing collisions
+ - [willemt/linked-list-hashmap](https://github.com/willemt/linked-list-hashmap) - hashmap that uses linked lists for managing collisions
+ - [willemt/quadratic-probing-hashmap](https://github.com/willemt/quadratic-probing-hashmap) - hashmap that uses quadratic probing (open addressing) for managing collisions
 
 ## Net
 
