@@ -67,7 +67,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [Constellation/console-colors.c](https://github.com/Constellation/console-colors.c) - Write formatted string to console with colors
  - [stephenmathieson/emitter.c](https://github.com/stephenmathieson/emitter.c) - Tiny event emitter
  - [stephenmathieson/expand-braces.c](https://github.com/stephenmathieson/expand-braces.c) - Simple shell-like brace expansion
- - [movesmyers/prettyf.c](https://github.com/movesmyers/prettyf.c) - Print colored and / or bolded strings to stdout
  - [stephenmathieson/batch.c](https://github.com/stephenmathieson/batch.c) - Simple async batch using pthreads
  - [xythobuz/serial](https://github.com/xythobuz/serial) - POSIX serial port interface with optional flow control support.
  - [lukedeo/cmd-parser](https://github.com/lukedeo/cmd-parser) - A Lightweight, header-only commandline parser
