@@ -87,6 +87,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 ## Net
 
  - [jb55/anet.c](https://github.com/jb55/anet.c) - Basic TCP socket stuff made a bit less boring
+ - [willemt/raft](https://github.com/willemt/raft) - C implementation of the Raft consensus protocol
 
 ## Libraries
 
