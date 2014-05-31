@@ -38,6 +38,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/timer](https://github.com/clibs/timer) - timer with microsecond resolution
  - [clibs/inih](https://github.com/clibs/inih) - INI parser
  - [clibs/debug](https://github.com/clibs/debug) - Conditional debug logging for C
+ - [clibs/trigger](https://github.com/clibs/trigger) - Simple event handling library.
  - [jwerle/url.h](https://github.com/jwerle/url.h) - Parse URLs in C much like Node's url module.
  - [jwerle/progress.h](https://github.com/jwerle/progress.h) - Progress display lib for c
  - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
