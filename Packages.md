@@ -44,7 +44,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
  - [jwerle/repl.h](https://github.com/jwerle/repl.h) - Create a repl with eval/print/error hooks with given stdin, stdout, and stderr streams
  - [jwerle/throw.h](https://github.com/jwerle/throw.h) - Create and throw errors easily
- - [jwerle/getch.h](https://github.com/jwerle/getch.h) - getch() implementation
+ - [jwerle/getch.c](https://github.com/jwerle/getch.c) - getch() implementation
  - [jwerle/usleep.h](https://github.com/jwerle/usleep.h) - usleep implementation using poll() or select()
  - [jwerle/async.h](https://github.com/jwerle/async.h) - Asynchronous goodies built on libuv
  - [jwerle/libutf8](https://github.com/jwerle/libutf8) - A whatwg compliant UTF8 encoding and decoding library
@@ -73,6 +73,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [lukedeo/cmd-parser](https://github.com/lukedeo/cmd-parser) - A Lightweight, header-only commandline parser
  - [clibs/mt19937ar](https://github.com/clibs/mt19937ar) - Mersenne Twister random number generator
  - [jlcordeiro/minunit](https://github.com/jlcordeiro/minunit) - A minimal, header-only, unit testing framework.
+ - [littlstar/uri.c](https://github.com/littlstar/uri.c) - URI Component encoder/decoder
+ - [littlstar/b64.c](https://github.com/littlstar/b64.c) - Base64 encode/decode
 
 ## Data structure
  - [clibs/list](https://github.com/clibs/list) - simple doubly linked list
