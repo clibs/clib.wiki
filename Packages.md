@@ -116,6 +116,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/sophia-repl](https://github.com/stephenmathieson/sophia-repl) - REPL for Sophia databases
  - [hij1nx/ldb](https://github.com/hij1nx/ldb) - A c++ repl for leveldb
  - [tomerdmnt/levelfs](https://github.com/tomerdmnt/levelfs) - leveldb FUSE filesystem
+ - [jonathanmarvens/netmask-tool](https://github.com/jonathanmarvens/netmask-tool) - Simple netmask utility.
 
 ## Plugins
 
