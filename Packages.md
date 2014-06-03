@@ -75,6 +75,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jlcordeiro/minunit](https://github.com/jlcordeiro/minunit) - A minimal, header-only, unit testing framework.
  - [littlstar/uri.c](https://github.com/littlstar/uri.c) - URI Component encoder/decoder
  - [littlstar/b64.c](https://github.com/littlstar/b64.c) - Base64 encode/decode
+ - [littlstar/asprintf.c](https://github.com/littlstar/asprintf.c) - asprintf() implementation
 
 ## Data structure
  - [clibs/list](https://github.com/clibs/list) - simple doubly linked list
