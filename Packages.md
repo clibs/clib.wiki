@@ -74,6 +74,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [lukedeo/cmd-parser](https://github.com/lukedeo/cmd-parser) - A Lightweight, header-only commandline parser
  - [clibs/mt19937ar](https://github.com/clibs/mt19937ar) - Mersenne Twister random number generator
  - [jlcordeiro/minunit](https://github.com/jlcordeiro/minunit) - A minimal, header-only, unit testing framework.
+ - [jlcordeiro/threadpool](https://github.com/jlcordeiro/threadpool) - A simple thread pool implementation (POSIX)
  - [littlstar/uri.c](https://github.com/littlstar/uri.c) - URI Component encoder/decoder
  - [littlstar/b64.c](https://github.com/littlstar/b64.c) - Base64 encode/decode
  - [littlstar/asprintf.c](https://github.com/littlstar/asprintf.c) - asprintf() implementation
