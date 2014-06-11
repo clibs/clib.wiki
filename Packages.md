@@ -90,6 +90,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/linked-list-hashmap](https://github.com/willemt/linked-list-hashmap) - hashmap that uses linked lists for managing collisions
  - [willemt/quadratic-probing-hashmap](https://github.com/willemt/quadratic-probing-hashmap) - hashmap that uses quadratic probing (open addressing) for managing collisions
  - [rxi/vec](https://github.com/rxi/vec) - dynamic array
+ - [jlcordeiro/cmap](https://github.com/jlcordeiro/cmap) - map with string keys
 
 ## Net
 
