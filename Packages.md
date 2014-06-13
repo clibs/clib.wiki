@@ -41,7 +41,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/usleep.h](https://github.com/jwerle/usleep.h) - usleep implementation using poll() or select()
  - [jwerle/libbacon](https://github.com/jwerle/libbacon) - A C implementation of the Baconian Cipher ! BACON
  - [jwerle/libbeaufort](https://github.com/jwerle/libbeaufort) - A C implementation of the Beaufort Cipher
- - [jwerle/murmurhash.c](https://github.com/jwerle/murmurhash.c) - MurmurHash3 general hash bashed lookup function implementation
  - [stephenmathieson/is-email.c](https://github.com/stephenmathieson/is-email.c) - Loosely validate an email address
  - [thlorenz/gumbo-parser.c](https://github.com/thlorenz/gumbo-parser.c) - HTML5 parser
  - [thlorenz/log.h](https://github.com/thlorenz/log.h) - Minimal yet colorful logging lib
@@ -78,6 +77,10 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
  - [stephenmathieson/mkdirp.c](https://github.com/stephenmathieson/mkdirp.c) - mkdir -p
  - [stephenmathieson/rimraf.c](https://github.com/stephenmathieson/rimraf.c) - rm -rf
+
+## Hashing
+ - [jwerle/murmurhash.c](https://github.com/jwerle/murmurhash.c) - MurmurHash3 general hash bashed lookup function implementation
+ - [clibs/sha1](https://github.com/clibs/sha1) - sha1 hash algorithm
 
 ## Net
  - [jb55/anet.c](https://github.com/jb55/anet.c) - Basic TCP socket stuff made a bit less boring
