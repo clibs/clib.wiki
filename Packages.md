@@ -27,7 +27,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [littlstar/asprintf.c](https://github.com/littlstar/asprintf.c) - asprintf() implementation
 
 ## Utilities
- - [clibs/hash](https://github.com/clibs/hash) - hash library built on zhash
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
  - [clibs/unlikely](https://github.com/clibs/unlikely) - gcc branch prediction macros 
  - [clibs/commander](https://github.com/clibs/commander) - expressive argument parser 
@@ -56,6 +55,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/mt19937ar](https://github.com/clibs/mt19937ar) - Mersenne Twister random number generator
 
 ## Data structure
+ - [clibs/hash](https://github.com/clibs/hash) - hash library built on zhash
  - [clibs/list](https://github.com/clibs/list) - simple doubly linked list
  - [thlorenz/sync-stream.c](https://github.com/thlorenz/sync-stream.c) - synchronous stream implementation 
  - [willemt/bipbuffer](https://github.com/willemt/bipbuffer) - circular buffer alternative
