@@ -67,6 +67,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/quadratic-probing-hashmap](https://github.com/willemt/quadratic-probing-hashmap) - hashmap that uses quadratic probing (open addressing) for managing collisions
  - [rxi/vec](https://github.com/rxi/vec) - dynamic array
  - [jlcordeiro/cmap](https://github.com/jlcordeiro/cmap) - map with string keys
+ - [willemt/bitfield](https://github.com/willemt/bitfield) - Abstraction that allows you to set/unset an array of bits
 
 ## Encoding/Decoding
  - [littlstar/uri.c](https://github.com/littlstar/uri.c) - URI Component encoder/decoder
