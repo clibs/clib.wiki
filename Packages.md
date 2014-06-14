@@ -77,6 +77,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
  - [stephenmathieson/mkdirp.c](https://github.com/stephenmathieson/mkdirp.c) - mkdir -p
  - [stephenmathieson/rimraf.c](https://github.com/stephenmathieson/rimraf.c) - rm -rf
+ - [willemt/file2str](https://github.com/willemt/file2str) - reads a file and returns contents as a string
 
 ## Hashing
  - [jwerle/murmurhash.c](https://github.com/jwerle/murmurhash.c) - MurmurHash3 general hash bashed lookup function implementation
