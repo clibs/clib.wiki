@@ -69,6 +69,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [rxi/vec](https://github.com/rxi/vec) - dynamic array
  - [jlcordeiro/cmap](https://github.com/jlcordeiro/cmap) - map with string keys
  - [willemt/bitfield](https://github.com/willemt/bitfield) - Abstraction that allows you to set/unset an array of bits
+ - [willemt/skiplist](https://github.com/willemt/skiplist) - Dictionary implemented through a skiplist
 
 ## Encoding/Decoding
  - [littlstar/uri.c](https://github.com/littlstar/uri.c) - URI Component encoder/decoder
