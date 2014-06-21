@@ -122,6 +122,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/timestamp](https://github.com/clibs/timestamp) - millisecond resolution timestamps
  - [clibs/bench.h](https://github.com/clibs/bench.h) - get wall and cpu time for benchmarking
  - [clibs/timer](https://github.com/clibs/timer) - timer with microsecond resolution
+ - [willemt/event-timer](https://github.com/willemt/event-timer) - A timer that fires events based off time
 
 ## Executables
 
