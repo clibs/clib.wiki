@@ -71,7 +71,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/bitfield](https://github.com/willemt/bitfield) - Abstraction that allows you to set/unset an array of bits
  - [willemt/skiplist](https://github.com/willemt/skiplist) - Dictionary implemented through a skiplist
  - [willemt/linked-list-queue](https://github.com/willemt/linked-list-queue) - Queue using a linked list
-
+ - [willemt/mean-queue](https://github.com/willemt/mean-queue) - An integer queue that calculates mean in O(1)
 
 ## Encoding/Decoding
  - [littlstar/uri.c](https://github.com/littlstar/uri.c) - URI Component encoder/decoder
