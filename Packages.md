@@ -53,6 +53,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [lukedeo/cmd-parser](https://github.com/lukedeo/cmd-parser) - A Lightweight, header-only commandline parser
  - [clibs/mt19937ar](https://github.com/clibs/mt19937ar) - Mersenne Twister random number generator
  - [willemt/config-re](https://github.com/willemt/config-re) - Data structure allows your program to be configured
+ - [boboman13/genpassword.c](https://github.com/boboman13/genpassword.c) - Random password generating library
 
 ## Data structure
  - [clibs/hash](https://github.com/clibs/hash) - hash library built on zhash
