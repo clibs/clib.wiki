@@ -1,2 +1,2 @@
-
   - [[Packages]] - list of available packages
+  - [[Explanation-of-package.json]] - The package.json file, explained
