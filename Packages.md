@@ -69,7 +69,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/quadratic-probing-hashmap](https://github.com/willemt/quadratic-probing-hashmap) - hashmap that uses quadratic probing (open addressing) for managing collisions
  - [rxi/vec](https://github.com/rxi/vec) - dynamic array
  - [jlcordeiro/cmap](https://github.com/jlcordeiro/cmap) - map with string keys
- - [willemt/bitfield](https://github.com/willemt/bitfield) - Abstraction that allows you to set/unset an array of bits
  - [willemt/skiplist](https://github.com/willemt/skiplist) - Dictionary implemented through a skiplist
  - [willemt/linked-list-queue](https://github.com/willemt/linked-list-queue) - Queue using a linked list
  - [willemt/mean-queue](https://github.com/willemt/mean-queue) - An integer queue that calculates mean in O(1)
@@ -78,6 +77,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [littlstar/uri.c](https://github.com/littlstar/uri.c) - URI Component encoder/decoder
  - [littlstar/b64.c](https://github.com/littlstar/b64.c) - Base64 encode/decode
  - [jwerle/libutf8](https://github.com/jwerle/libutf8) - A whatwg compliant UTF8 encoding and decoding library
+ - [willemt/bitstream](https://github.com/willemt/bitstream) - Let me write out bits to a stream
 
 ## Filesystem
  - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
