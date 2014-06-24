@@ -25,6 +25,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [movesmyers/str-truncate.c](https://github.com/movesmyers/str-truncate.c) - Simple string truncation
  - [clibs/wildcardcmp](https://github.com/clibs/wildcardcmp) - Simple wildcard string comparison for C
  - [littlstar/asprintf.c](https://github.com/littlstar/asprintf.c) - asprintf() implementation
+ - [clibs/strndup](https://github.com/clibs/strndup) - Safe implementation of strdup
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
