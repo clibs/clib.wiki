@@ -105,3 +105,9 @@ Your package's Makefile. If your package requires a non-standard build process, 
 deps/your-package/your-package.o:
   $(MAKE) -C deps/your-package
 ```
+
+### install
+
+Your package's install script.  This is typically `make install`, but can be any executable (for example, [`./install.sh`](https://github.com/clibs/uv/blob/e2f9ca7e1ecff3236ca70a32819a47d28c9a5e67/package.json#L7).  The script should build your package and add it to `$PATH`.
+
+**NOTE**: This is for executables and libraries only.  Defining an `install` key will change the behaviour of `clib-install(1)` -- your package's sources will **not** be installed to `./deps`.
