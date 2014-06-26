@@ -55,6 +55,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/mt19937ar](https://github.com/clibs/mt19937ar) - Mersenne Twister random number generator
  - [willemt/config-re](https://github.com/willemt/config-re) - Data structure allows your program to be configured
  - [boboman13/genpassword.c](https://github.com/boboman13/genpassword.c) - Random password generating library
+ - [clibs/dumpasn1](https://github.com/clibs/dumpasn1) - Displays contents of ASN.1 encoded data
 
 ## Data structure
  - [clibs/hash](https://github.com/clibs/hash) - hash library built on zhash
