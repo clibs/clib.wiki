@@ -144,6 +144,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [hij1nx/ldb](https://github.com/hij1nx/ldb) - A c++ repl for leveldb
  - [tomerdmnt/levelfs](https://github.com/tomerdmnt/levelfs) - leveldb FUSE filesystem
  - [jonathanmarvens/netmask-tool](https://github.com/jonathanmarvens/netmask-tool) - Simple netmask utility.
+ - [lavoiesl/osx-cpu-temp](https://github.com/lavoiesl/osx-cpu-temp) - Outputs current CPU temperature in °C for OSX
 
 ## Plugins
 
