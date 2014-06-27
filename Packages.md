@@ -88,6 +88,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/rimraf.c](https://github.com/stephenmathieson/rimraf.c) - rm -rf
  - [willemt/file2str](https://github.com/willemt/file2str) - reads a file and returns contents as a string
  - [willemt/stubfile](https://github.com/willemt/stubfile) - for managing the creation of files where the content of the files will be written to randomly
+ - [stephenmathieson/tempdir.c](https://github.com/stephenmathieson/tempdir.c) - An implementation of Python's tempfile.tempdir algorithm in C
 
 ## Hashing
  - [jwerle/murmurhash.c](https://github.com/jwerle/murmurhash.c) - MurmurHash3 general hash bashed lookup function implementation
