@@ -81,6 +81,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/libutf8](https://github.com/jwerle/libutf8) - A whatwg compliant UTF8 encoding and decoding library
  - [willemt/bitstream](https://github.com/willemt/bitstream) - Let me write out bits to a stream
  - [willemt/fe](https://github.com/willemt/fe) - Flip the endianess of integers
+ - [mattn/locale-string](https://github.com/mattn/locale-string.c) - Convert between locale string and utf-8 string
 
 ## Filesystem
  - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
