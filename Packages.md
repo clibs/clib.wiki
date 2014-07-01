@@ -26,6 +26,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/wildcardcmp](https://github.com/clibs/wildcardcmp) - Simple wildcard string comparison for C
  - [littlstar/asprintf.c](https://github.com/littlstar/asprintf.c) - asprintf() implementation
  - [clibs/strndup](https://github.com/clibs/strndup) - Safe implementation of strndup
+ - [clibs/strdup](https://github.com/clibs/strdup) - Safe implementation of strdup
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
