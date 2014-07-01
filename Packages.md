@@ -147,6 +147,10 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jonathanmarvens/netmask-tool](https://github.com/jonathanmarvens/netmask-tool) - Simple netmask utility.
  - [lavoiesl/osx-cpu-temp](https://github.com/lavoiesl/osx-cpu-temp) - Outputs current CPU temperature in °C for OSX
 
+## OS Specific
+
+ - [mattn/ansicolor-w32.c](https://github.com/mattn/ansicolor-w32.c) - ANSI color support on windows
+
 ## Plugins
 
  - [clibs/clib-uninstall](https://github.com/clibs/clib-uninstall) - plugin for uninstalling executables
