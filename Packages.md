@@ -76,6 +76,9 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/linked-list-queue](https://github.com/willemt/linked-list-queue) - Queue using a linked list
  - [willemt/meanqueue](https://github.com/willemt/meanqueue) - An integer queue that calculates mean in O(1)
 
+## Parsing
+ - [willemt/torrent-reader](https://github.com/willemt/torrent-reader) - Read torrent files
+
 ## Encoding/Decoding
  - [littlstar/uri.c](https://github.com/littlstar/uri.c) - URI Component encoder/decoder
  - [littlstar/b64.c](https://github.com/littlstar/b64.c) - Base64 encode/decode
