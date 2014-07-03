@@ -103,6 +103,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 ## Net
  - [jb55/anet.c](https://github.com/jb55/anet.c) - Basic TCP socket stuff made a bit less boring
  - [willemt/raft](https://github.com/willemt/raft) - C implementation of the Raft consensus protocol
+ - [willemt/tracker-client](https://github.com/willemt/tracker-client) - Connect to a bittorrent tracker
 
 ## Libraries
  - [clibs/uv](https://github.com/clibs/uv) - Cross-platform asychronous I/O
