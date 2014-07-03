@@ -27,6 +27,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [littlstar/asprintf.c](https://github.com/littlstar/asprintf.c) - asprintf() implementation
  - [clibs/strndup](https://github.com/clibs/strndup) - Safe implementation of strndup
  - [clibs/strdup](https://github.com/clibs/strdup) - Safe implementation of strdup
+ - [mattn/wcwidth](https://github.com/mattn/wcwidth.c) - Determine columns needed for a wide character
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
