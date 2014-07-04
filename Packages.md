@@ -131,6 +131,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [thlorenz/tap.c](https://github.com/thlorenz/tap.c) - tap test runner
  - [jlcordeiro/minunit](https://github.com/jlcordeiro/minunit) - A minimal, header-only, unit testing framework.
  - [stephenmathieson/assertion-macros.h](https://github.com/stephenmathieson/assertion-macros.h) - simple assertion macros (assert_equal, assert_str_equal, etc.)
+ - [silentbicycle/greatest](https://github.com/silentbicycle/greatest) - A C unit testing library in 1 file. No dependencies, no dynamic allocation
 
 ## Timing
  - [clibs/timestamp](https://github.com/clibs/timestamp) - millisecond resolution timestamps
