@@ -154,6 +154,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [tomerdmnt/levelfs](https://github.com/tomerdmnt/levelfs) - leveldb FUSE filesystem
  - [jonathanmarvens/netmask-tool](https://github.com/jonathanmarvens/netmask-tool) - Simple netmask utility.
  - [lavoiesl/osx-cpu-temp](https://github.com/lavoiesl/osx-cpu-temp) - Outputs current CPU temperature in °C for OSX
+ - [clibs/entr](https://github.com/clibs/entr) - A utility for running arbitrary commands when files change
 
 ## OS Specific
 
