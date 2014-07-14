@@ -119,6 +119,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [thlorenz/ee.c](https://github.com/thlorenz/ee.c) - EventEmitter modeled after [nodejs event emitter](http://nodejs.org/api/events.html)
  - [stephenmathieson/emitter.c](https://github.com/stephenmathieson/emitter.c) - Tiny event emitter
  - [jwerle/throw.h](https://github.com/jwerle/throw.h) - Create and throw errors easily
+ - [clibs/coro](https://github.com/clibs/coro) - Coroutines in C
 
 ## Serialization
  - [willemt/heapless-bencode](https://github.com/willemt/heapless-bencode) - Bencode reader that doesn't use the heap
