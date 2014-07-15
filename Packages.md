@@ -77,6 +77,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/linked-list-queue](https://github.com/willemt/linked-list-queue) - Queue using a linked list
  - [willemt/meanqueue](https://github.com/willemt/meanqueue) - An integer queue that calculates mean in O(1)
  - [willemt/chunkybar](https://github.com/willemt/chunkybar) - Data structure that efficiently represents multi-piece progress bars
+ - [willemt/farraylist](https://github.com/willemt/farraylist) - An arraylist that doesn't shift items so you can have "holes" between slots
 
 ## Parsing
  - [willemt/torrent-reader](https://github.com/willemt/torrent-reader) - Read torrent files
