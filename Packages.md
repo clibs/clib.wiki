@@ -62,6 +62,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 ## Data structure
  - [clibs/hash](https://github.com/clibs/hash) - hash library built on zhash
  - [clibs/list](https://github.com/clibs/list) - simple doubly linked list
+ - [clibs/red-black-tree](https://github.com/clibs/red-black-tree) - Generic red-black tree library (by Julienne Walker).
  - [thlorenz/sync-stream.c](https://github.com/thlorenz/sync-stream.c) - synchronous stream implementation 
  - [willemt/bipbuffer](https://github.com/willemt/bipbuffer) - circular buffer alternative
  - [willemt/heap](https://github.com/willemt/heap) - heap priority queue
