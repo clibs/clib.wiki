@@ -12,7 +12,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/path-normalize.c](https://github.com/stephenmathieson/path-normalize.c) - normalize a path
  - [jb55/extname.c](https://github.com/jb55/extname.c) - get the extension of a file from a path
  - [stephenmathieson/rot13.c](https://github.com/stephenmathieson/rot13.c) - Simple ROT13
- - [stephenmathieson/str-copy.c](https://github.com/stephenmathieson/str-copy.c) - drop-in replacement for `strdup` with a less stupid name
  - [stephenmathieson/str-ends-with.c](https://github.com/stephenmathieson/str-ends-with.c) - Check if a string ends with another string
  - [stephenmathieson/str-flatten.c](https://github.com/stephenmathieson/str-flatten.c) - Flatten a char array
  - [stephenmathieson/str-replace.c](https://github.com/stephenmathieson/str-replace.c) - string replacement
