@@ -86,6 +86,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 
 ## Encoding/Decoding
  - [littlstar/uri.c](https://github.com/littlstar/uri.c) - URI Component encoder/decoder
+ - [mbucc/chtmlescape](https://github.com/mbucc/chtmlescape) - HTML escape the characters '<', '>', '&', and '"'
  - [littlstar/b64.c](https://github.com/littlstar/b64.c) - Base64 encode/decode
  - [jwerle/libutf8](https://github.com/jwerle/libutf8) - A whatwg compliant UTF8 encoding and decoding library
  - [willemt/bitstream](https://github.com/willemt/bitstream) - Let me write out bits to a stream
