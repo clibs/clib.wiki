@@ -92,6 +92,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/bitstream](https://github.com/willemt/bitstream) - Let me write out bits to a stream
  - [willemt/fe](https://github.com/willemt/fe) - Flip the endianess of integers
  - [mattn/locale-string](https://github.com/mattn/locale-string.c) - Convert between locale string and utf-8 string
+ - [georgy7/zlib](https://github.com/georgy7/zlib) - A massively spiffy yet delicately unobtrusive compression library.
 
 ## Filesystem
  - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
