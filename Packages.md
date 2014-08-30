@@ -80,6 +80,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/farraylist](https://github.com/willemt/farraylist) - An arraylist that doesn't shift items so you can have "holes" between slots
  - [jonathanmarvens/hopscotch](https://github.com/jonathanmarvens/hopscotch) - A generic concurrent skip list library.
  - [mbucc/cqueue](https://github.com/mbucc/cqueue) - OpenBSD's queue(3): linked lists and queues.
+ - [clibs/lmdb](https://github.com/clibs/lmdb) - Symas Lightning Memory-Mapped Database (LMDB)
 
 ## Parsing
  - [willemt/torrent-reader](https://github.com/willemt/torrent-reader) - Read torrent files
