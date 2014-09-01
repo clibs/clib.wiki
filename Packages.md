@@ -128,6 +128,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/emitter.c](https://github.com/stephenmathieson/emitter.c) - Tiny event emitter
  - [jwerle/throw.h](https://github.com/jwerle/throw.h) - Create and throw errors easily
  - [clibs/coro](https://github.com/clibs/coro) - Coroutines in C
+ - [tylertreat/chan](https://github.com/tylertreat/chan) - Pure C implementation of Go channels
 
 ## Serialization
  - [willemt/heapless-bencode](https://github.com/willemt/heapless-bencode) - Bencode reader that doesn't use the heap
