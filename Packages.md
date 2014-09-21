@@ -114,6 +114,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/raft](https://github.com/willemt/raft) - C implementation of the Raft consensus protocol
  - [willemt/tracker-client](https://github.com/willemt/tracker-client) - Connect to a bittorrent tracker
  - [willemt/pwp](https://github.com/willemt/pwp) - A Bittorrent peer wire protocol implementation
+ - [willemt/yabtorrent](https://github.com/willemt/yabtorrent) - Cross platform Bittorrent library
 
 ## Libraries
  - [clibs/uv](https://github.com/clibs/uv) - Cross-platform asychronous I/O
