@@ -65,7 +65,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [thlorenz/sync-stream.c](https://github.com/thlorenz/sync-stream.c) - synchronous stream implementation 
  - [willemt/bipbuffer](https://github.com/willemt/bipbuffer) - circular buffer alternative
  - [willemt/heap](https://github.com/willemt/heap) - heap priority queue
- - [willemt/pseudo-lru](https://github.com/willemt/pseudo-lru) - pseudo least recently used cache
+ - [willemt/pseudolru](https://github.com/willemt/pseudolru) - pseudo least recently used cache
  - [willemt/bag](https://github.com/willemt/bag) - data structure which only has put and randomised take operations 
  - [willemt/bitfield](https://github.com/willemt/bitfield) - easily get and set bits in a bitfield
  - [willemt/array-avl-tree](https://github.com/willemt/array-avl-tree) - self balancing tree
