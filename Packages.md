@@ -123,6 +123,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/leveldb](https://github.com/clibs/leveldb) - LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values
  - [clibs/ck](https://github.com/clibs/ck) - Concurrency primitives, safe memory reclamation mechanisms and non-blocking data structures designed to aid in the research, design and implementation of high performance concurrent systems.
  - [beltex/libsmc](https://github.com/beltex/libsmc) - Apple System Management Controller (SMC) API
+ - [brendanashworth/r3](https://github.com/brendanashworth/r3) - high-performance path dispatching library for the web
 
 ## Program flow
  - [jlcordeiro/threadpool](https://github.com/jlcordeiro/threadpool) - A simple thread pool implementation (POSIX)
