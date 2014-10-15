@@ -1,0 +1,1 @@
+In development wiki page about publishing new packages... in the meantime, check out the `package.json` explanation.
