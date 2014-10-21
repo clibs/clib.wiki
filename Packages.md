@@ -27,6 +27,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/strndup](https://github.com/clibs/strndup) - Safe implementation of strndup
  - [clibs/strdup](https://github.com/clibs/strdup) - Safe implementation of strdup
  - [mattn/wcwidth](https://github.com/mattn/wcwidth.c) - Determine columns needed for a wide character
+ - [TingPing/ustring](https://github.com/TingPing/ustring) - Utils for safely handling utf8 strings.
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
