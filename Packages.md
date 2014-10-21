@@ -82,7 +82,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jonathanmarvens/hopscotch](https://github.com/jonathanmarvens/hopscotch) - A generic concurrent skip list library.
  - [mbucc/cqueue](https://github.com/mbucc/cqueue) - OpenBSD's queue(3): linked lists and queues.
  - [clibs/lmdb](https://github.com/clibs/lmdb) - Symas Lightning Memory-Mapped Database (LMDB)
- - [willemt/arrayqueue](https://willemt/arrayqueue) - Queue implemented using an array
+ - [willemt/arrayqueue](https://github.com/willemt/arrayqueue) - Queue implemented using an array
+ - [AjayMT/dict.c](https://github.com/AjayMT/dict.c) - Simple dictionary implemented through a linked list
 
 ## Parsing
  - [willemt/torrent-reader](https://github.com/willemt/torrent-reader) - Read torrent files
