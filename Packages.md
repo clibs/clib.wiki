@@ -145,6 +145,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 
 ## Testing/Quality Assurance
  - [clibs/debug](https://github.com/clibs/debug) - Conditional debug logging for C
+ - [stephenmathieson/debug.c](https://github.com/stephenmathieson/debug.c) - Conditional debugging for C (again)
  - [hij1nx/debug](https://github.com/hij1nx/debug) - Conditional debug logging for C++
  - [stephenmathieson/describe.h](https://github.com/stephenmathieson/describe.h) - Simple BDD testing utility
  - [jwerle/libok](https://github.com/jwerle/libok) - Super tiny tap output library
