@@ -84,6 +84,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/lmdb](https://github.com/clibs/lmdb) - Symas Lightning Memory-Mapped Database (LMDB)
  - [willemt/arrayqueue](https://github.com/willemt/arrayqueue) - Queue implemented using an array
  - [AjayMT/dict.c](https://github.com/AjayMT/dict.c) - Simple dictionary implemented through a linked list
+ - [AjayMT/list.c](https://github.com/AjayMT/list.c) - Simple linked list
 
 ## Parsing
  - [willemt/torrent-reader](https://github.com/willemt/torrent-reader) - Read torrent files
