@@ -184,6 +184,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/ghi](https://github.com/stephenmathieson/ghi) - less opinionated clib-install for non clib-enabled repos
  - [remis-thoughts/shared-lib](https://github.com/remis-thoughts/shared_lib) - A cross=platform tool for generating compiler options when creating shared libraries
  - [jwerle/suri](https://github.com/jwerle/suri) - Set and get application URI schemes for OS X 
+ - [wooorm/stmr.c](https://github.com/wooorm/stmr.c) - Porter Stemmer CLI
 
 ## OS Specific
 
