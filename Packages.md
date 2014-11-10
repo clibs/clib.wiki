@@ -65,6 +65,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/red-black-tree](https://github.com/clibs/red-black-tree) - Generic red-black tree library (by Julienne Walker).
  - [thlorenz/sync-stream.c](https://github.com/thlorenz/sync-stream.c) - synchronous stream implementation 
  - [troydhanson/uthash](https://github.com/troydhanson/uthash) - C macros for hash tables and more
+ - [willemt/cbuffer](https://github.com/willemt/cbuffer) - circular buffer
  - [willemt/bipbuffer](https://github.com/willemt/bipbuffer) - circular buffer alternative
  - [willemt/heap](https://github.com/willemt/heap) - heap priority queue
  - [willemt/pseudolru](https://github.com/willemt/pseudolru) - pseudo least recently used cache
