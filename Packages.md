@@ -28,6 +28,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/strdup](https://github.com/clibs/strdup) - Safe implementation of strdup
  - [mattn/wcwidth](https://github.com/mattn/wcwidth.c) - Determine columns needed for a wide character
  - [TingPing/ustring](https://github.com/TingPing/ustring) - Utils for safely handling utf8 strings.
+ - [movesmyers/char-indices.c](https://github.com/movesmyers/char_indices.c) - Get an array of indices where a character exists in a string
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
