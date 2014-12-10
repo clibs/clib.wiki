@@ -189,6 +189,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [remis-thoughts/shared-lib](https://github.com/remis-thoughts/shared_lib) - A cross=platform tool for generating compiler options when creating shared libraries
  - [jwerle/suri](https://github.com/jwerle/suri) - Set and get application URI schemes for OS X 
  - [wooorm/stmr.c](https://github.com/wooorm/stmr.c) - Porter Stemmer CLI
+ - [andik/makeheaders](https://github.com/andik/makeheaders.git) - make headers from .c source files (from http://www.hwaci.com/sw/mkhdr/)
 
 ## OS Specific
 
