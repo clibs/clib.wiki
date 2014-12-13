@@ -29,6 +29,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [mattn/wcwidth](https://github.com/mattn/wcwidth.c) - Determine columns needed for a wide character
  - [TingPing/ustring](https://github.com/TingPing/ustring) - Utils for safely handling utf8 strings.
  - [movesmyers/char-indices.c](https://github.com/movesmyers/char_indices.c) - Get an array of indices where a character exists in a string
+ - [wooorm/stmr.c](https://github.com/wooorm/stmr.c) - Porter Stemmer algorithm
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
@@ -188,7 +189,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/ghi](https://github.com/stephenmathieson/ghi) - less opinionated clib-install for non clib-enabled repos
  - [remis-thoughts/shared-lib](https://github.com/remis-thoughts/shared_lib) - A cross=platform tool for generating compiler options when creating shared libraries
  - [jwerle/suri](https://github.com/jwerle/suri) - Set and get application URI schemes for OS X 
- - [wooorm/stmr.c](https://github.com/wooorm/stmr.c) - Porter Stemmer CLI
+ - [wooorm/stmr](https://github.com/wooorm/stmr) - Porter Stemmer CLI
  - [andik/makeheaders](https://github.com/andik/makeheaders.git) - make headers from .c source files (from http://www.hwaci.com/sw/mkhdr/)
 
 ## OS Specific
