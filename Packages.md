@@ -90,6 +90,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [AjayMT/dict.c](https://github.com/AjayMT/dict.c) - Simple dictionary implemented through a linked list
  - [AjayMT/list.c](https://github.com/AjayMT/list.c) - Simple linked list
  - [skeeto/lstack](https://github.com/skeeto/lstack) - A lock-free stack using C11's new stdatomic.h features
+ - [clehner/ll.c](https://github.com/clehner/ll.c) - Transparent linked lists
 
 ## Parsing
  - [willemt/torrent-reader](https://github.com/willemt/torrent-reader) - Read torrent files
