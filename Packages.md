@@ -55,6 +55,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clehner/chains](https://github.com/clehner/chains) - Markov chains
  - [Constellation/console-colors.c](https://github.com/Constellation/console-colors.c) - Write formatted string to console with colors
  - [stephenmathieson/expand-braces.c](https://github.com/stephenmathieson/expand-braces.c) - Simple shell-like brace expansion
+ - [stephenmathieson/wiki-registry.c](https://github.com/stephenmathieson/wiki-registry.c) - Turn a GitHub wiki page into a package registry
  - [xythobuz/serial](https://github.com/xythobuz/serial) - POSIX serial port interface with optional flow control support.
  - [lukedeo/cmd-parser](https://github.com/lukedeo/cmd-parser) - A Lightweight, header-only commandline parser
  - [clibs/mt19937ar](https://github.com/clibs/mt19937ar) - Mersenne Twister random number generator
