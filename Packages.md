@@ -39,6 +39,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/bytes](https://github.com/clibs/bytes) - byte-length parser / formatter util
  - [clibs/term](https://github.com/clibs/term) - terminal utilities
  - [clibs/inih](https://github.com/clibs/inih) - INI parser
+ - [jb55/rotate-bits.h](https://github.com/jb55/rotate-bits.h) - bitwise rotations
  - [jwerle/url.h](https://github.com/jwerle/url.h) - Parse URLs in C much like Node's url module.
  - [jwerle/progress.h](https://github.com/jwerle/progress.h) - Progress display lib for c
  - [jwerle/repl.h](https://github.com/jwerle/repl.h) - Create a repl with eval/print/error hooks with given stdin, stdout, and stderr streams
