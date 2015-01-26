@@ -174,6 +174,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/timer](https://github.com/clibs/timer) - timer with microsecond resolution
  - [willemt/event-timer](https://github.com/willemt/event-timer) - A timer that fires events based off time
  - [brendanashworth/bench](https://github.com/brendanashworth/bench) - easy to use, beautiful-looking benchmarking library
+ - [opal-instruments/tiny-midi-clock](https://github.com/opal-instruments/tiny-midi-clock) - A small MIDI Beat Clock implementation with millisecond precision.
 
 ## Executables
 
