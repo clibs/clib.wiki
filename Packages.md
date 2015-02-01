@@ -93,6 +93,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [AjayMT/list.c](https://github.com/AjayMT/list.c) - Simple linked list
  - [skeeto/lstack](https://github.com/skeeto/lstack) - A lock-free stack using C11's new stdatomic.h features
  - [clehner/ll.c](https://github.com/clehner/ll.c) - Transparent linked lists
+ - [kellydunn/libkld](https://github.com/kellydunn/libkld) - Personal implementations of common datastructures.  (List, Vector, Graph, Matrix, Tree, etc)
 
 ## Parsing
  - [willemt/torrent-reader](https://github.com/willemt/torrent-reader) - Read torrent files
