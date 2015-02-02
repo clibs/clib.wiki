@@ -140,6 +140,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [beltex/libsmc](https://github.com/beltex/libsmc) - Apple System Management Controller (SMC) API
  - [brendanashworth/r3](https://github.com/brendanashworth/r3) - high-performance path dispatching library for the web
  - [qute/qute](https://github.com/qute/qute) - AST generation library
+ - [clibs/sophia](https://github.com/clibs/sophia) - modern embeddable key-value database
 
 ## Program flow
  - [jlcordeiro/threadpool](https://github.com/jlcordeiro/threadpool) - A simple thread pool implementation (POSIX)
