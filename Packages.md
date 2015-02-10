@@ -62,6 +62,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/config-re](https://github.com/willemt/config-re) - Data structure allows your program to be configured
  - [brendanashworth/genpassword.c](https://github.com/brendanashworth/genpassword.c) - Random password generating library
  - [clibs/dumpasn1](https://github.com/clibs/dumpasn1) - Displays contents of ASN.1 encoded data
+ - [orangeduck/LuaAutoC](https://github.com/orangeduck/LuaAutoC) - Automagically use C Functions and Structs with the Lua API 
 
 ## Data structure
  - [clibs/hash](https://github.com/clibs/hash) - hash library built on zhash
@@ -96,6 +97,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [kellydunn/libkld](https://github.com/kellydunn/libkld) - Personal implementations of common datastructures.  (List, Vector, Graph, Matrix, Tree, etc)
 
 ## Parsing
+ - [orangeduck/mpc](https://github.com/orangeduck/mpc) - Parser Combinator Library for C
  - [willemt/torrent-reader](https://github.com/willemt/torrent-reader) - Read torrent files
  - [mbucc/js0n](https://github.com/mbucc/js0n) - Parse JSON.
  - [brendanashworth/http-parser](https://github.com/brendanashworth/http-parser) - http request/response parser for c
@@ -158,6 +160,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/streaming-bencode](https://github.com/willemt/streaming-bencode) - Bencode reader that loves working with streams
 
 ## Testing/Quality Assurance
+ - [orangeduck/ptest](https://github.com/orangeduck/ptest) - DRY Microtesting for C
  - [clibs/debug](https://github.com/clibs/debug) - Conditional debug logging for C
  - [stephenmathieson/debug.c](https://github.com/stephenmathieson/debug.c) - Conditional debugging for C (again)
  - [hij1nx/debug](https://github.com/hij1nx/debug) - Conditional debug logging for C++
