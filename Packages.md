@@ -95,6 +95,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [skeeto/lstack](https://github.com/skeeto/lstack) - A lock-free stack using C11's new stdatomic.h features
  - [clehner/ll.c](https://github.com/clehner/ll.c) - Transparent linked lists
  - [kellydunn/libkld](https://github.com/kellydunn/libkld) - Personal implementations of common datastructures.  (List, Vector, Graph, Matrix, Tree, etc)
+ - [willemt/duraqueue](https://github.com/willemt/duraqueue) - Queue built to be durable under failure
 
 ## Parsing
  - [orangeduck/mpc](https://github.com/orangeduck/mpc) - Parser Combinator Library for C
