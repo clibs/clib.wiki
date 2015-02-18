@@ -63,6 +63,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [brendanashworth/genpassword.c](https://github.com/brendanashworth/genpassword.c) - Random password generating library
  - [clibs/dumpasn1](https://github.com/clibs/dumpasn1) - Displays contents of ASN.1 encoded data
  - [orangeduck/LuaAutoC](https://github.com/orangeduck/LuaAutoC) - Automagically use C Functions and Structs with the Lua API 
+ - [Gioyik/color-sh](https://github.com/Gioyik/color-sh) - Display colors on your terminal
 
 ## Data structure
  - [clibs/hash](https://github.com/clibs/hash) - hash library built on zhash
