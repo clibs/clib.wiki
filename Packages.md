@@ -30,6 +30,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [TingPing/ustring](https://github.com/TingPing/ustring) - Utils for safely handling utf8 strings.
  - [movesmyers/char-indices.c](https://github.com/movesmyers/char_indices.c) - Get an array of indices where a character exists in a string
  - [wooorm/stmr.c](https://github.com/wooorm/stmr.c) - Porter Stemmer algorithm
+ - [gioyik/buffer-libc](https://github.com/Gioyik/buffer-libc) - Buffer C lib
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
@@ -64,6 +65,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/dumpasn1](https://github.com/clibs/dumpasn1) - Displays contents of ASN.1 encoded data
  - [orangeduck/LuaAutoC](https://github.com/orangeduck/LuaAutoC) - Automagically use C Functions and Structs with the Lua API 
  - [Gioyik/color-sh](https://github.com/Gioyik/color-sh) - Display colors on your terminal
+ - [Gioyik/c_printf](https://github.com/Gioyik/c_printf) - Color C lib for printf
+ - [Gioyik/slim_color](https://github.com/Gioyik/slim_color) - Ultra simple C lib to output color
 
 ## Data structure
  - [clibs/hash](https://github.com/clibs/hash) - hash library built on zhash
@@ -97,6 +100,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clehner/ll.c](https://github.com/clehner/ll.c) - Transparent linked lists
  - [kellydunn/libkld](https://github.com/kellydunn/libkld) - Personal implementations of common datastructures.  (List, Vector, Graph, Matrix, Tree, etc)
  - [willemt/duraqueue](https://github.com/willemt/duraqueue) - Queue built to be durable under failure
+ - [Gioyik/mapc](https://github.com/Gioyik/mapc) - C lib for mapping
 
 ## Parsing
  - [orangeduck/mpc](https://github.com/orangeduck/mpc) - Parser Combinator Library for C
