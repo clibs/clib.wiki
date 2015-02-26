@@ -31,6 +31,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [movesmyers/char-indices.c](https://github.com/movesmyers/char_indices.c) - Get an array of indices where a character exists in a string
  - [wooorm/stmr.c](https://github.com/wooorm/stmr.c) - Porter Stemmer algorithm
  - [gioyik/buffer-libc](https://github.com/Gioyik/buffer-libc) - Buffer C lib
+ - [littlstar/trim.cc](https://github.com/littlstar/trim.cc) - C++ `std::string` trim util
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
