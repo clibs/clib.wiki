@@ -107,6 +107,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [orangeduck/mpc](https://github.com/orangeduck/mpc) - Parser Combinator Library for C
  - [willemt/torrent-reader](https://github.com/willemt/torrent-reader) - Read torrent files
  - [mbucc/js0n](https://github.com/mbucc/js0n) - Parse JSON.
+ - [jb55/field-range-parser.c](https://github.com/jb55/field-range-parser.c) - Parse field ranges (like cut)
  - [brendanashworth/http-parser](https://github.com/brendanashworth/http-parser) - http request/response parser for c
 
 ## Encoding/Decoding
