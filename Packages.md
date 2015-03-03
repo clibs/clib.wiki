@@ -142,6 +142,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/pwp](https://github.com/willemt/pwp) - A Bittorrent peer wire protocol implementation
  - [willemt/yabtorrent](https://github.com/willemt/yabtorrent) - Cross platform Bittorrent library
  - [clibs/amp](https://github.com/clibs/amp) - Abstract Message Protocol C implementation
+ - [littlstar/request.cc](https://github.com/littlstar/request.cc) - libcurl-backed HTTP request library for C++
 
 ## Libraries
  - [clibs/uv](https://github.com/clibs/uv) - Cross-platform asychronous I/O
