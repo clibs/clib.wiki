@@ -70,6 +70,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [Gioyik/slim_color](https://github.com/Gioyik/slim_color) - Ultra simple C lib to output color
 
 ## Data structure
+ - [yrmt/ArrayList] (https://github.com/yrmt/ArrayList) - doubly linked list based on BSD TAILQ
  - [clibs/hash](https://github.com/clibs/hash) - hash library built on zhash
  - [clibs/list](https://github.com/clibs/list) - simple doubly linked list
  - [clibs/red-black-tree](https://github.com/clibs/red-black-tree) - Generic red-black tree library (by Julienne Walker).
