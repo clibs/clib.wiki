@@ -103,6 +103,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [kellydunn/libkld](https://github.com/kellydunn/libkld) - Personal implementations of common datastructures.  (List, Vector, Graph, Matrix, Tree, etc)
  - [willemt/duraqueue](https://github.com/willemt/duraqueue) - Queue built to be durable under failure
  - [Gioyik/mapc](https://github.com/Gioyik/mapc) - C lib for mapping
+ - [neylsongularte/simple-linked-list-c](https://github.com/neylsongularte/simple-linked-list-c) - Linked list implementation
 
 ## Parsing
  - [orangeduck/mpc](https://github.com/orangeduck/mpc) - Parser Combinator Library for C
