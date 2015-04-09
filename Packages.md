@@ -165,6 +165,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/throw.h](https://github.com/jwerle/throw.h) - Create and throw errors easily
  - [clibs/coro](https://github.com/clibs/coro) - Coroutines in C
  - [tylertreat/chan](https://github.com/tylertreat/chan) - Pure C implementation of Go channels
+ - [willemt/uv_multiplex](https://github.com/willemt/uv_multiplex) - Let's share one TCP socket across multiple threads
 
 ## Serialization
  - [willemt/heapless-bencode](https://github.com/willemt/heapless-bencode) - Bencode reader that doesn't use the heap
