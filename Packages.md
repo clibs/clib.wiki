@@ -228,4 +228,4 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 
 ## AVR
 
- - [opal-instruments/max7219-avr] - max7219 LED Driver for AVR devices.
+ - [opal-instruments/max7219-avr](https://github.com/opal-instruments/max7219-avr) - max7219 LED Driver for AVR devices.
