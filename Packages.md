@@ -32,6 +32,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [wooorm/stmr.c](https://github.com/wooorm/stmr.c) - Porter Stemmer algorithm
  - [gioyik/buffer-libc](https://github.com/Gioyik/buffer-libc) - Buffer C lib
  - [littlstar/trim.cc](https://github.com/littlstar/trim.cc) - C++ `std::string` trim util
+ - [wooorm/levenshtein.c](https://github.com/wooorm/levenshtein.c) - Levenshtein’s string edit distance algorithm
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
