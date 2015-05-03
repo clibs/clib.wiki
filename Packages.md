@@ -218,6 +218,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/suri](https://github.com/jwerle/suri) - Set and get application URI schemes for OS X 
  - [wooorm/stmr](https://github.com/wooorm/stmr) - Porter Stemmer CLI
  - [andik/makeheaders](https://github.com/andik/makeheaders.git) - make headers from .c source files (from http://www.hwaci.com/sw/mkhdr/)
+ - [wooorm/levenshtein](https://github.com/wooorm/levenshtein) - Levenshtein’s string edit distance algorithm CLI
 
 ## OS Specific
 
