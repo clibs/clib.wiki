@@ -69,6 +69,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [Gioyik/color-sh](https://github.com/Gioyik/color-sh) - Display colors on your terminal
  - [Gioyik/c_printf](https://github.com/Gioyik/c_printf) - Color C lib for printf
  - [Gioyik/slim_color](https://github.com/Gioyik/slim_color) - Ultra simple C lib to output color
+ - [tzador/termbox](https://github.com/tzador/termbox) - Library for writing text-based user interfaces
 
 ## Data structure
  - [yrmt/ArrayList] (https://github.com/yrmt/ArrayList) - doubly linked list based on BSD TAILQ
