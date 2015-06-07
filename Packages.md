@@ -233,6 +233,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 ## Math
 
  - [MauroMombelli/TrigonomeC](https://github.com/MauroMombelli/TrigonomeC) - Basic implementation of 3d vector and quaternion
+ - [MauroMombelli/FreeDCM](https://github.com/MauroMombelli/FreeDCM) - An implementation of Direct Cosine Matrix, a fast orientation algorithm
 
 ## AVR
 
