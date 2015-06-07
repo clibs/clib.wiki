@@ -230,6 +230,10 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/clib-uninstall](https://github.com/clibs/clib-uninstall) - plugin for uninstalling executables
  - [clibs/clib-validate](https://github.com/clibs/clib-validate) - validate a package.json
 
+## Math
+
+ - [MauroMombelli/TrigonomeC](https://github.com/MauroMombelli/TrigonomeC) - Basic implementation of 3d vector and quaternion
+
 ## AVR
 
  - [opal-instruments/max7219-avr](https://github.com/opal-instruments/max7219-avr) - max7219 LED Driver for AVR devices.
