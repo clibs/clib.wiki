@@ -158,6 +158,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [brendanashworth/r3](https://github.com/brendanashworth/r3) - high-performance path dispatching library for the web
  - [qute/qute](https://github.com/qute/qute) - AST generation library
  - [clibs/sophia](https://github.com/clibs/sophia) - modern embeddable key-value database
+ - [tzador/gl-matrix.c](https://github.com/tzador/gl-matrix.c) - Matrix and Vector library for High Performance OpenGL apps
 
 ## Program flow
  - [jlcordeiro/threadpool](https://github.com/jlcordeiro/threadpool) - A simple thread pool implementation (POSIX)
