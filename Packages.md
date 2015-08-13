@@ -104,6 +104,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clehner/ll.c](https://github.com/clehner/ll.c) - Transparent linked lists
  - [kellydunn/libkld](https://github.com/kellydunn/libkld) - Personal implementations of common datastructures.  (List, Vector, Graph, Matrix, Tree, etc)
  - [willemt/duraqueue](https://github.com/willemt/duraqueue) - Queue built to be durable under failure
+ - [mikepb/bqueue](https://github.com/mikepb/bqueue) - Broadcast-limited queue, used for broadcasting gossip messages
  - [Gioyik/mapc](https://github.com/Gioyik/mapc) - C lib for mapping
  - [neylsongularte/simple-linked-list-c](https://github.com/neylsongularte/simple-linked-list-c) - Linked list implementation
 
