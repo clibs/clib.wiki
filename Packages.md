@@ -108,7 +108,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [mikepb/bqueue](https://github.com/mikepb/bqueue) - Broadcast-limited queue, used for broadcasting gossip messages
  - [Gioyik/mapc](https://github.com/Gioyik/mapc) - C lib for mapping
  - [neylsongularte/simple-linked-list-c](https://github.com/neylsongularte/simple-linked-list-c) - Linked list implementation
- - [h2non/semver.c](https://github.com/h2non/semver.c) - Semver 2.0 parser and render written in ANSI C
 
 ## Parsing
  - [orangeduck/mpc](https://github.com/orangeduck/mpc) - Parser Combinator Library for C
@@ -116,6 +115,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [mbucc/js0n](https://github.com/mbucc/js0n) - Parse JSON.
  - [jb55/field-range-parser.c](https://github.com/jb55/field-range-parser.c) - Parse field ranges (like cut)
  - [brendanashworth/http-parser](https://github.com/brendanashworth/http-parser) - http request/response parser for c
+ - [h2non/semver.c](https://github.com/h2non/semver.c) - Semver 2.0 parser and render written in ANSI C
 
 ## Encoding/Decoding
  - [littlstar/uri.c](https://github.com/littlstar/uri.c) - URI Component encoder/decoder
