@@ -195,6 +195,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [silentbicycle/greatest](https://github.com/silentbicycle/greatest) - A C unit testing library in 1 file. No dependencies, no dynamic allocation
  - [willemt/cutest](https://github.com/willemt/cutest) - C unit testing
  - [jeradesign/MinUnit](https://github.com/jeradesign/MinUnit) - JTN002: A minimal unit testing framework for C
+ - [compiler-dept/speck](https://github.com/compiler-dept/speck) - A small unit testing framework for C
 
 ## Timing
  - [clibs/timestamp](https://github.com/clibs/timestamp) - millisecond resolution timestamps
