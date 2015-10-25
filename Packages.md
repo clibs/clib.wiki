@@ -111,6 +111,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [neylsongularte/simple-linked-list-c](https://github.com/neylsongularte/simple-linked-list-c) - Linked list implementation
 
 ## Parsing
+ - [clibs/jsmn](https://github.com/clibs/jsmn) - JSON parser.
  - [orangeduck/mpc](https://github.com/orangeduck/mpc) - Parser Combinator Library for C
  - [willemt/torrent-reader](https://github.com/willemt/torrent-reader) - Read torrent files
  - [mbucc/js0n](https://github.com/mbucc/js0n) - Parse JSON.
