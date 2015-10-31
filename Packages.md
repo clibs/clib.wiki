@@ -120,6 +120,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [h2non/semver.c](https://github.com/h2non/semver.c) - Semver 2.0 parser and render written in ANSI C
 
 ## Encoding/Decoding
+
+ - [clibs/snappy](https://github.com/clibs/snappy) - Snappy codec
  - [littlstar/uri.c](https://github.com/littlstar/uri.c) - URI Component encoder/decoder
  - [mbucc/chtmlescape](https://github.com/mbucc/chtmlescape) - HTML escape the characters '<', '>', '&', and '"'
  - [littlstar/b64.c](https://github.com/littlstar/b64.c) - Base64 encode/decode
