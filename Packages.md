@@ -38,6 +38,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
  - [clibs/unlikely](https://github.com/clibs/unlikely) - gcc branch prediction macros 
  - [clibs/commander](https://github.com/clibs/commander) - expressive argument parser 
+ - [clibs/flag](https://github.com/clibs/flag) - Go style flag parsing
  - [clibs/ms](https://github.com/clibs/ms) - millisecond parser / formatter util
  - [clibs/bytes](https://github.com/clibs/bytes) - byte-length parser / formatter util
  - [clibs/term](https://github.com/clibs/term) - terminal utilities
