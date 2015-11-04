@@ -122,6 +122,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 
 ## Encoding/Decoding
 
+ - [clibs/rle](https://github.com/clibs/rle) - Run-length encoding
  - [clibs/snappy](https://github.com/clibs/snappy) - Snappy codec
  - [littlstar/uri.c](https://github.com/littlstar/uri.c) - URI Component encoder/decoder
  - [mbucc/chtmlescape](https://github.com/mbucc/chtmlescape) - HTML escape the characters '<', '>', '&', and '"'
