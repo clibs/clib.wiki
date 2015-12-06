@@ -233,6 +233,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [wooorm/stmr](https://github.com/wooorm/stmr) - Porter Stemmer CLI
  - [andik/makeheaders](https://github.com/andik/makeheaders.git) - make headers from .c source files (from http://www.hwaci.com/sw/mkhdr/)
  - [wooorm/levenshtein](https://github.com/wooorm/levenshtein) - Levenshtein’s string edit distance algorithm CLI
+ - [nilsding/cnsc](https://github.com/nilsding/cnsc) -  C No Scope Commits: Angular commits minus scope and stuff
 
 ## OS Specific
 
