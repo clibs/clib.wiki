@@ -149,6 +149,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/murmurhash.c](https://github.com/jwerle/murmurhash.c) - MurmurHash3 general hash bashed lookup function implementation
  - [clibs/sha1](https://github.com/clibs/sha1) - sha1 hash algorithm
  - [jb55/sha256.c](https://github.com/jb55/sha256.c) - sha256 hash algorithm
+ - [zackehh/siphash-c](https://github.com/zackehh/siphash-c) - SipHash hash algorithm
 
 ## Net
  - [aisk/libae](https://github.com/aisk/libae) - Async event loop library extract from from redis
