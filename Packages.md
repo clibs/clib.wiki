@@ -6,6 +6,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [nami-doc/strlen.c](https://github.com/Nami-Doc/strlen.c) - get a string's length
  - [jwerle/strsplit.h](https://github.com/jwerle/strsplit.h) - Split a string into a char array by a given delimiter
  - [jwerle/chfreq.c](https://github.com/jwerle/chfreq.c) - Compute character frequency in a string
+ - [hkjels/slug.c](https://github.com/hkjels/slug.c) - Create slug from a given string.
  - [stephenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
  - [stephenmathieson/occurrences.c](https://github.com/stephenmathieson/occurrences.c) - Count occurrences in a string
  - [stephenmathieson/path-join.c](https://github.com/stephenmathieson/path-join.c) - join a path
@@ -56,7 +57,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [thlorenz/gumbo-parser.c](https://github.com/thlorenz/gumbo-parser.c) - HTML5 parser
  - [thlorenz/log.h](https://github.com/thlorenz/log.h) - Minimal yet colorful logging lib
  - [sciascid/tree](https://github.com/sciascid/tree) - convenient wrapper around BSD sys/tree.h.
- - [hkjels/slug.c](https://github.com/hkjels/slug.c) - Create slug from a given string.
  - [clehner/chains](https://github.com/clehner/chains) - Markov chains
  - [Constellation/console-colors.c](https://github.com/Constellation/console-colors.c) - Write formatted string to console with colors
  - [stephenmathieson/expand-braces.c](https://github.com/stephenmathieson/expand-braces.c) - Simple shell-like brace expansion
