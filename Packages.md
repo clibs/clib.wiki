@@ -186,6 +186,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [tylertreat/chan](https://github.com/tylertreat/chan) - Pure C implementation of Go channels
  - [willemt/uv_multiplex](https://github.com/willemt/uv_multiplex) - Let's share one TCP socket across multiple threads
  - [willemt/bmon](https://github.com/willemt/bmon) - Batch work from multiple threads
+ - [guillermocalvo/exceptions4c](https://github.com/guillermocalvo/exceptions4c) - An exception handling framework for C
 
 ## Serialization
  - [willemt/heapless-bencode](https://github.com/willemt/heapless-bencode) - Bencode reader that doesn't use the heap
