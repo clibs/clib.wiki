@@ -172,6 +172,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [qute/qute](https://github.com/qute/qute) - AST generation library
  - [clibs/sophia](https://github.com/clibs/sophia) - modern embeddable key-value database
  - [tzador/gl-matrix](https://github.com/tzador/gl-matrix) - Matrix and Vector library for High Performance OpenGL apps
+ - [erf/stb](https://github.com/erf/stb) - stb single-file public domain libraries for C/C++
 
 ## Program flow
  - [jlcordeiro/threadpool](https://github.com/jlcordeiro/threadpool) - A simple thread pool implementation (POSIX)
