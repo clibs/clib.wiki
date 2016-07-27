@@ -239,7 +239,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [wooorm/levenshtein](https://github.com/wooorm/levenshtein) - Levenshtein’s string edit distance algorithm CLI
  - [nilsding/cnsc](https://github.com/nilsding/cnsc) -  C No Scope Commits: Angular commits minus scope and stuff
  - [glisy/glisy-earth](glisy/glisy-earth) - Glisy example rendering glsl-earth and using glsl-fog for fade in effects.
-k
  - [glisy/glsl-checker-blur](glisy/glsl-checker-blurk) - Glisy example using glsl-hash-blur and glsl-check from stack.gl
 
 ## OS Specific
