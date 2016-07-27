@@ -238,6 +238,9 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [andik/makeheaders](https://github.com/andik/makeheaders.git) - make headers from .c source files (from http://www.hwaci.com/sw/mkhdr/)
  - [wooorm/levenshtein](https://github.com/wooorm/levenshtein) - Levenshtein’s string edit distance algorithm CLI
  - [nilsding/cnsc](https://github.com/nilsding/cnsc) -  C No Scope Commits: Angular commits minus scope and stuff
+ - [glisy/glisy-earth](glisy/glisy-earth) - Glisy example rendering glsl-earth and using glsl-fog for fade in effects.
+k
+ - [glisy/glsl-checker-blur](glisy/glsl-checker-blurk) - Glisy example using glsl-hash-blur and glsl-check from stack.gl
 
 ## OS Specific
 
@@ -254,7 +257,18 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [MauroMombelli/TrigonomeC](https://github.com/MauroMombelli/TrigonomeC) - Basic implementation of 3d vector and quaternion
  - [MauroMombelli/FreeDCM](https://github.com/MauroMombelli/FreeDCM) - An implementation of Direct Cosine Matrix, a fast orientation algorithm
  - [willemt/minmax](https://github.com/willemt/minmax) - min and max functions
+ - [glisy/math](https://github.com/glisy/math) - Common linear algebra functions for OpenGL
+ - [littlstar/clamp](https://github.com/littlstar/clamp) - Macro to clamp a value between two other values
 
 ## AVR
 
  - [opal-instruments/max7219-avr](https://github.com/opal-instruments/max7219-avr) - max7219 LED Driver for AVR devices.
+
+## OpenGL
+
+ - [glisy/glfw-shell](https://github.com/glisy/glfw-shell) - Setup a GLFW context and render loop now
+ - [glisy/ease](https://github.com/glisy/ease) - Common easing functions
+ - [glisy/math](https://github.com/glisy/math) - Common linear algebra functions for OpenGL
+ - [littlstar/sop](https://github.com/littlstar/sop) - Simple OBJ Parser for deriving simplicial complexes and material data from .obj file formats exported from Blender/Max
+ - [littlstar/soil](https://github.com/littlstar/soil) - Simple OpenGL Image Library 
+
