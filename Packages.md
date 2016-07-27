@@ -266,6 +266,7 @@ k
 
 ## OpenGL
 
+ - [glisy/glisy](https://github.com/glisy/glisy) - Higher level operations for OpenGL
  - [glisy/glfw-shell](https://github.com/glisy/glfw-shell) - Setup a GLFW context and render loop now
  - [glisy/ease](https://github.com/glisy/ease) - Common easing functions
  - [glisy/math](https://github.com/glisy/math) - Common linear algebra functions for OpenGL
