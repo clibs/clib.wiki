@@ -118,6 +118,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/torrent-reader](https://github.com/willemt/torrent-reader) - Read torrent files
  - [mbucc/js0n](https://github.com/mbucc/js0n) - Parse JSON.
  - [jb55/field-range-parser.c](https://github.com/jb55/field-range-parser.c) - Parse field ranges (like cut)
+ - [jb55/querystring.c](https://github.com/jb55/querystring.c) - Querystring parser
  - [brendanashworth/http-parser](https://github.com/brendanashworth/http-parser) - http request/response parser for c
  - [h2non/semver.c](https://github.com/h2non/semver.c) - Semver 2.0 parser and render written in ANSI C
 
