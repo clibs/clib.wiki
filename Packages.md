@@ -73,6 +73,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [Gioyik/slim_color](https://github.com/Gioyik/slim_color) - Ultra simple C lib to output color
  - [nsf/termbox](https://github.com/nsf/termbox) - Powerful but simple library for writing text-based user interfaces
  - [noporpoise/sort_r](https://github.com/noporpoise/sort_r) - Portable re-entrant qsort (`qsort_r` / `qsort_s`)
+ - [kdmurray91/clogged](https://github.com/kdmurray91/clogged) - Configurable and pretty logging library
 
 ## Data structure
  - [yrmt/ArrayList] (https://github.com/yrmt/ArrayList) - doubly linked list based on BSD TAILQ
