@@ -153,6 +153,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/sha1](https://github.com/clibs/sha1) - sha1 hash algorithm
  - [jb55/sha256.c](https://github.com/jb55/sha256.c) - sha256 hash algorithm
  - [zackehh/siphash-c](https://github.com/zackehh/siphash-c) - SipHash hash algorithm
+ - [catb0t/fnv-hash](https://github.com/catb0t/fnv-hash) - Fowler/Noll/Vo non-cryptographic hash algorithms
 
 ## Net
  - [aisk/libae](https://github.com/aisk/libae) - Async event loop library extract from from redis
