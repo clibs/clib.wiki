@@ -138,6 +138,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [georgy7/zlib](https://github.com/georgy7/zlib) - A massively spiffy yet delicately unobtrusive compression library.
  - [lemire/simdcomp](https://github.com/lemire/simdcomp) - A simple C library for compressing lists of integers
  - [powturbo/TurboPFor](https://github.com/powturbo/TurboPFor) - Fastest Integer Compression + Direct Access w/o decompression
+ - [pepaslabs/hexify.c](https://github.com/pepaslabs/hexify.c) - Convert binary data into a hexidecimal string
 
 ## Filesystem
  - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
