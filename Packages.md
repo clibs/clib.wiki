@@ -74,6 +74,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [nsf/termbox](https://github.com/nsf/termbox) - Powerful but simple library for writing text-based user interfaces
  - [noporpoise/sort_r](https://github.com/noporpoise/sort_r) - Portable re-entrant qsort (`qsort_r` / `qsort_s`)
  - [kdmurray91/clogged](https://github.com/kdmurray91/clogged) - Configurable and pretty logging library
+ - [isty001/mem-pool](https://github.com/isty001/mem-pool) - Fix member sized, growing memory pool
 
 ## Data structure
  - [yrmt/ArrayList] (https://github.com/yrmt/ArrayList) - doubly linked list based on BSD TAILQ
