@@ -151,6 +151,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/tempdir.c](https://github.com/stephenmathieson/tempdir.c) - An implementation of Python's tempfile.tempdir algorithm
  - [willemt/pidfile](https://github.com/willemt/pidfile) - Create a pidfile
  - [cxong/tinydir](https://github.com/cxong/tinydir) - Lightweight, portable and easy to integrate C directory and file reader 
+ - [Isty001/copy](https://github.com/Isty001/copy) - Copies files, directories recursively
 
 ## Hashing
  - [jwerle/murmurhash.c](https://github.com/jwerle/murmurhash.c) - MurmurHash3 general hash bashed lookup function implementation
