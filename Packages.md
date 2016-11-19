@@ -112,6 +112,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/duraqueue](https://github.com/willemt/duraqueue) - Queue built to be durable under failure
  - [Gioyik/mapc](https://github.com/Gioyik/mapc) - C lib for mapping
  - [neylsongularte/simple-linked-list-c](https://github.com/neylsongularte/simple-linked-list-c) - Linked list implementation
+ - [htmk/Fat-Array](https://github.com/htmk/Fat-Array) - Dynamic arbitrary typed array using fat pointers and macros.
 
 ## Parsing
 
