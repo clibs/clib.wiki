@@ -125,6 +125,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jb55/querystring.c](https://github.com/jb55/querystring.c) - Querystring parser
  - [brendanashworth/http-parser](https://github.com/brendanashworth/http-parser) - http request/response parser for c
  - [h2non/semver.c](https://github.com/h2non/semver.c) - Semver 2.0 parser and render written in ANSI C
+ - [kgabis/parson](https://github.com/kgabis/parson) - Lightweight JSON library written in C.
+
 
 ## Encoding/Decoding
 
