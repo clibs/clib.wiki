@@ -76,6 +76,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [kdmurray91/clogged](https://github.com/kdmurray91/clogged) - Configurable and pretty logging library
  - [isty001/mem-pool](https://github.com/isty001/mem-pool) - Fix member sized, growing memory pool
  - [daddinuz/liblogger](https://github.com/daddinuz/liblogger) - An advanced logging library written in ANSI C
+ - [alebcay/metric](https://github.com/alebcay/metric) - Macros for converting between metric and customary units
 
 ## Data structure
  - [yrmt/ArrayList] (https://github.com/yrmt/ArrayList) - doubly linked list based on BSD TAILQ
