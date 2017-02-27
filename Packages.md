@@ -114,6 +114,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [Gioyik/mapc](https://github.com/Gioyik/mapc) - C lib for mapping
  - [neylsongularte/simple-linked-list-c](https://github.com/neylsongularte/simple-linked-list-c) - Linked list implementation
  - [htmk/Fat-Array](https://github.com/htmk/Fat-Array) - Dynamic arbitrary typed array using fat pointers and macros.
+ - [laserswald/dlist](https://github.com/laserswald/dlist) - Type safe double linked list in the style of BSD's queue.h
 
 ## Parsing
 
