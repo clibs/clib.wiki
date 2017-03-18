@@ -162,6 +162,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/murmurhash.c](https://github.com/jwerle/murmurhash.c) - MurmurHash3 general hash bashed lookup function implementation
  - [clibs/sha1](https://github.com/clibs/sha1) - sha1 hash algorithm
  - [jb55/sha256.c](https://github.com/jb55/sha256.c) - sha256 hash algorithm
+ - [aperezdc/hmac-sha256](https://github.com/aperezdc/hmac-sha256) - hmac-sha256 message authentication algorithm
  - [pepaslabs/rhash_md5.c](https://github.com/pepaslabs/rhash_md5.c) - md5 hash algorithm (from [RHash](http://rhash.anz.ru/))
  - [zackehh/siphash-c](https://github.com/zackehh/siphash-c) - SipHash hash algorithm
  - [catb0t/fnv-hash](https://github.com/catb0t/fnv-hash) - Fowler/Noll/Vo non-cryptographic hash algorithms
