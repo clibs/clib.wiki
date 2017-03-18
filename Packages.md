@@ -220,6 +220,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/cutest](https://github.com/willemt/cutest) - C unit testing
  - [jeradesign/MinUnit](https://github.com/jeradesign/MinUnit) - JTN002: A minimal unit testing framework for C
  - [compiler-dept/speck](https://github.com/compiler-dept/speck) - A small unit testing framework for C
+ - [aperezdc/apicheck](https://github.com/aperezdc/apicheck) - Assertion macros for checking function parameters
 
 ## Timing
  - [clibs/timestamp](https://github.com/clibs/timestamp) - millisecond resolution timestamps
@@ -285,4 +286,3 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [glisy/math](https://github.com/glisy/math) - Common linear algebra functions for OpenGL
  - [littlstar/sop](https://github.com/littlstar/sop) - Simple OBJ Parser for deriving simplicial complexes and material data from .obj file formats exported from Blender/Max
  - [littlstar/soil](https://github.com/littlstar/soil) - Simple OpenGL Image Library 
-
