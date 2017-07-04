@@ -274,6 +274,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/minmax](https://github.com/willemt/minmax) - min and max functions
  - [glisy/math](https://github.com/glisy/math) - Common linear algebra functions for OpenGL
  - [littlstar/clamp](https://github.com/littlstar/clamp) - Macro to clamp a value between two other values
+ - [catb0t/yacbnl](https://github.com/catb0t/yacbnl) - yet another C bignum library for C99
 
 ## AVR
 
