@@ -79,7 +79,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [alebcay/metric](https://github.com/alebcay/metric) - Macros for converting between metric and customary units
 
 ## Data structure
- - [yrmt/ArrayList] (https://github.com/yrmt/ArrayList) - doubly linked list based on BSD TAILQ
+ - [yrmt/ArrayList](https://github.com/yrmt/ArrayList) - doubly linked list based on BSD TAILQ
  - [clibs/hash](https://github.com/clibs/hash) - hash library built on zhash
  - [clibs/list](https://github.com/clibs/list) - simple doubly linked list
  - [clibs/red-black-tree](https://github.com/clibs/red-black-tree) - Generic red-black tree library (by Julienne Walker).
