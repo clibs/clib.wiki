@@ -157,6 +157,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/pidfile](https://github.com/willemt/pidfile) - Create a pidfile
  - [cxong/tinydir](https://github.com/cxong/tinydir) - Lightweight, portable and easy to integrate C directory and file reader 
  - [Isty001/copy](https://github.com/Isty001/copy) - Copies files, directories recursively
+ - [clibs/which](https://github.com/clibs/which) - Locate executable via `$PATH` or given string
 
 ## Hashing
  - [jwerle/murmurhash.c](https://github.com/jwerle/murmurhash.c) - MurmurHash3 general hash bashed lookup function implementation
