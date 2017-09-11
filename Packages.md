@@ -75,9 +75,10 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [noporpoise/sort_r](https://github.com/noporpoise/sort_r) - Portable re-entrant qsort (`qsort_r` / `qsort_s`)
  - [kdmurray91/clogged](https://github.com/kdmurray91/clogged) - Configurable and pretty logging library
  - [Isty001/mem-pool](https://github.com/isty001/mem-pool) - Fix member sized, growing memory pool
- - [daddinuz/liblogger](https://github.com/daddinuz/liblogger) - An advanced logging library written in ANSI C
  - [alebcay/metric](https://github.com/alebcay/metric) - Macros for converting between metric and customary units
  - [Isty001/dotenv-c](https://github.com/Isty001/dotenv-c) - .env loader for C
+ - [daddinuz/liblogger](https://github.com/daddinuz/liblogger) - **DEPRECATED** A logging library written in ANSI C
+ - [daddinuz/logger](https://github.com/daddinuz/logger) - A logging library written in C99
 
 ## Data structure
  - [yrmt/ArrayList](https://github.com/yrmt/ArrayList) - doubly linked list based on BSD TAILQ
@@ -224,6 +225,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jeradesign/MinUnit](https://github.com/jeradesign/MinUnit) - JTN002: A minimal unit testing framework for C
  - [compiler-dept/speck](https://github.com/compiler-dept/speck) - A small unit testing framework for C
  - [aperezdc/apicheck](https://github.com/aperezdc/apicheck) - Assertion macros for checking function parameters
+ - [daddinuz/traits](https://github.com/daddinuz/traits) - An assertions library written in C99
+ - [daddinuz/traits-unit](https://github.com/daddinuz/traits-unit) - A unittest framework written in C99
 
 ## Timing
  - [clibs/timestamp](https://github.com/clibs/timestamp) - millisecond resolution timestamps
