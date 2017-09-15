@@ -205,6 +205,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/uv_multiplex](https://github.com/willemt/uv_multiplex) - Let's share one TCP socket across multiple threads
  - [willemt/bmon](https://github.com/willemt/bmon) - Batch work from multiple threads
  - [guillermocalvo/exceptions4c](https://github.com/guillermocalvo/exceptions4c) - An exception handling framework for C
+ - [Mobiushorizons/closure_module](https://github.com/MobiusHorizons/closure_module) - Standardized callback interface.
 
 ## Serialization
  - [willemt/heapless-bencode](https://github.com/willemt/heapless-bencode) - Bencode reader that doesn't use the heap
