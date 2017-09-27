@@ -54,7 +54,7 @@ This follows the same format as `"dependencies"`, but will only be installed wit
 ```json
 {
   "development": {
-    "stephenmathieson/desribe.h": "*"
+    "stephenmathieson/describe.h": "*"
   }
 }
 ```
