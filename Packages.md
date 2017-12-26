@@ -117,6 +117,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [neylsongularte/simple-linked-list-c](https://github.com/neylsongularte/simple-linked-list-c) - Linked list implementation
  - [htmk/Fat-Array](https://github.com/htmk/Fat-Array) - Dynamic arbitrary typed array using fat pointers and macros.
  - [laserswald/dlist](https://github.com/laserswald/dlist) - Type safe double linked list in the style of BSD's queue.h
+ - [catb0t/sparse](https://github.com/catb0t/sparse) - Sparse arrays implemented by run-length-encoding regions of zeroes
 
 ## Parsing
 
