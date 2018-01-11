@@ -192,6 +192,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [tzador/gl-matrix](https://github.com/tzador/gl-matrix) - Matrix and Vector library for High Performance OpenGL apps
  - [erf/stb](https://github.com/erf/stb) - stb single-file public domain libraries for C/C++
  - [daddinuz/option](https://github.com/daddinuz/option) - Mimic Rust's Option type
+ - [jwerle/libara](https://github.com/jwerle/libara) - a library for constructing random access memory interfaces. Operations are asynchronous and are provided data structures for relaying memory between functions. It is built on top of libuv (libuv >= 1.x.x). It is inspired by Julian Gruber's [abstract-random-access](https://github.com/juliangruber/abstract-random-access).
 
 ## Program flow
  - [jlcordeiro/threadpool](https://github.com/jlcordeiro/threadpool) - A simple thread pool implementation (POSIX)
