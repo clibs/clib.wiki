@@ -118,6 +118,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [htmk/Fat-Array](https://github.com/htmk/Fat-Array) - Dynamic arbitrary typed array using fat pointers and macros.
  - [laserswald/dlist](https://github.com/laserswald/dlist) - Type safe double linked list in the style of BSD's queue.h
  - [catb0t/sparse](https://github.com/catb0t/sparse) - Sparse arrays implemented by run-length-encoding regions of zeroes
+ - [helloume/flat-tree.c](https://github.com/helloume/flat-tree.c) - A series of functions to map a binary tree to a list ported from flat-tree.
 
 ## Parsing
 
