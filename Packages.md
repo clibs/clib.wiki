@@ -81,6 +81,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [daddinuz/logger](https://github.com/daddinuz/logger) - A logging library written in C99
 
 ## Data structure
+ - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
  - [yrmt/ArrayList](https://github.com/yrmt/ArrayList) - doubly linked list based on BSD TAILQ
  - [clibs/hash](https://github.com/clibs/hash) - hash library built on zhash
  - [clibs/list](https://github.com/clibs/list) - simple doubly linked list
