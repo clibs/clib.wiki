@@ -79,6 +79,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [Isty001/dotenv-c](https://github.com/Isty001/dotenv-c) - .env loader for C
  - [daddinuz/liblogger](https://github.com/daddinuz/liblogger) - **DEPRECATED** A logging library written in ANSI C
  - [daddinuz/logger](https://github.com/daddinuz/logger) - A logging library written in C99
+ - [ararslan/termcolor-c](https://github.com/ararslan/termcolor-c) - Header-only ANSI C library for colored text output
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
