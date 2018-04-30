@@ -53,6 +53,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/usleep.h](https://github.com/jwerle/usleep.h) - usleep implementation using poll() or select()
  - [jwerle/libbacon](https://github.com/jwerle/libbacon) - A C implementation of the Baconian Cipher ! BACON
  - [jwerle/libbeaufort](https://github.com/jwerle/libbeaufort) - A C implementation of the Beaufort Cipher
+ - [madmurphy/libconfini](https://github.com/madmurphy/libconfini) - Yet another INI parser
  - [stephenmathieson/is-email.c](https://github.com/stephenmathieson/is-email.c) - Loosely validate an email address
  - [thlorenz/gumbo-parser.c](https://github.com/thlorenz/gumbo-parser.c) - HTML5 parser
  - [thlorenz/log.h](https://github.com/thlorenz/log.h) - Minimal yet colorful logging lib
