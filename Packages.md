@@ -204,7 +204,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/async.h](https://github.com/jwerle/async.h) - Asynchronous goodies built on libuv
  - [stephenmathieson/batch.c](https://github.com/stephenmathieson/batch.c) - Simple async batch using pthreads
  - [clibs/trigger](https://github.com/clibs/trigger) - Simple event handling library.
- - [thlorenz/ee.c](https://github.com/thlorenz/ee.c) - EventEmitter modeled after [nodejs event emitter](http://nodejs.org/api/events.html)
+ - [thlorenz/ee.c](https://github.com/thlorenz/ee.c) - EventEmitter modeled after nodejs event emitter
  - [stephenmathieson/emitter.c](https://github.com/stephenmathieson/emitter.c) - Tiny event emitter
  - [jwerle/throw.h](https://github.com/jwerle/throw.h) - Create and throw errors easily
  - [clibs/coro](https://github.com/clibs/coro) - Coroutines in C
@@ -235,7 +235,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [silentbicycle/greatest](https://github.com/silentbicycle/greatest) - A C unit testing library in 1 file. No dependencies, no dynamic allocation
  - [willemt/cutest](https://github.com/willemt/cutest) - C unit testing
  - [jeradesign/MinUnit](https://github.com/jeradesign/MinUnit) - JTN002: A minimal unit testing framework for C
- - [compiler-dept/speck](https://github.com/compiler-dept/speck) - A small unit testing framework for C
  - [aperezdc/apicheck](https://github.com/aperezdc/apicheck) - Assertion macros for checking function parameters
  - [daddinuz/traits](https://github.com/daddinuz/traits) - An assertions library written in C99
  - [daddinuz/traits-unit](https://github.com/daddinuz/traits-unit) - A unittest framework written in C99
@@ -265,7 +264,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [lavoiesl/osx-cpu-temp](https://github.com/lavoiesl/osx-cpu-temp) - Outputs current CPU temperature in °C for OSX
  - [clibs/entr](https://github.com/clibs/entr) - A utility for running arbitrary commands when files change
  - [stephenmathieson/ghi](https://github.com/stephenmathieson/ghi) - less opinionated clib-install for non clib-enabled repos
- - [remis-thoughts/shared-lib](https://github.com/remis-thoughts/shared_lib) - A cross=platform tool for generating compiler options when creating shared libraries
  - [jwerle/suri](https://github.com/jwerle/suri) - Set and get application URI schemes for OS X 
  - [wooorm/stmr](https://github.com/wooorm/stmr) - Porter Stemmer CLI
  - [andik/makeheaders](https://github.com/andik/makeheaders.git) - make headers from .c source files (from http://www.hwaci.com/sw/mkhdr/)
