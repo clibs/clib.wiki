@@ -200,6 +200,9 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [daddinuz/option](https://github.com/daddinuz/option) - Mimic Rust's Option type
  - [jwerle/libara](https://github.com/jwerle/libara) - a library for constructing random access memory interfaces. Operations are asynchronous and are provided data structures for relaying memory between functions. It is built on top of libuv (libuv >= 1.x.x). It is inspired by Julian Gruber's [abstract-random-access](https://github.com/juliangruber/abstract-random-access).
 
+## Preprocessor macros
+ - [madmurphy/zen.h](https://github.com/madmurphy/zen.h) - C preprocessor utilities
+
 ## Program flow
  - [jlcordeiro/threadpool](https://github.com/jlcordeiro/threadpool) - A simple thread pool implementation (POSIX)
  - [jwerle/async.h](https://github.com/jwerle/async.h) - Asynchronous goodies built on libuv
