@@ -138,6 +138,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [h2non/semver.c](https://github.com/h2non/semver.c) - Semver 2.0 parser and render written in ANSI C
  - [kgabis/parson](https://github.com/kgabis/parson) - Lightweight JSON library written in C.
  - [tay10r/mini-make](https://github.com/tay10r/mini-make) - Miniature Makefile parser, written in C.
+ - [septag/sjson](https://github.com/septag/sjson) - Lightweight single-file JSON library, written in C.
 
 ## Encoding/Decoding
 
