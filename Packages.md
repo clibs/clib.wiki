@@ -201,6 +201,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [erf/stb](https://github.com/erf/stb) - stb single-file public domain libraries for C/C++
  - [daddinuz/option](https://github.com/daddinuz/option) - Mimic Rust's Option type
  - [jwerle/libara](https://github.com/jwerle/libara) - a library for constructing random access memory interfaces. Operations are asynchronous and are provided data structures for relaying memory between functions. It is built on top of libuv (libuv >= 1.x.x). It is inspired by Julian Gruber's [abstract-random-access](https://github.com/juliangruber/abstract-random-access).
+ - [septag/sx](https://github.com/septag/sx) - Portable base library for C programmers, tailored for system programmers and game developers. Includes containers, hash-table, memory allocators, fibers, threading, random generator, timer, multi-threaded task scheduler, math (linear algebra/vector/matrix/tweening), etc..
 
 ## Preprocessor macros
  - [madmurphy/zen.h](https://github.com/madmurphy/zen.h) - C preprocessor utilities
