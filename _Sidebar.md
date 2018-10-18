@@ -15,8 +15,19 @@
 - [Data structure](https://github.com/clibs/clib/wiki/Packages#data-structure)
 - [Parsing](https://github.com/clibs/clib/wiki/Packages#parsing)
 - [Encoding/Decoding](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
-- [Encoding/Decoding](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
-- [Encoding/Decoding](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Filesystem](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Hashing](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Net](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Libraries](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Preprocessor macros](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Program flow](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Serialization](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Testing/Quality Assurance](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Timing](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Testing/Quality Assurance](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Testing/Quality Assurance](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+
+
 
 
 
