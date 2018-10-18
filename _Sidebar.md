@@ -8,6 +8,15 @@
 - [Understanding `package.json`](Explanation-of-package.json)
 - [Browse Packages](Packages)
 
+### Categories
+
+- [String Manipulation](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Utilities](https://github.com/clibs/clib/wiki/Packages#utilities)
+- [Data structure](https://github.com/clibs/clib/wiki/Packages#data-structure)
+- [Parsing](https://github.com/clibs/clib/wiki/Packages#parsing)
+- [Encoding/Decoding](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Encoding/Decoding](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Encoding/Decoding](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
 
 
 
