@@ -14,18 +14,26 @@
 - [Utilities](https://github.com/clibs/clib/wiki/Packages#utilities)
 - [Data structure](https://github.com/clibs/clib/wiki/Packages#data-structure)
 - [Parsing](https://github.com/clibs/clib/wiki/Packages#parsing)
-- [Encoding/Decoding](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
-- [Filesystem](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
-- [Hashing](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
-- [Net](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
-- [Libraries](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
-- [Preprocessor macros](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
-- [Program flow](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
-- [Serialization](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
-- [Testing/Quality Assurance](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Encoding/Decoding](https://github.com/clibs/clib/wiki/Packages#encodingdecoding)
+- [Filesystem](https://github.com/clibs/clib/wiki/Packages#filesystem)
+- [Hashing](https://github.com/clibs/clib/wiki/Packages#hashing)
+- [Net](https://github.com/clibs/clib/wiki/Packages#net)
+- [Libraries](https://github.com/clibs/clib/wiki/Packages#libraries)
+- [Preprocessor macros](https://github.com/clibs/clib/wiki/Packages#preprocessor-macros)
+- [Program flow](https://github.com/clibs/clib/wiki/Packages#program-flow)
+- [Serialization](https://github.com/clibs/clib/wiki/Packages#serialization)
+- [Testing/Quality Assurance](https://github.com/clibs/clib/wiki/Packages#testingquality-assurance)
 - [Timing](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
-- [Testing/Quality Assurance](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
-- [Testing/Quality Assurance](https://github.com/clibs/clib/wiki/Packages#string-manipulation)
+- [Executables](https://github.com/clibs/clib/wiki/Packages#executables)
+- [OS Specific](https://github.com/clibs/clib/wiki/Packages#os-specific)
+- [Plugins](https://github.com/clibs/clib/wiki/Packages#plugins)
+- [Math](https://github.com/clibs/clib/wiki/Packages#math)
+- [AVR](https://github.com/clibs/clib/wiki/Packages#avr)
+- [OpenGL](https://github.com/clibs/clib/wiki/Packages#opengl)
+- [Profiling](https://github.com/clibs/clib/wiki/Packages#profiling)
+
+
+
 
 
 
