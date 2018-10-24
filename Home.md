@@ -1,5 +1,56 @@
-Clib is a package manager for C.
+# Clib 
 
-* Install the executables [here](https://github.com/clibs/clib#installation)
-* Browse the available packages at [[Packages]]
-* Learn how to publish a package at [[Explanation-of-package.json]]
+[**Clib**][clib] is the Package manager for the C programming language. Basically is a suite of small C libraries that you can manually copy/paste into your projects, aimed at providing small, focused, discoverable “micro-libraries”.
+
+### Resources
+
+- [Installation](#installation)
+- [Understanding `package.json`](Explanation-of-package.json)
+- [Packages](Packages)
+- [Help](#help)
+- [Articles](#articles)
+
+### Installation
+
+  Expects [libcurl](http://curl.haxx.se/libcurl/) to be installed and linkable.
+
+  With [homebrew](https://github.com/Homebrew/homebrew):
+
+```sh
+$ brew install clib
+```
+
+  With git:
+
+```sh
+$ git clone https://github.com/clibs/clib.git /tmp/clib
+$ cd /tmp/clib
+$ make install
+```
+
+  Ubuntu:
+
+```sh  
+# install libcurl
+$ sudo apt-get install libcurl4-gnutls-dev -qq
+# clone
+$ git clone https://github.com/clibs/clib.git /tmp/clib && cd /tmp/clib
+# build
+$ make
+# put on path
+$ sudo make install
+```
+
+### Help
+
+- [Stack Overflow][stackoverflow]
+- [Gitter][gitter]
+
+### Articles
+
+  - [Introducing Clib](https://medium.com/code-adventures/b32e6e769cb3) - introduction to clib
+  - [The Advent of Clib: the C Package Manager](http://blog.ashworth.in/2014/10/19/the-advent-of-clib-the-c-package-manager.html) - overview article about clib
+
+[clib]: https://github.com/clibs/clib
+[stackoverflow]: http://stackoverflow.com/questions/tagged/clib
+[gitter]: https://gitter.im/clibs/clib
