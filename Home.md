@@ -43,6 +43,7 @@ $ sudo make install
 
 ### Help
 
+- [clibs.org][web]
 - [Stack Overflow][stackoverflow]
 - [Gitter][gitter]
 
@@ -51,6 +52,7 @@ $ sudo make install
   - [Introducing Clib](https://medium.com/code-adventures/b32e6e769cb3) - introduction to clib
   - [The Advent of Clib: the C Package Manager](http://blog.ashworth.in/2014/10/19/the-advent-of-clib-the-c-package-manager.html) - overview article about clib
 
+[web]: https://clibs.org
 [clib]: https://github.com/clibs/clib
 [stackoverflow]: http://stackoverflow.com/questions/tagged/clib
 [gitter]: https://gitter.im/clibs/clib
