@@ -211,7 +211,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/async.h](https://github.com/jwerle/async.h) - Asynchronous goodies built on libuv
  - [stephenmathieson/batch.c](https://github.com/stephenmathieson/batch.c) - Simple async batch using pthreads
  - [clibs/trigger](https://github.com/clibs/trigger) - Simple event handling library.
- - [thlorenz/ee.c](https://github.com/thlorenz/ee.c) - EventEmitter modeled after nodejs event emitter
  - [stephenmathieson/emitter.c](https://github.com/stephenmathieson/emitter.c) - Tiny event emitter
  - [jwerle/throw.h](https://github.com/jwerle/throw.h) - Create and throw errors easily
  - [clibs/coro](https://github.com/clibs/coro) - Coroutines in C
