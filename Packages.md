@@ -82,6 +82,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [daddinuz/logger](https://github.com/daddinuz/logger) - A logging library written in C99
  - [ararslan/termcolor-c](https://github.com/ararslan/termcolor-c) - Header-only ANSI C library for colored text output
  - [daddinuz/arena](https://github.com/daddinuz/arena) - Region based, expandable, memory allocator
+ - [abranhe/mergesort.c](https://github.com/abranhe/mergesort.c) - Merge sort algorithm implementation
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
