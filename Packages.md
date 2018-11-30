@@ -34,7 +34,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [gioyik/buffer-libc](https://github.com/Gioyik/buffer-libc) - Buffer C lib
  - [littlstar/trim.cc](https://github.com/littlstar/trim.cc) - C++ `std::string` trim util
  - [wooorm/levenshtein.c](https://github.com/wooorm/levenshtein.c) - Levenshtein’s string edit distance algorithm
-- [the-sushi/xstr](https://github.com/the-sushi/xstr) - A simple string library
+- [lib-x/xstr](https://github.com/lib-x/xstr) - A simple string library
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
