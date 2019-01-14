@@ -213,6 +213,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jlcordeiro/threadpool](https://github.com/jlcordeiro/threadpool) - A simple thread pool implementation (POSIX)
  - [jwerle/async.h](https://github.com/jwerle/async.h) - Asynchronous goodies built on libuv
  - [stephenmathieson/batch.c](https://github.com/stephenmathieson/batch.c) - Simple async batch using pthreads
+ - [ScientificC/errno](https://github.com/ScientificC/errno) - This repository contains some error handling modules used in the development of the libraries of [SciC](https://github.com/ScientificC)
  - [clibs/trigger](https://github.com/clibs/trigger) - Simple event handling library.
  - [stephenmathieson/emitter.c](https://github.com/stephenmathieson/emitter.c) - Tiny event emitter
  - [jwerle/throw.h](https://github.com/jwerle/throw.h) - Create and throw errors easily
