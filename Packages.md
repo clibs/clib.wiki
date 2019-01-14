@@ -292,6 +292,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 
 ## Math
 
+ - [ScientificC/cmathl](https://github.com/ScientificC/cmathl) - A pure-C math library with a great variety of mathematical functions. Seeks to be close to C89/C90 compliant for portability.
  - [jb55/bresenham-line.c](https://github.com/jb55/bresenham-line.c) - Bresenham's line drawing algorithm
  - [MauroMombelli/TrigonomeC](https://github.com/MauroMombelli/TrigonomeC) - Basic implementation of 3d vector and quaternion
  - [MauroMombelli/FreeDCM](https://github.com/MauroMombelli/FreeDCM) - An implementation of Direct Cosine Matrix, a fast orientation algorithm
