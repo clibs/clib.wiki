@@ -41,6 +41,12 @@ $ make
 $ sudo make install
 ```
 
+  With [Docker](https://hub.docker.com/r/abranhe/clib):
+
+```sh
+$ docker pull abranhe/clib
+```
+
 ### Help
 
 - [clibs.org][web]
