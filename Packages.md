@@ -124,7 +124,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [htmk/Fat-Array](https://github.com/htmk/Fat-Array) - Dynamic arbitrary typed array using fat pointers and macros.
  - [laserswald/dlist](https://github.com/laserswald/dlist) - Type safe double linked list in the style of BSD's queue.h
  - [catb0t/sparse](https://github.com/catb0t/sparse) - Sparse arrays implemented by run-length-encoding regions of zeroes
- - [helloume/flat-tree.c](https://github.com/helloume/flat-tree.c) - A series of functions to map a binary tree to a list ported from flat-tree.
+ - [arablocks/flat-tree.c](https://github.com/arablocks/flat-tree.c) - A series of functions to map a binary tree to a list ported from flat-tree.
+ - [jwerle/libmerkle](https://github.com/jwerle/libmerkle) - A C99 library for generating Merkle trees.
 
 ## Parsing
 
@@ -160,6 +161,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [pepaslabs/hexify.c](https://github.com/pepaslabs/hexify.c) - Convert binary data into a hexidecimal string
  - [aperezdc/ulid-c](https://github.com/aperezdc/ulid-c) - Create and encode ULIDs, Universal Lexicographically-sortable Identifiers.
  - [adricoin2010/UTF8-Iterator](https://github.com/adricoin2010/UTF8-Iterator) - Minimalist UTF8 Iterator for C and C++.
+ - [jwerle/libsleepfile](https://github.com/jwerle/libsleepfile) - A C99 library for interacting with SLEEP file storage.
 
 ## Filesystem
  - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
@@ -206,6 +208,10 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [daddinuz/option](https://github.com/daddinuz/option) - Mimic Rust's Option type
  - [jwerle/libara](https://github.com/jwerle/libara) - a library for constructing random access memory interfaces. Operations are asynchronous and are provided data structures for relaying memory between functions. It is built on top of libuv (libuv >= 1.x.x). It is inspired by Julian Gruber's [abstract-random-access](https://github.com/juliangruber/abstract-random-access).
  - [septag/sx](https://github.com/septag/sx) - Portable base library for C programmers, tailored for system programmers and game developers. Includes containers, hash-table, memory allocators, fibers, threading, random generator, timer, multi-threaded task scheduler, math (linear algebra/vector/matrix/tweening), etc..
+ - [jwerle/libnanoresource](https://github.com/jwerle/libnanoresource) - A C99 library for creating tiny async resources.
+ - [jwerle/libram](https://github.com/jwerle/libram) - A C99 library for creating random access memory interfaces.
+ - [jwerle/libras](https://github.com/jwerle/libras) - A C99 library for creating random access storage interfaces.
+ - [jwerle/libalru](https://github.com/jwerle/libalru) - libalru is a library for creating really fast numeric based LRU caches that leverage an optimized CRC-16-CCITT ported over from @mafintosh's array-lru.
 
 ## Preprocessor macros
  - [madmurphy/zen.h](https://github.com/madmurphy/zen.h) - C preprocessor utilities
