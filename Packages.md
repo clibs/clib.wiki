@@ -292,6 +292,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 ## OS Specific
 
  - [mattn/ansicolor-w32.c](https://github.com/mattn/ansicolor-w32.c) - ANSI color support on windows
+ - [onderweg/follow-the-sun](https://github.com/onderweg/follow-the-sun) - Automatic dark mode in macOS
 
 ## Plugins
 
