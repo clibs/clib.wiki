@@ -269,7 +269,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [visionmedia/watch](https://github.com/visionmedia/watch) - periodically execute commands
  - [visionmedia/mon](https://github.com/visionmedia/mon) - simple process monitoring
  - [visionmedia/histo](https://github.com/visionmedia/histo) - display histograms from static or streaming input
- - [jb55/extname](https://github.com/jb55/extname) - get file extensions from arguments, see [jb55/extname.c](https://github.com/jb55/extname.c) for library
+ - [jb55/extname](https://github.com/jb55/extname) - get file extensions from arguments
  - [jb55/samp](https://github.com/jb55/samp) - Sample input given some probability
  - [jb55/pidpath](https://github.com/jb55/pidpath) - Get the executable path from a pid on OSX
  - [sphia/sphia](https://github.com/sphia/sphia) - Command line utility for operations on a sophia database
@@ -283,7 +283,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [stephenmathieson/ghi](https://github.com/stephenmathieson/ghi) - less opinionated clib-install for non clib-enabled repos
  - [jwerle/suri](https://github.com/jwerle/suri) - Set and get application URI schemes for OS X 
  - [wooorm/stmr](https://github.com/wooorm/stmr) - Porter Stemmer CLI
- - [andik/makeheaders](https://github.com/andik/makeheaders.git) - make headers from .c source files (from http://www.hwaci.com/sw/mkhdr/)
+ - [andik/makeheaders](https://github.com/andik/makeheaders.git) - make headers from .c source files
  - [wooorm/levenshtein](https://github.com/wooorm/levenshtein) - Levenshtein’s string edit distance algorithm CLI
  - [nilsding/cnsc](https://github.com/nilsding/cnsc) -  C No Scope Commits: Angular commits minus scope and stuff
  - [glisy/glisy-earth](glisy/glisy-earth) - Glisy example rendering glsl-earth and using glsl-fog for fade in effects.
