@@ -128,6 +128,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [catb0t/sparse](https://github.com/catb0t/sparse) - Sparse arrays implemented by run-length-encoding regions of zeroes
  - [arablocks/flat-tree.c](https://github.com/arablocks/flat-tree.c) - A series of functions to map a binary tree to a list ported from flat-tree.
  - [jwerle/libmerkle](https://github.com/jwerle/libmerkle) - A C99 library for generating Merkle trees.
+ - [rikvdh/zabuffer](https://github.com/rikvdh/zabuffer) - A Zero-allocation buffer handling library for low-memory applications.
 
 ## Parsing
 
