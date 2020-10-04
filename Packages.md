@@ -201,6 +201,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/amp](https://github.com/clibs/amp) - Abstract Message Protocol C implementation
  - [littlstar/request.cc](https://github.com/littlstar/request.cc) - libcurl-backed HTTP request library for C++
  - [daddinuz/http](https://github.com/daddinuz/http) - Http requests made easier
+ - [aperezdc/netdial](https://github.com/aperezdc/netdial) - Utility library to simplify socket setup code
 
 ## Libraries
  - [clibs/uv](https://github.com/clibs/uv) - Cross-platform asychronous I/O
