@@ -191,6 +191,9 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [zackehh/siphash-c](https://github.com/zackehh/siphash-c) - SipHash hash algorithm
  - [catb0t/fnv-hash](https://github.com/catb0t/fnv-hash) - Fowler/Noll/Vo non-cryptographic hash algorithms
 
+## Encryption
+ - [veqtrus/vial_aes](https://github.com/veqtrus/vial_aes) - AES block cipher with ECB, CBC, CTR, EAX and CMAC
+
 ## Net
  - [aisk/libae](https://github.com/aisk/libae) - Async event loop library extract from from redis
  - [jb55/anet.c](https://github.com/jb55/anet.c) - Basic TCP socket stuff made a bit less boring
