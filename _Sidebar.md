@@ -17,6 +17,7 @@
 - [Encoding/Decoding](https://github.com/clibs/clib/wiki/Packages#encodingdecoding)
 - [Filesystem](https://github.com/clibs/clib/wiki/Packages#filesystem)
 - [Hashing](https://github.com/clibs/clib/wiki/Packages#hashing)
+- [Encryption](https://github.com/clibs/clib/wiki/Packages#encryption)
 - [Net](https://github.com/clibs/clib/wiki/Packages#net)
 - [Libraries](https://github.com/clibs/clib/wiki/Packages#libraries)
 - [Preprocessor macros](https://github.com/clibs/clib/wiki/Packages#preprocessor-macros)
