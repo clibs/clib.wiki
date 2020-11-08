@@ -192,7 +192,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [catb0t/fnv-hash](https://github.com/catb0t/fnv-hash) - Fowler/Noll/Vo non-cryptographic hash algorithms
 
 ## Encryption
- - [veqtrus/vial_aes](https://github.com/veqtrus/vial_aes) - AES block cipher with ECB, CBC, CTR, EAX and CMAC
+ - [veqtrus/vial_aes](https://github.com/veqtrus/vial_aes) - AES block cipher with ECB, CBC, CTR, EAX encryption/ decryption and CMAC authentication
 
 ## Net
  - [aisk/libae](https://github.com/aisk/libae) - Async event loop library extract from from redis
