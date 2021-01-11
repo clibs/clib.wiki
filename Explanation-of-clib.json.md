@@ -1,6 +1,6 @@
 clib.json files contain a single JSON dictionary with the following keys:
 
-**Note**: clib.json might be named as package.json in older repos, but now it's strongly discouraged to do so.
+_Note: clib.json might be named as package.json in older repos, but now it's strongly discouraged to do so._
 
 ### name
 
