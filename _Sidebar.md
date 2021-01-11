@@ -5,7 +5,7 @@
 #### Package manager for the C programming language
 
 - [Installation](https://github.com/clibs/clib#installation)
-- [Understanding `package.json`](Explanation-of-package.json)
+- [Understanding `clib.json`](Explanation-of-clib.json)
 - [Browse Packages](Packages)
 
 ### Categories
