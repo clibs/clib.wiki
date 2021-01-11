@@ -1,5 +1,7 @@
 clib.json files contain a single JSON dictionary with the following keys:
 
+Note: clib.json might be named as package.json in older repos, but now it's strongly discouraged to do so.
+
 ### name
 
 The name of the package. Should be lowercase and match the regular expression `/^[0-9a-z-_]+$/`.
