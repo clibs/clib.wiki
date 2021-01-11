@@ -5,7 +5,7 @@
 ### Resources
 
 - [Installation](#installation)
-- [Understanding `clib.json`](Explanation-of-package.json)
+- [Understanding `clib.json`](Explanation-of-clib.json)
 - [Packages](Packages)
 - [Help](#help)
 - [Articles](#articles)
