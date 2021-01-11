@@ -1,4 +1,4 @@
-package.json files contain a single JSON dictionary with the following keys:
+clib.json files contain a single JSON dictionary with the following keys:
 
 ### name
 
