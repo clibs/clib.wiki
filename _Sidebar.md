@@ -6,6 +6,7 @@
 
 - [Installation](https://github.com/clibs/clib#installation)
 - [Understanding `clib.json`](Explanation-of-clib.json)
+- [Command Line Interface](Command-Line-Interface)
 - [Browse Packages](Packages)
 
 ### Categories
