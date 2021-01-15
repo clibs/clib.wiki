@@ -1,4 +1,4 @@
-Clib's command line interface has multiple utilities to install, and build your dependencies.
+Clib's command line interface has multiple utilities to install, and build your dependencies. For further options see `-h` of the given command.
 
 ## clib init
 
