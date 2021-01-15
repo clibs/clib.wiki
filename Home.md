@@ -7,6 +7,7 @@
 - [Installation](#installation)
 - [Understanding `clib.json`](Explanation-of-clib.json)
 - [Packages](Packages)
+- [Command Line Interface](Command-Line-Interface)
 - [Help](#help)
 - [Articles](#articles)
 
