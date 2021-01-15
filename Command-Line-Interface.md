@@ -4,8 +4,6 @@ Clib's command line interface has multiple utilities to install, and build your 
 
 You can create a basic [`clib.json`](https://github.com/clibs/clib/wiki/Explanation-of-clib.json) with it.
 
-Options:
-
 ## clib install
 
 Installs a package.
