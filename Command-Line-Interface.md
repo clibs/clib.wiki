@@ -30,4 +30,4 @@ This will execute `make` for a package with -C set to the Makefile specified in 
 
 ## clib search
 
-Packages added to the [registry](https://github.com/clibs/clib/wiki/Packages) can be search by this command.
+Packages added to the [registry](https://github.com/clibs/clib/wiki/Packages) can be searched by this command.
