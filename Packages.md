@@ -88,6 +88,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [abranhe/mergesort.c](https://github.com/abranhe/mergesort.c) - Merge sort algorithm implementation
  - [bonedaddy/ulog](https://github.com/bonedaddy/ulog) - Lightweight and threadsafe logger with color coded text and optional file logging
  - [aperezdc/clog](https://github.com/aperezdc/clog) - Simple logger which does not allocate memory and can be configured at runtime using environment variables.
+ - [clibs/linenoise](https://github.com/clibs/linenoise) - A minimal, zero-config, BSD licensed, readline replacement used in Redis, MongoDB, and Android.
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
