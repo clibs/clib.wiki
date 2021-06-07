@@ -225,6 +225,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/libram](https://github.com/jwerle/libram) - A C99 library for creating random access memory interfaces.
  - [jwerle/libras](https://github.com/jwerle/libras) - A C99 library for creating random access storage interfaces.
  - [jwerle/libalru](https://github.com/jwerle/libalru) - libalru is a library for creating really fast numeric based LRU caches that leverage an optimized CRC-16-CCITT ported over from @mafintosh's array-lru.
+ - [andrerenaud/pdfgen](https://github.com/AndreRenaud/PDFGen) - A minimalistic C99 library for creating PDF document.
 
 ## Preprocessor macros
  - [madmurphy/zen.h](https://github.com/madmurphy/zen.h) - C preprocessor utilities
