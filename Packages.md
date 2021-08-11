@@ -168,7 +168,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [powturbo/TurboPFor](https://github.com/powturbo/TurboPFor) - Fastest Integer Compression + Direct Access w/o decompression
  - [pepaslabs/hexify.c](https://github.com/pepaslabs/hexify.c) - Convert binary data into a hexidecimal string
  - [aperezdc/ulid-c](https://github.com/aperezdc/ulid-c) - Create and encode ULIDs, Universal Lexicographically-sortable Identifiers.
- - [adricoin2010/UTF8-Iterator](https://github.com/adricoin2010/UTF8-Iterator) - Minimalist UTF8 Iterator for C and C++.
  - [jwerle/libsleepfile](https://github.com/jwerle/libsleepfile) - A C99 library for interacting with SLEEP file storage.
 
 ## Filesystem
