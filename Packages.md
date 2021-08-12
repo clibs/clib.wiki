@@ -133,6 +133,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/libmerkle](https://github.com/jwerle/libmerkle) - A C99 library for generating Merkle trees.
  - [rikvdh/zabuffer](https://github.com/rikvdh/zabuffer) - A Zero-allocation buffer handling library for low-memory applications.
  - [rikvdh/zringbuf](https://github.com/rikvdh/zringbuf) - A Zero-allocation ring-buffer library for low-memory applications.
+ - [robusgauli/cvector](https://github.com/robusgauli/cvector) - A Generic dynamic vector implementation with Iterator addon.
 
 ## Parsing
 
