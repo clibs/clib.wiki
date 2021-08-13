@@ -239,6 +239,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/trigger](https://github.com/clibs/trigger) - Simple event handling library.
  - [stephenmathieson/emitter.c](https://github.com/stephenmathieson/emitter.c) - Tiny event emitter
  - [jwerle/throw.h](https://github.com/jwerle/throw.h) - Create and throw errors easily
+ - [4thel00z/cry.h](https://github.com/4thel00z/cry.h) - Cry about your program (like throw.h) but with colors
  - [clibs/coro](https://github.com/clibs/coro) - Coroutines in C
  - [tylertreat/chan](https://github.com/tylertreat/chan) - Pure C implementation of Go channels
  - [trws/libdefer](https://github.com/trws/libdefer) - Go-style defer in C
