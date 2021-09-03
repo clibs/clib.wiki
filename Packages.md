@@ -134,6 +134,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [rikvdh/zabuffer](https://github.com/rikvdh/zabuffer) - A Zero-allocation buffer handling library for low-memory applications.
  - [rikvdh/zringbuf](https://github.com/rikvdh/zringbuf) - A Zero-allocation ring-buffer library for low-memory applications.
  - [robusgauli/cvector](https://github.com/robusgauli/cvector) - A Generic dynamic vector implementation with Iterator addon.
+ - [robusgauli/cset](https://github.com/robusgauli/cset) - Type safe, Generic & Fast as F**K Set Data structure (uses XXHash).
  - [4thel00z/env.h](https://github.com/4thel00z/env.h) - Utilities to nicely interact with the environment variables.
 ## Parsing
 
