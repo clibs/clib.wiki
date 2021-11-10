@@ -89,6 +89,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [bonedaddy/ulog](https://github.com/bonedaddy/ulog) - Lightweight and threadsafe logger with color coded text and optional file logging
  - [aperezdc/clog](https://github.com/aperezdc/clog) - Simple logger which does not allocate memory and can be configured at runtime using environment variables.
  - [clibs/linenoise](https://github.com/clibs/linenoise) - A minimal, zero-config, BSD licensed, readline replacement used in Redis, MongoDB, and Android.
+ - [MatthewZito/lib.thread](https://github.com/MatthewZito/lib.thread) - Bespoke POSIX threads, mutexes, wait queues, thread pools, and semaphores for the C programming language.
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
