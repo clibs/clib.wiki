@@ -138,6 +138,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [robusgauli/cset](https://github.com/robusgauli/cset) - Type safe, Generic & Fast as F**K Set Data structure (uses XXHash).
  - [4thel00z/env.h](https://github.com/4thel00z/env.h) - Utilities to nicely interact with the environment variables.
  - [MatthewZito/lib.cartilage](https://github.com/MatthewZito/lib.cartilage) - A library of various linked list data structures.
+ - [MatthewZito/lib.envoy](https://github.com/MatthewZito/lib.envoy) - Thread-safe notification chains.
+
 ## Parsing
 
  - [clibs/logfmt](https://github.com/clibs/logfmt) - fast logfmt parser.
