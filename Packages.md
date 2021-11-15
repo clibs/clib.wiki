@@ -36,6 +36,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [wooorm/levenshtein.c](https://github.com/wooorm/levenshtein.c) - Levenshtein’s string edit distance algorithm
  - [lib-x/xstr](https://github.com/lib-x/xstr) - A simple public domain string library
  - [aperezdc/dbuf](https://github.com/aperezdc/dbuf) - Resizable data buffer.
+ - [promovicz/abortf](https://github.com/promovicz/abortf) - Printing and formatting versions of abort
+ - [promovicz/msprintf](https://github.com/promovicz/msprintf) - Allocating versions of sprintf
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
