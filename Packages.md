@@ -93,6 +93,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/linenoise](https://github.com/clibs/linenoise) - A minimal, zero-config, BSD licensed, readline replacement used in Redis, MongoDB, and Android.
  - [MatthewZito/lib.thread](https://github.com/MatthewZito/lib.thread) - Bespoke POSIX threads, mutexes, wait queues, thread pools, and semaphores for the C programming language.
  - [MatthewZito/lib.chron](https://github.com/MatthewZito/lib.chron) - Timers, hierarchical wheels, and event scheduling utilities.
+ - [promovicz/ptralign](https://github.com/promovicz/ptralign) - Standard-like function for pointer alignment
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
