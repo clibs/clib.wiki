@@ -36,8 +36,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [wooorm/levenshtein.c](https://github.com/wooorm/levenshtein.c) - Levenshtein’s string edit distance algorithm
  - [lib-x/xstr](https://github.com/lib-x/xstr) - A simple public domain string library
  - [aperezdc/dbuf](https://github.com/aperezdc/dbuf) - Resizable data buffer.
- - [promovicz/abortf](https://github.com/promovicz/abortf) - Printing and formatting versions of abort
- - [promovicz/msprintf](https://github.com/promovicz/msprintf) - Allocating versions of sprintf
+ - [promsize/abortf](https://github.com/promsize/abortf) - Printing and formatting versions of abort
+ - [promsize/msprintf](https://github.com/promsize/msprintf) - Allocating versions of sprintf
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
@@ -93,7 +93,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/linenoise](https://github.com/clibs/linenoise) - A minimal, zero-config, BSD licensed, readline replacement used in Redis, MongoDB, and Android.
  - [MatthewZito/lib.thread](https://github.com/MatthewZito/lib.thread) - Bespoke POSIX threads, mutexes, wait queues, thread pools, and semaphores for the C programming language.
  - [MatthewZito/lib.chron](https://github.com/MatthewZito/lib.chron) - Timers, hierarchical wheels, and event scheduling utilities.
- - [promovicz/ptralign](https://github.com/promovicz/ptralign) - Standard-like function for pointer alignment
+ - [promsize/memalign](https://github.com/promsize/memalign) - Standard-like functions for pointer alignment
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
