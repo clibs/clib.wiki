@@ -160,7 +160,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [tay10r/mini-make](https://github.com/tay10r/mini-make) - Miniature Makefile parser, written in C.
  - [septag/sjson](https://github.com/septag/sjson) - Lightweight single-file JSON library, written in C.
  - [rikvdh/matching](https://github.com/rikvdh/matching) - String-based parser based on matching strings for interpreting and handling string-based interfaces.
- - [https://github.com/hyperrealm/libconfig] - Lightweight fully reentrant configuration parsing library well suited to memory-constrained systems.
+ - [hyperrealm/libconfig](https://github.com/hyperrealm/libconfig) - Lightweight fully reentrant configuration parsing library well suited to memory-constrained systems.
 
 ## Encoding/Decoding
 
