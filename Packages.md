@@ -112,6 +112,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/array-avl-tree](https://github.com/willemt/array-avl-tree) - self balancing tree
  - [willemt/linked-list-hashmap](https://github.com/willemt/linked-list-hashmap) - hashmap that uses linked lists for managing collisions
  - [willemt/quadratic-probing-hashmap](https://github.com/willemt/quadratic-probing-hashmap) - hashmap that uses quadratic probing (open addressing) for managing collisions
+ - [DavidLeeds/hashmap](https://github.com/DavidLeeds/hashmap) - templated and type-safe hashmap using open addressing and linear probing for collision resolution.
  - [rxi/vec](https://github.com/rxi/vec) - dynamic array
  - [jlcordeiro/cmap](https://github.com/jlcordeiro/cmap) - map with string keys
  - [willemt/skiplist](https://github.com/willemt/skiplist) - Dictionary implemented through a skiplist
