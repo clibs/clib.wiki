@@ -1,7 +1,5 @@
 List of available packages. This page is mined to populate `clib-search(1)`. 
 
-Can I really edit this? Is that safe?
-
 ## String manipulation
  - [clibs/buffer](https://github.com/clibs/buffer) - tiny c-string library
  - [nami-doc/trim.c](https://github.com/Nami-Doc/trim.c) - trim a string, in place
