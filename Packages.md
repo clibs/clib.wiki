@@ -1,0 +1,356 @@
+List of available packages. This page is mined to populate `clib-search(1)`. 
+
+## String manipulation
+ - [clibs/buffer](https://github.com/clibs/buffer) - tiny c-string library
+ - [nami-doc/trim.c](https://github.com/Nami-Doc/trim.c) - trim a string, in place
+ - [nami-doc/strlen.c](https://github.com/Nami-Doc/strlen.c) - get a string's length
+ - [jwerle/strsplit.h](https://github.com/jwerle/strsplit.h) - Split a string into a char array by a given delimiter
+ - [jwerle/chfreq.c](https://github.com/jwerle/chfreq.c) - Compute character frequency in a string
+ - [hkjels/slug.c](https://github.com/hkjels/slug.c) - Create slug from a given string.
+ - [stephenmathieson/case.c](https://github.com/stephenmathieson/case.c) - string case conversion
+ - [stephenmathieson/occurrences.c](https://github.com/stephenmathieson/occurrences.c) - Count occurrences in a string
+ - [stephenmathieson/path-join.c](https://github.com/stephenmathieson/path-join.c) - join a path
+ - [stephenmathieson/path-normalize.c](https://github.com/stephenmathieson/path-normalize.c) - normalize a path
+ - [jb55/extname.c](https://github.com/jb55/extname.c) - get the extension of a file from a path
+ - [stephenmathieson/rot13.c](https://github.com/stephenmathieson/rot13.c) - Simple ROT13
+ - [stephenmathieson/str-ends-with.c](https://github.com/stephenmathieson/str-ends-with.c) - Check if a string ends with another string
+ - [stephenmathieson/str-flatten.c](https://github.com/stephenmathieson/str-flatten.c) - Flatten a char array
+ - [stephenmathieson/str-replace.c](https://github.com/stephenmathieson/str-replace.c) - string replacement
+ - [stephenmathieson/str-starts-with.c](https://github.com/stephenmathieson/str-starts-with.c) - Check if a string starts with another string
+ - [stephenmathieson/substr.c](https://github.com/stephenmathieson/substr.c) - Get a substring of a string
+ - [stephenmathieson/trim.c](https://github.com/stephenmathieson/trim.c) - string trim with `left` and `right` support
+ - [dhobsd/vstring](https://github.com/dhobsd/vstring) - A simple string building API for C
+ - [chrisdew/sds](https://github.com/chrisdew/sds) - Antirez's Simple Dynamic Strings library
+ - [michaelrhodes/path-basename.c](https://github.com/michaelrhodes/path-basename.c) - Find the last portion of a path. Similar to Node’s path.basename method.
+ - [movesmyers/str-truncate.c](https://github.com/movesmyers/str-truncate.c) - Simple string truncation
+ - [clibs/wildcardcmp](https://github.com/clibs/wildcardcmp) - Simple wildcard string comparison for C
+ - [littlstar/asprintf.c](https://github.com/littlstar/asprintf.c) - asprintf() implementation
+ - [clibs/strndup](https://github.com/clibs/strndup) - Safe implementation of strndup
+ - [clibs/strdup](https://github.com/clibs/strdup) - Safe implementation of strdup
+ - [mattn/wcwidth](https://github.com/mattn/wcwidth.c) - Determine columns needed for a wide character
+ - [TingPing/ustring](https://github.com/TingPing/ustring) - Utils for safely handling utf8 strings.
+ - [movesmyers/char-indices.c](https://github.com/movesmyers/char_indices.c) - Get an array of indices where a character exists in a string
+ - [wooorm/stmr.c](https://github.com/wooorm/stmr.c) - Porter Stemmer algorithm
+ - [gioyik/buffer-libc](https://github.com/Gioyik/buffer-libc) - Buffer C lib
+ - [littlstar/trim.cc](https://github.com/littlstar/trim.cc) - C++ `std::string` trim util
+ - [wooorm/levenshtein.c](https://github.com/wooorm/levenshtein.c) - Levenshtein’s string edit distance algorithm
+ - [lib-x/xstr](https://github.com/lib-x/xstr) - A simple public domain string library
+ - [aperezdc/dbuf](https://github.com/aperezdc/dbuf) - Resizable data buffer.
+ - [promsize/abortf](https://github.com/promsize/abortf) - Printing and formatting versions of abort
+ - [promsize/msprintf](https://github.com/promsize/msprintf) - Allocating versions of sprintf
+
+## Utilities
+ - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
+ - [clibs/unlikely](https://github.com/clibs/unlikely) - gcc branch prediction macros 
+ - [aperezdc/cflag](https://github.com/aperezdc/cflag) - Non-allocating command line flag parser
+ - [clibs/commander](https://github.com/clibs/commander) - expressive argument parser 
+ - [clibs/flag](https://github.com/clibs/flag) - Go style flag parsing
+ - [clibs/ms](https://github.com/clibs/ms) - millisecond parser / formatter util
+ - [clibs/bytes](https://github.com/clibs/bytes) - byte-length parser / formatter util
+ - [clibs/term](https://github.com/clibs/term) - terminal utilities
+ - [clibs/inih](https://github.com/clibs/inih) - INI parser
+ - [jb55/rotate-bits.h](https://github.com/jb55/rotate-bits.h) - bitwise rotations
+ - [jwerle/url.h](https://github.com/jwerle/url.h) - Parse URLs in C much like Node's url module.
+ - [doches/progressbar](https://github.com/doches/progressbar) - A library for displaying command-line progress bars
+ - [jwerle/progress.h](https://github.com/jwerle/progress.h) - Progress display lib for c
+ - [jwerle/repl.h](https://github.com/jwerle/repl.h) - Create a repl with eval/print/error hooks with given stdin, stdout, and stderr streams
+ - [jwerle/getch.c](https://github.com/jwerle/getch.c) - getch() implementation
+ - [jwerle/usleep.h](https://github.com/jwerle/usleep.h) - usleep implementation using poll() or select()
+ - [jwerle/libbacon](https://github.com/jwerle/libbacon) - A C implementation of the Baconian Cipher ! BACON
+ - [jwerle/libbeaufort](https://github.com/jwerle/libbeaufort) - A C implementation of the Beaufort Cipher
+ - [madmurphy/libconfini](https://github.com/madmurphy/libconfini) - Yet another INI parser
+ - [stephenmathieson/is-email.c](https://github.com/stephenmathieson/is-email.c) - Loosely validate an email address
+ - [thlorenz/gumbo-parser.c](https://github.com/thlorenz/gumbo-parser.c) - HTML5 parser
+ - [thlorenz/log.h](https://github.com/thlorenz/log.h) - Minimal yet colorful logging lib
+ - [sciascid/tree](https://github.com/sciascid/tree) - convenient wrapper around BSD sys/tree.h.
+ - [clehner/chains](https://github.com/clehner/chains) - Markov chains
+ - [Constellation/console-colors.c](https://github.com/Constellation/console-colors.c) - Write formatted string to console with colors
+ - [stephenmathieson/expand-braces.c](https://github.com/stephenmathieson/expand-braces.c) - Simple shell-like brace expansion
+ - [stephenmathieson/wiki-registry.c](https://github.com/stephenmathieson/wiki-registry.c) - Turn a GitHub wiki page into a package registry
+ - [xythobuz/serial](https://github.com/xythobuz/serial) - POSIX serial port interface with optional flow control support.
+ - [lukedeo/cmd-parser](https://github.com/lukedeo/cmd-parser) - A Lightweight, header-only commandline parser
+ - [clibs/mt19937ar](https://github.com/clibs/mt19937ar) - Mersenne Twister random number generator
+ - [willemt/config-re](https://github.com/willemt/config-re) - Data structure allows your program to be configured
+ - [brendanashworth/genpassword.c](https://github.com/brendanashworth/genpassword.c) - Random password generating library
+ - [clibs/dumpasn1](https://github.com/clibs/dumpasn1) - Displays contents of ASN.1 encoded data
+ - [orangeduck/LuaAutoC](https://github.com/orangeduck/LuaAutoC) - Automagically use C Functions and Structs with the Lua API 
+ - [Gioyik/color-sh](https://github.com/Gioyik/color-sh) - Display colors on your terminal
+ - [Gioyik/c_printf](https://github.com/Gioyik/c_printf) - Color C lib for printf
+ - [Gioyik/slim_color](https://github.com/Gioyik/slim_color) - Ultra simple C lib to output color
+ - [nsf/termbox](https://github.com/nsf/termbox) - Powerful but simple library for writing text-based user interfaces
+ - [noporpoise/sort_r](https://github.com/noporpoise/sort_r) - Portable re-entrant qsort (`qsort_r` / `qsort_s`)
+ - [kdmurray91/clogged](https://github.com/kdmurray91/clogged) - Configurable and pretty logging library
+ - [Isty001/mem-pool](https://github.com/isty001/mem-pool) - Dynamic memory pool implementation, for reusable fixed, or variable sized memory blocks, using pthread mutex locks
+ - [alebcay/metric](https://github.com/alebcay/metric) - Macros for converting between metric and customary units
+ - [Isty001/dotenv-c](https://github.com/Isty001/dotenv-c) - .env loader for C
+ - [daddinuz/liblogger](https://github.com/daddinuz/liblogger) - **DEPRECATED** A logging library written in ANSI C
+ - [daddinuz/logger](https://github.com/daddinuz/logger) - A logging library written in C99
+ - [ararslan/termcolor-c](https://github.com/ararslan/termcolor-c) - Header-only ANSI C library for colored text output
+ - [daddinuz/arena](https://github.com/daddinuz/arena) - Region based, expandable, memory allocator
+ - [abranhe/mergesort.c](https://github.com/abranhe/mergesort.c) - Merge sort algorithm implementation
+ - [bonedaddy/ulog](https://github.com/bonedaddy/ulog) - Lightweight and threadsafe logger with color coded text and optional file logging
+ - [aperezdc/clog](https://github.com/aperezdc/clog) - Simple logger which does not allocate memory and can be configured at runtime using environment variables.
+ - [clibs/linenoise](https://github.com/clibs/linenoise) - A minimal, zero-config, BSD licensed, readline replacement used in Redis, MongoDB, and Android.
+ - [MatthewZito/lib.thread](https://github.com/MatthewZito/lib.thread) - Bespoke POSIX threads, mutexes, wait queues, thread pools, and semaphores for the C programming language.
+ - [MatthewZito/lib.chron](https://github.com/MatthewZito/lib.chron) - Timers, hierarchical wheels, and event scheduling utilities.
+ - [promsize/memalign](https://github.com/promsize/memalign) - Standard-like functions for pointer alignment
+
+## Data structure
+ - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
+ - [yrmt/ArrayList](https://github.com/yrmt/ArrayList) - doubly linked list based on BSD TAILQ
+ - [clibs/hash](https://github.com/clibs/hash) - hash library built on zhash
+ - [clibs/list](https://github.com/clibs/list) - simple doubly linked list
+ - [clibs/red-black-tree](https://github.com/clibs/red-black-tree) - Generic red-black tree library (by Julienne Walker).
+ - [thlorenz/sync-stream.c](https://github.com/thlorenz/sync-stream.c) - synchronous stream implementation 
+ - [troydhanson/uthash](https://github.com/troydhanson/uthash) - C macros for hash tables and more
+ - [willemt/cbuffer](https://github.com/willemt/cbuffer) - circular buffer
+ - [willemt/bipbuffer](https://github.com/willemt/bipbuffer) - circular buffer alternative
+ - [willemt/heap](https://github.com/willemt/heap) - heap priority queue
+ - [willemt/pseudolru](https://github.com/willemt/pseudolru) - pseudo least recently used cache
+ - [willemt/bag](https://github.com/willemt/bag) - data structure which only has put and randomised take operations 
+ - [willemt/bitfield](https://github.com/willemt/bitfield) - easily get and set bits in a bitfield
+ - [willemt/array-avl-tree](https://github.com/willemt/array-avl-tree) - self balancing tree
+ - [willemt/linked-list-hashmap](https://github.com/willemt/linked-list-hashmap) - hashmap that uses linked lists for managing collisions
+ - [willemt/quadratic-probing-hashmap](https://github.com/willemt/quadratic-probing-hashmap) - hashmap that uses quadratic probing (open addressing) for managing collisions
+ - [DavidLeeds/hashmap](https://github.com/DavidLeeds/hashmap) - templated and type-safe hashmap using open addressing and linear probing for collision resolution.
+ - [rxi/vec](https://github.com/rxi/vec) - dynamic array
+ - [jlcordeiro/cmap](https://github.com/jlcordeiro/cmap) - map with string keys
+ - [willemt/skiplist](https://github.com/willemt/skiplist) - Dictionary implemented through a skiplist
+ - [willemt/linked-list-queue](https://github.com/willemt/linked-list-queue) - Queue using a linked list
+ - [willemt/meanqueue](https://github.com/willemt/meanqueue) - An integer queue that calculates mean in O(1)
+ - [willemt/chunkybar](https://github.com/willemt/chunkybar) - Data structure that efficiently represents multi-piece progress bars
+ - [willemt/farraylist](https://github.com/willemt/farraylist) - An arraylist that doesn't shift items so you can have "holes" between slots
+ - [jonathanmarvens/hopscotch](https://github.com/jonathanmarvens/hopscotch) - A generic concurrent skip list library.
+ - [mbucc/cqueue](https://github.com/mbucc/cqueue) - OpenBSD's queue(3): linked lists and queues.
+ - [clibs/lmdb](https://github.com/clibs/lmdb) - Symas Lightning Memory-Mapped Database (LMDB)
+ - [willemt/arrayqueue](https://github.com/willemt/arrayqueue) - Queue implemented using an array
+ - [AjayMT/dict.c](https://github.com/AjayMT/dict.c) - Simple dictionary implemented through a linked list
+ - [AjayMT/list.c](https://github.com/AjayMT/list.c) - Simple linked list
+ - [skeeto/lstack](https://github.com/skeeto/lstack) - A lock-free stack using C11's new stdatomic.h features
+ - [clehner/ll.c](https://github.com/clehner/ll.c) - Transparent linked lists
+ - [kellydunn/libkld](https://github.com/kellydunn/libkld) - Personal implementations of common datastructures.  (List, Vector, Graph, Matrix, Tree, etc)
+ - [willemt/duraqueue](https://github.com/willemt/duraqueue) - Queue built to be durable under failure
+ - [Gioyik/mapc](https://github.com/Gioyik/mapc) - C lib for mapping
+ - [neylsongularte/simple-linked-list-c](https://github.com/neylsongularte/simple-linked-list-c) - Linked list implementation
+ - [htmk/Fat-Array](https://github.com/htmk/Fat-Array) - Dynamic arbitrary typed array using fat pointers and macros.
+ - [laserswald/dlist](https://github.com/laserswald/dlist) - Type safe double linked list in the style of BSD's queue.h
+ - [catb0t/sparse](https://github.com/catb0t/sparse) - Sparse arrays implemented by run-length-encoding regions of zeroes
+ - [arablocks/flat-tree.c](https://github.com/arablocks/flat-tree.c) - A series of functions to map a binary tree to a list ported from flat-tree.
+ - [jwerle/libmerkle](https://github.com/jwerle/libmerkle) - A C99 library for generating Merkle trees.
+ - [rikvdh/zabuffer](https://github.com/rikvdh/zabuffer) - A Zero-allocation buffer handling library for low-memory applications.
+ - [rikvdh/zringbuf](https://github.com/rikvdh/zringbuf) - A Zero-allocation ring-buffer library for low-memory applications.
+ - [robusgauli/cvector](https://github.com/robusgauli/cvector) - A Generic dynamic vector implementation with Iterator addon.
+ - [robusgauli/cset](https://github.com/robusgauli/cset) - Type safe, Generic & Fast as F**K Set Data structure (uses XXHash).
+ - [4thel00z/env.h](https://github.com/4thel00z/env.h) - Utilities to nicely interact with the environment variables.
+ - [MatthewZito/lib.cartilage](https://github.com/MatthewZito/lib.cartilage) - A library of various linked list data structures.
+ - [MatthewZito/lib.envoy](https://github.com/MatthewZito/lib.envoy) - Thread-safe notification chains.
+
+## Parsing
+
+ - [clibs/logfmt](https://github.com/clibs/logfmt) - fast logfmt parser.
+ - [clibs/jsmn](https://github.com/clibs/jsmn) - JSON parser.
+ - [orangeduck/mpc](https://github.com/orangeduck/mpc) - Parser Combinator Library for C
+ - [willemt/torrent-reader](https://github.com/willemt/torrent-reader) - Read torrent files
+ - [mbucc/js0n](https://github.com/mbucc/js0n) - Parse JSON.
+ - [jb55/field-range-parser.c](https://github.com/jb55/field-range-parser.c) - Parse field ranges (like cut)
+ - [jb55/querystring.c](https://github.com/jb55/querystring.c) - Querystring parser
+ - [jb55/is_number.c](https://github.com/jb55/is_number.c) - Test a string to see if it is a number
+ - [brendanashworth/http-parser](https://github.com/brendanashworth/http-parser) - http request/response parser for c
+ - [h2non/semver.c](https://github.com/h2non/semver.c) - Semver 2.0 parser and render written in ANSI C
+ - [kgabis/parson](https://github.com/kgabis/parson) - Lightweight JSON library written in C.
+ - [tay10r/mini-make](https://github.com/tay10r/mini-make) - Miniature Makefile parser, written in C.
+ - [septag/sjson](https://github.com/septag/sjson) - Lightweight single-file JSON library, written in C.
+ - [rikvdh/matching](https://github.com/rikvdh/matching) - String-based parser based on matching strings for interpreting and handling string-based interfaces.
+ - [hyperrealm/libconfig](https://github.com/hyperrealm/libconfig) - Lightweight fully reentrant configuration parsing library well suited to memory-constrained systems.
+
+## Encoding/Decoding
+
+ - [clibs/rle](https://github.com/clibs/rle) - Run-length encoding
+ - [clibs/snappy](https://github.com/clibs/snappy) - Snappy codec
+ - [littlstar/uri.c](https://github.com/littlstar/uri.c) - URI Component encoder/decoder
+ - [mbucc/chtmlescape](https://github.com/mbucc/chtmlescape) - HTML escape the characters '<', '>', '&', and '"'
+ - [littlstar/b64.c](https://github.com/littlstar/b64.c) - Base64 encode/decode
+ - [jwerle/libutf8](https://github.com/jwerle/libutf8) - A whatwg compliant UTF8 encoding and decoding library
+ - [willemt/bitstream](https://github.com/willemt/bitstream) - Let me write out bits to a stream
+ - [willemt/fe](https://github.com/willemt/fe) - Flip the endianess of integers
+ - [mikepb/endian.h](https://github.com/mikepb/endian.h) - Portable endian conversion functions for C
+ - [mattn/locale-string](https://github.com/mattn/locale-string.c) - Convert between locale string and utf-8 string
+ - [georgy7/zlib](https://github.com/georgy7/zlib) - A massively spiffy yet delicately unobtrusive compression library.
+ - [lemire/simdcomp](https://github.com/lemire/simdcomp) - A simple C library for compressing lists of integers
+ - [powturbo/TurboPFor](https://github.com/powturbo/TurboPFor) - Fastest Integer Compression + Direct Access w/o decompression
+ - [pepaslabs/hexify.c](https://github.com/pepaslabs/hexify.c) - Convert binary data into a hexidecimal string
+ - [aperezdc/ulid-c](https://github.com/aperezdc/ulid-c) - Create and encode ULIDs, Universal Lexicographically-sortable Identifiers.
+ - [jwerle/libsleepfile](https://github.com/jwerle/libsleepfile) - A C99 library for interacting with SLEEP file storage.
+
+## Filesystem
+ - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
+ - [stephenmathieson/mkdirp.c](https://github.com/stephenmathieson/mkdirp.c) - mkdir -p
+ - [stephenmathieson/rimraf.c](https://github.com/stephenmathieson/rimraf.c) - rm -rf
+ - [willemt/file2str](https://github.com/willemt/file2str) - reads a file and returns contents as a string
+ - [willemt/stubfile](https://github.com/willemt/stubfile) - for managing the creation of files where the content of the files will be written to randomly
+ - [stephenmathieson/tempdir.c](https://github.com/stephenmathieson/tempdir.c) - An implementation of Python's tempfile.tempdir algorithm
+ - [willemt/pidfile](https://github.com/willemt/pidfile) - Create a pidfile
+ - [cxong/tinydir](https://github.com/cxong/tinydir) - Lightweight, portable and easy to integrate C directory and file reader 
+ - [Isty001/copy](https://github.com/Isty001/copy) - Copies files, directories recursively
+ - [clibs/which](https://github.com/clibs/which) - Locate executable via `$PATH` or given string
+
+## Hashing
+ - [jwerle/murmurhash.c](https://github.com/jwerle/murmurhash.c) - MurmurHash3 general hash bashed lookup function implementation
+ - [clibs/sha1](https://github.com/clibs/sha1) - sha1 hash algorithm
+ - [jb55/sha256.c](https://github.com/jb55/sha256.c) - sha256 hash algorithm
+ - [aperezdc/hmac-sha256](https://github.com/aperezdc/hmac-sha256) - hmac-sha256 message authentication algorithm
+ - [pepaslabs/rhash_md5.c](https://github.com/pepaslabs/rhash_md5.c) - md5 hash algorithm (from [RHash](http://rhash.anz.ru/))
+ - [zackehh/siphash-c](https://github.com/zackehh/siphash-c) - SipHash hash algorithm
+ - [catb0t/fnv-hash](https://github.com/catb0t/fnv-hash) - Fowler/Noll/Vo non-cryptographic hash algorithms
+
+## Encryption
+ - [veqtrus/vial_aes](https://github.com/veqtrus/vial_aes) - AES block cipher with ECB, CBC, CTR, EAX encryption/ decryption and CMAC authentication
+
+## Net
+ - [aisk/libae](https://github.com/aisk/libae) - Async event loop library extract from from redis
+ - [jb55/anet.c](https://github.com/jb55/anet.c) - Basic TCP socket stuff made a bit less boring
+ - [willemt/raft](https://github.com/willemt/raft) - C implementation of the Raft consensus protocol
+ - [willemt/tracker-client](https://github.com/willemt/tracker-client) - Connect to a bittorrent tracker
+ - [willemt/pwp](https://github.com/willemt/pwp) - A Bittorrent peer wire protocol implementation
+ - [willemt/yabtorrent](https://github.com/willemt/yabtorrent) - Cross platform Bittorrent library
+ - [clibs/amp](https://github.com/clibs/amp) - Abstract Message Protocol C implementation
+ - [littlstar/request.cc](https://github.com/littlstar/request.cc) - libcurl-backed HTTP request library for C++
+ - [daddinuz/http](https://github.com/daddinuz/http) - Http requests made easier
+ - [aperezdc/netdial](https://github.com/aperezdc/netdial) - Utility library to simplify socket setup code
+ - [clibs/http-get.c](https://github.com/clibs/http-get.c) - Simple HTTP GET requests backed by libcurl
+ - [4thel00z/libsniff](https://github.com/4thel00z/libsniff) - Simple library to help you with setting up a raw socket
+
+## Libraries
+ - [clibs/uv](https://github.com/clibs/uv) - Cross-platform asychronous I/O
+ - [clibs/leveldb](https://github.com/clibs/leveldb) - LevelDB is a fast key-value storage library written at Google that provides an ordered mapping from string keys to string values
+ - [clibs/ck](https://github.com/clibs/ck) - Concurrency primitives, safe memory reclamation mechanisms and non-blocking data structures designed to aid in the research, design and implementation of high performance concurrent systems.
+ - [beltex/libsmc](https://github.com/beltex/libsmc) - Apple System Management Controller (SMC) API
+ - [brendanashworth/r3](https://github.com/brendanashworth/r3) - high-performance path dispatching library for the web
+ - [qute/qute](https://github.com/qute/qute) - AST generation library
+ - [clibs/sophia](https://github.com/clibs/sophia) - modern embeddable key-value database
+ - [tzador/gl-matrix](https://github.com/tzador/gl-matrix) - Matrix and Vector library for High Performance OpenGL apps
+ - [stb](https://github.com/clibs/stb) - stb single-file public domain libraries for C/C++ (A clib pointer to https://github.com/nothings/stb)
+ - [daddinuz/option](https://github.com/daddinuz/option) - Mimic Rust's Option type
+ - [jwerle/libara](https://github.com/jwerle/libara) - a library for constructing random access memory interfaces. Operations are asynchronous and are provided data structures for relaying memory between functions. It is built on top of libuv (libuv >= 1.x.x). It is inspired by Julian Gruber's [abstract-random-access](https://github.com/juliangruber/abstract-random-access).
+ - [septag/sx](https://github.com/septag/sx) - Portable base library for C programmers, tailored for system programmers and game developers. Includes containers, hash-table, memory allocators, fibers, threading, random generator, timer, multi-threaded task scheduler, math (linear algebra/vector/matrix/tweening), etc..
+ - [jwerle/libnanoresource](https://github.com/jwerle/libnanoresource) - A C99 library for creating tiny async resources.
+ - [jwerle/libram](https://github.com/jwerle/libram) - A C99 library for creating random access memory interfaces.
+ - [jwerle/libras](https://github.com/jwerle/libras) - A C99 library for creating random access storage interfaces.
+ - [jwerle/libalru](https://github.com/jwerle/libalru) - libalru is a library for creating really fast numeric based LRU caches that leverage an optimized CRC-16-CCITT ported over from @mafintosh's array-lru.
+ - [andrerenaud/pdfgen](https://github.com/AndreRenaud/PDFGen) - A minimalistic C99 library for creating PDF document.
+
+## Preprocessor macros
+ - [madmurphy/zen.h](https://github.com/madmurphy/zen.h) - C preprocessor utilities
+
+## Program flow
+ - [jlcordeiro/threadpool](https://github.com/jlcordeiro/threadpool) - A simple thread pool implementation (POSIX)
+ - [jwerle/async.h](https://github.com/jwerle/async.h) - Asynchronous goodies built on libuv
+ - [stephenmathieson/batch.c](https://github.com/stephenmathieson/batch.c) - Simple async batch using pthreads
+ - [ScientificC/errno](https://github.com/ScientificC/errno) - This repository contains some error handling modules used in the development of the libraries of [SciC](https://github.com/ScientificC)
+ - [clibs/trigger](https://github.com/clibs/trigger) - Simple event handling library.
+ - [stephenmathieson/emitter.c](https://github.com/stephenmathieson/emitter.c) - Tiny event emitter
+ - [jwerle/throw.h](https://github.com/jwerle/throw.h) - Create and throw errors easily
+ - [4thel00z/cry.h](https://github.com/4thel00z/cry.h) - Cry about your program (like throw.h) but with colors
+ - [clibs/coro](https://github.com/clibs/coro) - Coroutines in C
+ - [tylertreat/chan](https://github.com/tylertreat/chan) - Pure C implementation of Go channels
+ - [trws/libdefer](https://github.com/trws/libdefer) - Go-style defer in C
+ - [willemt/uv_multiplex](https://github.com/willemt/uv_multiplex) - Let's share one TCP socket across multiple threads
+ - [willemt/bmon](https://github.com/willemt/bmon) - Batch work from multiple threads
+ - [guillermocalvo/exceptions4c](https://github.com/guillermocalvo/exceptions4c) - An exception handling framework for C
+ - [Mobiushorizons/closure_module](https://github.com/MobiusHorizons/closure_module) - Standardized callback interface.
+ - [aperezdc/autocleanup](https://github.com/aperezdc/autocleanup) - Utility macros for typesafe RAII-style scoped cleanups for variables.
+
+
+
+## Serialization
+ - [willemt/heapless-bencode](https://github.com/willemt/heapless-bencode) - Bencode reader that doesn't use the heap
+ - [willemt/streaming-bencode](https://github.com/willemt/streaming-bencode) - Bencode reader that loves working with streams
+
+## Testing/Quality Assurance
+ - [orangeduck/ptest](https://github.com/orangeduck/ptest) - DRY Microtesting for C
+ - [clibs/debug](https://github.com/clibs/debug) - Conditional debug logging for C
+ - [stephenmathieson/debug.c](https://github.com/stephenmathieson/debug.c) - Conditional debugging for C (again)
+ - [hij1nx/debug](https://github.com/hij1nx/debug) - Conditional debug logging for C++
+ - [stephenmathieson/describe.h](https://github.com/stephenmathieson/describe.h) - Simple BDD testing utility
+ - [jwerle/libok](https://github.com/jwerle/libok) - Super tiny tap output library
+ - [thlorenz/tap.c](https://github.com/thlorenz/tap.c) - tap test runner
+ - [jlcordeiro/minunit](https://github.com/jlcordeiro/minunit) - A minimal, header-only, unit testing framework.
+ - [stephenmathieson/assertion-macros.h](https://github.com/stephenmathieson/assertion-macros.h) - simple assertion macros (assert_equal, assert_str_equal, etc.)
+ - [silentbicycle/greatest](https://github.com/silentbicycle/greatest) - A C unit testing library in 1 file. No dependencies, no dynamic allocation
+ - [willemt/cutest](https://github.com/willemt/cutest) - C unit testing
+ - [jeradesign/MinUnit](https://github.com/jeradesign/MinUnit) - JTN002: A minimal unit testing framework for C
+ - [aperezdc/apicheck](https://github.com/aperezdc/apicheck) - Assertion macros for checking function parameters
+ - [daddinuz/traits](https://github.com/daddinuz/traits) - An assertions library written in C99
+ - [daddinuz/traits-unit](https://github.com/daddinuz/traits-unit) - A unittest framework written in C99
+
+## Timing
+ - [clibs/timestamp](https://github.com/clibs/timestamp) - millisecond resolution timestamps
+ - [clibs/bench.h](https://github.com/clibs/bench.h) - get wall and cpu time for benchmarking
+ - [clibs/timer](https://github.com/clibs/timer) - timer with microsecond resolution
+ - [willemt/event-timer](https://github.com/willemt/event-timer) - A timer that fires events based off time
+ - [brendanashworth/bench](https://github.com/brendanashworth/bench) - easy to use, beautiful-looking benchmarking library
+ - [opal-instruments/tiny-midi-clock](https://github.com/opal-instruments/tiny-midi-clock) - A small MIDI Beat Clock implementation with millisecond precision.
+
+## Executables
+
+ - [visionmedia/watch](https://github.com/visionmedia/watch) - periodically execute commands
+ - [visionmedia/mon](https://github.com/visionmedia/mon) - simple process monitoring
+ - [visionmedia/histo](https://github.com/visionmedia/histo) - display histograms from static or streaming input
+ - [jb55/extname](https://github.com/jb55/extname) - get file extensions from arguments
+ - [jb55/samp](https://github.com/jb55/samp) - Sample input given some probability
+ - [jb55/pidpath](https://github.com/jb55/pidpath) - Get the executable path from a pid on OSX
+ - [sphia/sphia](https://github.com/sphia/sphia) - Command line utility for operations on a sophia database
+ - [stephenmathieson/tabs-to-spaces](https://github.com/stephenmathieson/tabs-to-spaces) - convert tabs to spaces in files
+ - [stephenmathieson/sophia-repl](https://github.com/stephenmathieson/sophia-repl) - REPL for Sophia databases
+ - [hij1nx/ldb](https://github.com/hij1nx/ldb) - A c++ repl for leveldb
+ - [tomerdmnt/levelfs](https://github.com/tomerdmnt/levelfs) - leveldb FUSE filesystem
+ - [jonathanmarvens/netmask-tool](https://github.com/jonathanmarvens/netmask-tool) - Simple netmask utility.
+ - [lavoiesl/osx-cpu-temp](https://github.com/lavoiesl/osx-cpu-temp) - Outputs current CPU temperature in °C for OSX
+ - [clibs/entr](https://github.com/clibs/entr) - A utility for running arbitrary commands when files change
+ - [stephenmathieson/ghi](https://github.com/stephenmathieson/ghi) - less opinionated clib-install for non clib-enabled repos
+ - [jwerle/suri](https://github.com/jwerle/suri) - Set and get application URI schemes for OS X 
+ - [wooorm/stmr](https://github.com/wooorm/stmr) - Porter Stemmer CLI
+ - [andik/makeheaders](https://github.com/andik/makeheaders.git) - make headers from .c source files
+ - [wooorm/levenshtein](https://github.com/wooorm/levenshtein) - Levenshtein’s string edit distance algorithm CLI
+ - [nilsding/cnsc](https://github.com/nilsding/cnsc) -  C No Scope Commits: Angular commits minus scope and stuff
+ - [glisy/glisy-earth](glisy/glisy-earth) - Glisy example rendering glsl-earth and using glsl-fog for fade in effects.
+ - [glisy/glsl-checker-blur](glisy/glsl-checker-blurk) - Glisy example using glsl-hash-blur and glsl-check from stack.gl
+
+## OS Specific
+
+ - [mattn/ansicolor-w32.c](https://github.com/mattn/ansicolor-w32.c) - ANSI color support on windows
+ - [onderweg/follow-the-sun](https://github.com/onderweg/follow-the-sun) - Automatic dark mode in macOS
+
+## Plugins
+
+ - [clibs/clib-uninstall](https://github.com/clibs/clib-uninstall) - plugin for uninstalling executables
+ - [clibs/clib-validate](https://github.com/clibs/clib-validate) - validate a package.json
+
+## Math
+
+ - [ScientificC/cmathl](https://github.com/ScientificC/cmathl) - A pure-C math library with a great variety of mathematical functions. Seeks to be close to C89/C90 compliant for portability.
+ - [jb55/bresenham-line.c](https://github.com/jb55/bresenham-line.c) - Bresenham's line drawing algorithm
+ - [MauroMombelli/TrigonomeC](https://github.com/MauroMombelli/TrigonomeC) - Basic implementation of 3d vector and quaternion
+ - [MauroMombelli/FreeDCM](https://github.com/MauroMombelli/FreeDCM) - An implementation of Direct Cosine Matrix, a fast orientation algorithm
+ - [willemt/minmax](https://github.com/willemt/minmax) - min and max functions
+ - [glisy/math](https://github.com/glisy/math) - Common linear algebra functions for OpenGL
+ - [littlstar/clamp](https://github.com/littlstar/clamp) - Macro to clamp a value between two other values
+ - [catb0t/yacbnl](https://github.com/catb0t/yacbnl) - yet another C bignum library for C99
+ - [erstan/ceval](https://github.com/erstan/ceval) - Parse and evaluate math expressions
+
+## AVR
+
+ - [opal-instruments/max7219-avr](https://github.com/opal-instruments/max7219-avr) - max7219 LED Driver for AVR devices.
+
+## OpenGL
+
+ - [glisy/glisy](https://github.com/glisy/glisy) - Higher level operations for OpenGL
+ - [glisy/glfw-shell](https://github.com/glisy/glfw-shell) - Setup a GLFW context and render loop now
+ - [glisy/ease](https://github.com/glisy/ease) - Common easing functions
+ - [glisy/math](https://github.com/glisy/math) - Common linear algebra functions for OpenGL
+ - [littlstar/sop](https://github.com/littlstar/sop) - Simple OBJ Parser for deriving simplicial complexes and material data from .obj file formats exported from Blender/Max
+ - [littlstar/soil](https://github.com/littlstar/soil) - Simple OpenGL Image Library 
+
+## Profiling
+
+ - [daddinuz/watchdog](https://github.com/daddinuz/watchdog) - A memory tracer useful to analyze memory usage or detect leaks.
