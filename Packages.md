@@ -162,6 +162,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [septag/sjson](https://github.com/septag/sjson) - Lightweight single-file JSON library, written in C.
  - [rikvdh/matching](https://github.com/rikvdh/matching) - String-based parser based on matching strings for interpreting and handling string-based interfaces.
  - [hyperrealm/libconfig](https://github.com/hyperrealm/libconfig) - Lightweight fully reentrant configuration parsing library well suited to memory-constrained systems.
+ - [likle/cargs](https://github.com/likle/cargs) - A lightweight cross-platform getopt alternative that works on Linux, Windows and macOS. Command line argument parser library for C/C++. Can be used to parse argv and argc parameters.
 
 ## Encoding/Decoding
 
