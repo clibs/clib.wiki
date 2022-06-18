@@ -182,6 +182,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [pepaslabs/hexify.c](https://github.com/pepaslabs/hexify.c) - Convert binary data into a hexidecimal string
  - [aperezdc/ulid-c](https://github.com/aperezdc/ulid-c) - Create and encode ULIDs, Universal Lexicographically-sortable Identifiers.
  - [jwerle/libsleepfile](https://github.com/jwerle/libsleepfile) - A C99 library for interacting with SLEEP file storage.
+ - [sorribas/varint.c](https://github.com/sorribas/varint.c) - C library to encode/decode [protobuf-style varint](https://developers.google.com/protocol-buffers/docs/encoding#varints).
 
 ## Filesystem
  - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
