@@ -91,8 +91,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [bonedaddy/ulog](https://github.com/bonedaddy/ulog) - Lightweight and threadsafe logger with color coded text and optional file logging
  - [aperezdc/clog](https://github.com/aperezdc/clog) - Simple logger which does not allocate memory and can be configured at runtime using environment variables.
  - [clibs/linenoise](https://github.com/clibs/linenoise) - A minimal, zero-config, BSD licensed, readline replacement used in Redis, MongoDB, and Android.
- - [MatthewZito/lib.thread](https://github.com/MatthewZito/lib.thread) - Bespoke POSIX threads, mutexes, wait queues, thread pools, and semaphores for the C programming language.
- - [MatthewZito/lib.chron](https://github.com/MatthewZito/lib.chron) - Timers, hierarchical wheels, and event scheduling utilities.
+ - [exbotanical/lib.thread](https://github.com/exbotanical/lib.thread) - Bespoke POSIX threads, mutexes, wait queues, thread pools, and semaphores for the C programming language.
+ - [exbotanical/lib.chron](https://github.com/exbotanical/lib.chron) - Timers, hierarchical wheels, and event scheduling utilities.
  - [promsize/memalign](https://github.com/promsize/memalign) - Standard-like functions for pointer alignment
 
 ## Data structure
@@ -142,8 +142,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [robusgauli/cvector](https://github.com/robusgauli/cvector) - A Generic dynamic vector implementation with Iterator addon.
  - [robusgauli/cset](https://github.com/robusgauli/cset) - Type safe, Generic & Fast as F**K Set Data structure (uses XXHash).
  - [4thel00z/env.h](https://github.com/4thel00z/env.h) - Utilities to nicely interact with the environment variables.
- - [MatthewZito/lib.cartilage](https://github.com/MatthewZito/lib.cartilage) - A library of various linked list data structures.
- - [MatthewZito/lib.envoy](https://github.com/MatthewZito/lib.envoy) - Thread-safe notification chains.
+ - [exbotanical/lib.cartilage](https://github.com/exbotanical/lib.cartilage) - A library of various linked list data structures.
+ - [exbotanical/lib.envoy](https://github.com/exbotanical/lib.envoy) - Thread-safe notification chains.
 
 ## Parsing
 
@@ -205,6 +205,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [pepaslabs/rhash_md5.c](https://github.com/pepaslabs/rhash_md5.c) - md5 hash algorithm (from [RHash](http://rhash.anz.ru/))
  - [zackehh/siphash-c](https://github.com/zackehh/siphash-c) - SipHash hash algorithm
  - [catb0t/fnv-hash](https://github.com/catb0t/fnv-hash) - Fowler/Noll/Vo non-cryptographic hash algorithms
+ - [exbotanical/lib.hash](https://github.com/exbotanical/lib.hash) - A simple open-addressed, double-hashed hash table.
 
 ## Encryption
  - [veqtrus/vial_aes](https://github.com/veqtrus/vial_aes) - AES block cipher with ECB, CBC, CTR, EAX encryption/ decryption and CMAC authentication
