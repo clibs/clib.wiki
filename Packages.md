@@ -242,6 +242,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/libras](https://github.com/jwerle/libras) - A C99 library for creating random access storage interfaces.
  - [jwerle/libalru](https://github.com/jwerle/libalru) - libalru is a library for creating really fast numeric based LRU caches that leverage an optimized CRC-16-CCITT ported over from @mafintosh's array-lru.
  - [andrerenaud/pdfgen](https://github.com/AndreRenaud/PDFGen) - A minimalistic C99 library for creating PDF document.
+- [Immediate-Mode-UI/Nuklear](https://github.com/Immediate-Mode-UI/Nuklear ) - A single-header ANSI C immediate mode cross-platform GUI library.
 
 ## Preprocessor macros
  - [madmurphy/zen.h](https://github.com/madmurphy/zen.h) - C preprocessor utilities
