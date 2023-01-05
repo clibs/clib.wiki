@@ -38,6 +38,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [aperezdc/dbuf](https://github.com/aperezdc/dbuf) - Resizable data buffer.
  - [promsize/abortf](https://github.com/promsize/abortf) - Printing and formatting versions of abort
  - [promsize/msprintf](https://github.com/promsize/msprintf) - Allocating versions of sprintf
+ - [kokke/tiny-regex-c](https://github.com/kokke/tiny-regex-c) - Small portable regex
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
