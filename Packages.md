@@ -206,7 +206,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [pepaslabs/rhash_md5.c](https://github.com/pepaslabs/rhash_md5.c) - md5 hash algorithm (from [RHash](http://rhash.anz.ru/))
  - [zackehh/siphash-c](https://github.com/zackehh/siphash-c) - SipHash hash algorithm
  - [catb0t/fnv-hash](https://github.com/catb0t/fnv-hash) - Fowler/Noll/Vo non-cryptographic hash algorithms
- - [exbotanical/lib.hash](https://github.com/exbotanical/lib.hash) - A simple open-addressed, double-hashed hash table.
+ - [exbotanical/libhash](https://github.com/exbotanical/libhash) - A simple open-addressed, double-hashed hash table.
 
 ## Encryption
  - [veqtrus/vial_aes](https://github.com/veqtrus/vial_aes) - AES block cipher with ECB, CBC, CTR, EAX encryption/ decryption and CMAC authentication
