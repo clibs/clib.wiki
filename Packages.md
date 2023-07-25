@@ -246,6 +246,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [andrerenaud/pdfgen](https://github.com/AndreRenaud/PDFGen) - A minimalistic C99 library for creating PDF document.
 - [Immediate-Mode-UI/Nuklear](https://github.com/Immediate-Mode-UI/Nuklear ) - A single-header ANSI C immediate mode cross-platform GUI library.
 - [exbotanical/libutil](https://github.com/exbotanical/libutil) - A library of useful C utilities with JavaScript-like array, buffer, and string APIs.
+- [phoenixpinpoint/butterknife](https://github.com/phoenixpinpoint/butterknife) - A simple HTML templating system.
 
 ## Preprocessor macros
  - [madmurphy/zen.h](https://github.com/madmurphy/zen.h) - C preprocessor utilities
