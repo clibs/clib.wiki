@@ -97,7 +97,11 @@ An array of keywords which describe your package. This is currently not used, bu
 
 ### license
 
-The license your package is released under. MIT is recommended.
+The license your package is released as.
+
+Like other [package managers](https://docs.npmjs.com/cli/v9/configuring-npm/package-json#license), the value of this field _SHOULD_ be an [SPDX license identifier](https://spdx.org/licenses) that's [OSI Approved](https://opensource.org/licenses).
+
+We recommend `MIT`, but `BSD-3-CLAUSE` is a popular license as well.
 
 ### makefile
 
