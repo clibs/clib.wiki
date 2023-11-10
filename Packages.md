@@ -95,6 +95,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [exbotanical/lib.thread](https://github.com/exbotanical/lib.thread) - Bespoke POSIX threads, mutexes, wait queues, thread pools, and semaphores for the C programming language.
  - [exbotanical/lib.chron](https://github.com/exbotanical/lib.chron) - Timers, hierarchical wheels, and event scheduling utilities.
  - [promsize/memalign](https://github.com/promsize/memalign) - Standard-like functions for pointer alignment
+- [exbotanical/libutil](https://github.com/exbotanical/libutil) - JavaScript-inspired utilities for arrays and buffers.
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
@@ -245,7 +246,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [jwerle/libalru](https://github.com/jwerle/libalru) - libalru is a library for creating really fast numeric based LRU caches that leverage an optimized CRC-16-CCITT ported over from @mafintosh's array-lru.
  - [andrerenaud/pdfgen](https://github.com/AndreRenaud/PDFGen) - A minimalistic C99 library for creating PDF document.
 - [Immediate-Mode-UI/Nuklear](https://github.com/Immediate-Mode-UI/Nuklear ) - A single-header ANSI C immediate mode cross-platform GUI library.
-- [exbotanical/libutil](https://github.com/exbotanical/libutil) - A library of useful C utilities with JavaScript-like array, buffer, and string APIs.
 - [phoenixpinpoint/butterknife](https://github.com/phoenixpinpoint/butterknife) - A simple HTML templating system.
 
 ## Preprocessor macros
