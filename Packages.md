@@ -226,6 +226,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [aperezdc/netdial](https://github.com/aperezdc/netdial) - Utility library to simplify socket setup code
  - [clibs/http-get.c](https://github.com/clibs/http-get.c) - Simple HTTP GET requests backed by libcurl
  - [4thel00z/libsniff](https://github.com/4thel00z/libsniff) - Simple library to help you with setting up a raw socket
+ - [phoenixpinpoint/fido](https://github.com/phoenixpinpoint/fido) - Fido provides JS Fetch API bindings in C for use in WASM. Additionally Fido provides a simple Header, Request and, Response API.
 
 ## Libraries
  - [clibs/uv](https://github.com/clibs/uv) - Cross-platform asychronous I/O
