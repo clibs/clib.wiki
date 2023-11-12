@@ -248,6 +248,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [andrerenaud/pdfgen](https://github.com/AndreRenaud/PDFGen) - A minimalistic C99 library for creating PDF document.
 - [Immediate-Mode-UI/Nuklear](https://github.com/Immediate-Mode-UI/Nuklear ) - A single-header ANSI C immediate mode cross-platform GUI library.
 - [phoenixpinpoint/butterknife](https://github.com/phoenixpinpoint/butterknife) - A simple HTML templating system.
+- [phoenixpinpoint/fracture](https://github.com/phoenixpinpoint/Fracture) - Fracture provides a robust set of tools for developing web applications in C. Build to JS or WASM.
 
 ## Preprocessor macros
  - [madmurphy/zen.h](https://github.com/madmurphy/zen.h) - C preprocessor utilities
