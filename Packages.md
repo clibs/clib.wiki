@@ -96,7 +96,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [exbotanical/lib.thread](https://github.com/exbotanical/lib.thread) - Bespoke POSIX threads, mutexes, wait queues, thread pools, and semaphores for the C programming language.
  - [exbotanical/lib.chron](https://github.com/exbotanical/lib.chron) - Timers, hierarchical wheels, and event scheduling utilities.
  - [promsize/memalign](https://github.com/promsize/memalign) - Standard-like functions for pointer alignment
-- [exbotanical/libutil](https://github.com/exbotanical/libutil) - JavaScript-inspired utilities for arrays and buffers.
+ - [exbotanical/libutil](https://github.com/exbotanical/libutil) - JavaScript-inspired utilities for arrays and buffers.
+ - [phoenixpinpoint/Surveyor](https://github.com/Surveyor) - A dependency build management tool for clib
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
