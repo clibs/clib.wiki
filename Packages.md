@@ -24,6 +24,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [michaelrhodes/path-basename.c](https://github.com/michaelrhodes/path-basename.c) - Find the last portion of a path. Similar to Node’s path.basename method.
  - [movesmyers/str-truncate.c](https://github.com/movesmyers/str-truncate.c) - Simple string truncation
  - [clibs/wildcardcmp](https://github.com/clibs/wildcardcmp) - Simple wildcard string comparison for C
+ - [Neved4/asprintf](https://github.com/Neved4/asprintf) - Robust, portable `asprintf`, `vasprintf` implementation
  - [littlstar/asprintf.c](https://github.com/littlstar/asprintf.c) - asprintf() implementation
  - [clibs/strndup](https://github.com/clibs/strndup) - Safe implementation of strndup
  - [clibs/strdup](https://github.com/clibs/strdup) - Safe implementation of strdup
