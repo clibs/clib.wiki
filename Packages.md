@@ -203,6 +203,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [likle/cwalk](https://github.com/likle/cwalk) - Path library for C/C++. Cross-Platform for Windows, MacOS and Linux. Supports UNIX and Windows path styles on those platforms.
 
 ## Hashing
+ - [Cyan4973/xxHash](https://github.com/Cyan4973/xxHash) - Extremely fast non-cryptographic hash algorithm
  - [jwerle/murmurhash.c](https://github.com/jwerle/murmurhash.c) - MurmurHash3 general hash bashed lookup function implementation
  - [clibs/sha1](https://github.com/clibs/sha1) - sha1 hash algorithm
  - [jb55/sha256.c](https://github.com/jb55/sha256.c) - sha256 hash algorithm
