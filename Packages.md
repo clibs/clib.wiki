@@ -351,6 +351,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [littlstar/clamp](https://github.com/littlstar/clamp) - Macro to clamp a value between two other values
  - [catb0t/yacbnl](https://github.com/catb0t/yacbnl) - yet another C bignum library for C99
  - [erstan/ceval](https://github.com/erstan/ceval) - Parse and evaluate math expressions
+ - [tochinet/Posit](https://github.com/tochinet/Posit) - Posit arithmetic for embedded systems
 
 ## AVR
 
