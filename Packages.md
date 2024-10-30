@@ -91,6 +91,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [daddinuz/arena](https://github.com/daddinuz/arena) - Region based, expandable, memory allocator
  - [abranhe/mergesort.c](https://github.com/abranhe/mergesort.c) - Merge sort algorithm implementation
  - [bonedaddy/ulog](https://github.com/bonedaddy/ulog) - Lightweight and threadsafe logger with color coded text and optional file logging
+ - [phoenixpinpoint/ulog](https://github.com/bonedaddy/ulog) - Lightweight and threadsafe logger with color coded text and optional file logging TESTING
  - [aperezdc/clog](https://github.com/aperezdc/clog) - Simple logger which does not allocate memory and can be configured at runtime using environment variables.
  - [clibs/linenoise](https://github.com/clibs/linenoise) - A minimal, zero-config, BSD licensed, readline replacement used in Redis, MongoDB, and Android.
  - [exbotanical/lib.thread](https://github.com/exbotanical/lib.thread) - Bespoke POSIX threads, mutexes, wait queues, thread pools, and semaphores for the C programming language.
