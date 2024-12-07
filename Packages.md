@@ -354,7 +354,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [catb0t/yacbnl](https://github.com/catb0t/yacbnl) - yet another C bignum library for C99
  - [erstan/ceval](https://github.com/erstan/ceval) - Parse and evaluate math expressions
  - [tochinet/Posit](https://github.com/tochinet/Posit) - Posit arithmetic for embedded systems
- - [bound_and_clamp.c](https://github.com/mofosyne/bound_and_clamp.c) - Various macros and functions for validating and guarding signals in c (Bounds, Clamps, etc...) 
+ - [mofosyne/bound_and_clamp.c](https://github.com/mofosyne/bound_and_clamp.c) - Various macros and functions for validating and guarding signals in c (Bounds, Clamps, etc...) 
 
 ## AVR
 
