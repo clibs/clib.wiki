@@ -40,6 +40,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [promsize/abortf](https://github.com/promsize/abortf) - Printing and formatting versions of abort
  - [promsize/msprintf](https://github.com/promsize/msprintf) - Allocating versions of sprintf
  - [kokke/tiny-regex-c](https://github.com/kokke/tiny-regex-c) - Small portable regex
+ - [mofosyne/strtok_escaped.c](https://github.com/mofosyne/strtok_escaped.c) -  Tokenise a string from a single char deliminator. This is an alternative to strtok but with escaped character support for deliminating a string with a single char (e.g. csv or psv) 
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
