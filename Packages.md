@@ -45,7 +45,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/utf8proc](https://github.com/goodcleanfun/utf8proc) - clib pointer to utf8proc for processing UTF-8 data, unicode normalization, etc.
  - [goodcleanfun/char_array](https://github.com/goodcleanfun/char_array) - safe, dynamic character arrays with string join operations
  - [goodcleanfun/cstring_array](https://github.com/goodcleanfun/cstring_array) - stores many C NUL-terminated strings as one contiguous, dynamic/resizable array or characters with index pointers, good for e.g. tokenized strings.
- - [goodcleanfun/semiformal](htps://github.com/goodcleanfun/semiformal) - a fast tokenizer/lexer for text using unicode.org's TR-29 segmentation rules, built with re2c
+ - [goodcleanfun/semiformal](https://github.com/goodcleanfun/semiformal) - a fast tokenizer/lexer for text using unicode.org's TR-29 segmentation rules, built with re2c
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
@@ -167,7 +167,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/skip_list](https://github.com/goodcleanfun/skip_list) - Randomized skip-list using memory pool
  - [goodcleanfun/splay_tree](https://github.com/goodcleanfun/splay_tree) - Splay tree, an adaptive binary search tree with query time proportional to the entropy of access patterns, using a memory pool
  - [goodcleanfun/matrix](https://github.com/goodcleanfun/matrix) - Generic dense matrix operations including BLAS
- - [goodcleanfun/sparse_matrix)[https://github.com/goodcleanfun/sparse_matrix) - Sparse matrix operations including efficient sparse matrix-matrix multiply
+ - [goodcleanfun/sparse_matrix](https://github.com/goodcleanfun/sparse_matrix) - Sparse matrix operations including efficient sparse matrix-matrix multiply
 
 ## Parsing
 
