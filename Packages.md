@@ -42,6 +42,10 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [promsize/msprintf](https://github.com/promsize/msprintf) - Allocating versions of sprintf
  - [kokke/tiny-regex-c](https://github.com/kokke/tiny-regex-c) - Small portable regex
  - [mofosyne/strtok_escaped.c](https://github.com/mofosyne/strtok_escaped.c) -  Tokenise a string from a single char deliminator. This is an alternative to strtok but with escaped character support for deliminating a string with a single char (e.g. csv or psv) 
+ - [goodcleanfun/utf8proc](https://github.com/goodcleanfun/utf8proc) - clib pointer to utf8proc for processing UTF-8 data, unicode normalization, etc.
+ - [goodcleanfun/char_array](https://github.com/goodcleanfun/char_array) - safe, dynamic character arrays with string join operations
+ - [goodcleanfun/cstring_array](https://github.com/goodcleanfun/cstring_array) - stores many C NUL-terminated strings as one contiguous, dynamic/resizable array or characters with index pointers, good for e.g. tokenized strings.
+ - [goodcleanfun/semiformal](htps://github.com/goodcleanfun/semiformal) - a fast tokenizer/lexer for text using unicode.org's TR-29 segmentation rules, built with re2c
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
@@ -151,6 +155,19 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [4thel00z/env.h](https://github.com/4thel00z/env.h) - Utilities to nicely interact with the environment variables.
  - [exbotanical/lib.cartilage](https://github.com/exbotanical/lib.cartilage) - A library of various linked list data structures.
  - [exbotanical/lib.envoy](https://github.com/exbotanical/lib.envoy) - Thread-safe notification chains.
+ - [goodcleanfun/array](https://github.com/goodcleanfun/array) - Generic, dynamic arrays
+ - [goodcleanfun/heap](https://github.com/goodcleanfun/heap) - Generic min/max heap based on a dynamic array
+ - [goodcleanfun/circular_buffer](https://github.com/goodcleanfun/circular_buffer) - Generic, growable circular buffer implementation for deques
+ - [goodcleanfun/memory_pool](https://github.com/goodcleanfun/memory_pool) - Generic, growable memory pool of fixed-sized objects (tree nodes, etc.)
+ - [goodcleanfun/binary_tree](https://github.com/goodcleanfun/binary_tree) - General functions for making variour kinds of binary trees
+ - [goodcleanfun/avl_tree](https://github.com/goodcleanfun/avl_tree) - AVL tree using a memory pool
+ - [goodcleanfun/btree](https://github.com/goodcleanfun/btree) - efficient B+-tree implementation using memory pool
+ - [goodcleanfun/weight_balanced_tree](https://github.com/goodcleanfun/weight_balanced_tree) - Weight-balanced tree using a memory pool
+ - [goodcleanfun/red_black_tree](https://github.com/goodcleanfun/red_black_tree) - Red-black tree using a memory pool
+ - [goodcleanfun/skip_list](https://github.com/goodcleanfun/skip_list) - Randomized skip-list using memory pool
+ - [goodcleanfun/splay_tree](https://github.com/goodcleanfun/splay_tree) - Splay tree, an adaptive binary search tree with query time proportional to the entropy of access patterns, using a memory pool
+ - [goodcleanfun/matrix](https://github.com/goodcleanfun/matrix) - Generic dense matrix operations including BLAS
+ - [goodcleanfun/sparse_matrix)[https://github.com/goodcleanfun/sparse_matrix) - Sparse matrix operations including efficient sparse matrix-matrix multiply
 
 ## Parsing
 
@@ -204,6 +221,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [Isty001/copy](https://github.com/Isty001/copy) - Copies files, directories recursively
  - [clibs/which](https://github.com/clibs/which) - Locate executable via `$PATH` or given string
  - [likle/cwalk](https://github.com/likle/cwalk) - Path library for C/C++. Cross-Platform for Windows, MacOS and Linux. Supports UNIX and Windows path styles on those platforms.
+ - [goodcleanfun/file_utils](https://github.com/goodcleanfun/file_utils) - endian-agnostic file I/O for numeric types and arrays
 
 ## Hashing
  - [Cyan4973/xxHash](https://github.com/Cyan4973/xxHash) - Extremely fast non-cryptographic hash algorithm
@@ -276,7 +294,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [guillermocalvo/exceptions4c](https://github.com/guillermocalvo/exceptions4c) - An exception handling framework for C
  - [Mobiushorizons/closure_module](https://github.com/MobiusHorizons/closure_module) - Standardized callback interface.
  - [aperezdc/autocleanup](https://github.com/aperezdc/autocleanup) - Utility macros for typesafe RAII-style scoped cleanups for variables.
-
+ - [goodcleanfun/threading](https://github.com/goodcleanfun/threading) - cross-platform C11 threads.h implementation that works on Linux, Mac, and Windows, plus a cross-platform read-write lock
 
 
 ## Serialization
@@ -356,6 +374,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [erstan/ceval](https://github.com/erstan/ceval) - Parse and evaluate math expressions
  - [tochinet/Posit](https://github.com/tochinet/Posit) - Posit arithmetic for embedded systems
  - [mofosyne/bound_and_clamp.c](https://github.com/mofosyne/bound_and_clamp.c) - Various macros and functions for validating and guarding signals in c (Bounds, Clamps, etc...) 
+ - [goodcleanfun/vector_ops](https://github.com/goodcleanfun/vector_ops) - Vectorized operations for numeric arrays using OpenMP if available
 
 ## AVR
 
