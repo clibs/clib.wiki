@@ -105,7 +105,6 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [exbotanical/libutil](https://github.com/exbotanical/libutil) - JavaScript-inspired utilities for arrays and buffers.
  - [phoenixpinpoint/Surveyor](https://github.com/phoenixpinpoint/Surveyor) - A dependency build management tool for clib
  - [mofosyne/sexp_prettify](https://github.com/mofosyne/sexp_prettify) - Prettifies S-expressions (Based On KiCAD formatting)
- - [mofosyne/minimal-multipart-form-data-parser-c](https://github.com/mofosyne/minimal-multipart-form-data-parser-c) - Minimal multipart/form-data Parser in C. Handles only one file, no validation. Targeting embedded systems, so aiming for small code size over speed or features.
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
@@ -189,6 +188,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [hyperrealm/libconfig](https://github.com/hyperrealm/libconfig) - Lightweight fully reentrant configuration parsing library well suited to memory-constrained systems.
  - [likle/cargs](https://github.com/likle/cargs) - A lightweight cross-platform getopt alternative that works on Linux, Windows and macOS. Command line argument parser library for C/C++. Can be used to parse argv and argc parameters.
  - [phoenixpinpoint/md4c-clib](https://github.com/phoenixpinpoint/md4c-clib) - Markdown Parser and HTML Generator for C. Ported from github.com/mity.
+ - [mofosyne/minimal-multipart-form-data-parser-c](https://github.com/mofosyne/minimal-multipart-form-data-parser-c) - Minimal multipart/form-data Parser in C. Handles only one file, no validation. Targeting embedded systems, so aiming for small code size over speed or features.
 
 ## Encoding/Decoding
 
