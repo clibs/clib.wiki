@@ -105,6 +105,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [exbotanical/libutil](https://github.com/exbotanical/libutil) - JavaScript-inspired utilities for arrays and buffers.
  - [phoenixpinpoint/Surveyor](https://github.com/phoenixpinpoint/Surveyor) - A dependency build management tool for clib
  - [mofosyne/sexp_prettify](https://github.com/mofosyne/sexp_prettify) - Prettifies S-expressions (Based On KiCAD formatting)
+ - [mofosyne/minimal-multipart-form-data-parser-c](https://github.com/mofosyne/minimal-multipart-form-data-parser-c) - Minimal multipart/form-data Parser in C. Handles only one file, no validation. Targeting embedded systems, so aiming for small code size over speed or features.
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
