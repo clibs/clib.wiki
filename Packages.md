@@ -168,6 +168,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/splay_tree](https://github.com/goodcleanfun/splay_tree) - Splay tree, an adaptive binary search tree with query time proportional to the entropy of access patterns, using a memory pool
  - [goodcleanfun/matrix](https://github.com/goodcleanfun/matrix) - Generic dense matrix operations including BLAS
  - [goodcleanfun/sparse_matrix](https://github.com/goodcleanfun/sparse_matrix) - Sparse matrix operations including efficient sparse matrix-matrix multiply
+ - [phoenixpinpoint/phoenixpinpoint](https://github.com/phoenixpinpoint/lsq) - A List, Stack and, Queue library based on a doubly linked list
 
 ## Parsing
 
