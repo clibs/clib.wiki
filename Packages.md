@@ -190,6 +190,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [likle/cargs](https://github.com/likle/cargs) - A lightweight cross-platform getopt alternative that works on Linux, Windows and macOS. Command line argument parser library for C/C++. Can be used to parse argv and argc parameters.
  - [phoenixpinpoint/md4c-clib](https://github.com/phoenixpinpoint/md4c-clib) - Markdown Parser and HTML Generator for C. Ported from github.com/mity.
  - [mofosyne/minimal-multipart-form-data-parser-c](https://github.com/mofosyne/minimal-multipart-form-data-parser-c) - Minimal multipart/form-data Parser in C. Handles only one file, no validation. Targeting embedded systems, so aiming for small code size over speed or features.
+ - [mofosyne/libyuarel](https://github.com/mofosyne/libyuarel) - Simple C library for parsing URLs with zero-copy and no mallocs, including querystring.
 
 ## Encoding/Decoding
 
