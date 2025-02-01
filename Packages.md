@@ -191,7 +191,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [phoenixpinpoint/md4c-clib](https://github.com/phoenixpinpoint/md4c-clib) - Markdown Parser and HTML Generator for C. Ported from github.com/mity.
  - [mofosyne/minimal-multipart-form-data-parser-c](https://github.com/mofosyne/minimal-multipart-form-data-parser-c) - Minimal multipart/form-data Parser in C. Handles only one file, no validation. Targeting embedded systems, so aiming for small code size over speed or features.
  - [mofosyne/libyuarel](https://github.com/mofosyne/libyuarel) - Simple C library for parsing URLs with zero-copy and no mallocs, including querystring.
- - [mofosyne/kv_parse_value.c](https://github.com/mofosyne/kv_parse_value.c) - Simple ANSI C Key Value String Parser 
+ - [mofosyne/kv_get_value.c](https://github.com/mofosyne/kv_get_value.c) - Simple ANSI C Key Value String Parser. Reads entire buffer/file to locate a specific key and return a value string. Good for small projects not caring about speed.
 
 ## Encoding/Decoding
 
