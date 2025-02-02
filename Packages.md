@@ -212,6 +212,9 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [aperezdc/ulid-c](https://github.com/aperezdc/ulid-c) - Create and encode ULIDs, Universal Lexicographically-sortable Identifiers.
  - [jwerle/libsleepfile](https://github.com/jwerle/libsleepfile) - A C99 library for interacting with SLEEP file storage.
  - [sorribas/varint.c](https://github.com/sorribas/varint.c) - C library to encode/decode [protobuf-style varint](https://developers.google.com/protocol-buffers/docs/encoding#varints).
+  - [goodcleanfun/byte_order](https://github.com/goodcleanfun/byte_order) - read/write numeric types specifying endianness
+  - [goodcleanfun/lex_order](https://github.com/goodcleanfun/lex_order) - convert numeric types into binary-comparable representations that sort lexicographically
+  - [goodcleanfun/byte_struct](https://github.com/goodcleanfun/byte_struct) - a dynamic struct format (similar to Python's struct.pack/struc.unpack but with arrays and lexicographic sorting) useful for compound keys in trees/tries, prefix compression.
 
 ## Filesystem
  - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
@@ -226,6 +229,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [clibs/which](https://github.com/clibs/which) - Locate executable via `$PATH` or given string
  - [likle/cwalk](https://github.com/likle/cwalk) - Path library for C/C++. Cross-Platform for Windows, MacOS and Linux. Supports UNIX and Windows path styles on those platforms.
  - [goodcleanfun/file_utils](https://github.com/goodcleanfun/file_utils) - endian-agnostic file I/O for numeric types and arrays
+ - [goodcleanfun/mapped_file](https://github.com/goodcleanfun/mapped_file) - cross-platform mapped file (mmap) implementation
 
 ## Hashing
  - [Cyan4973/xxHash](https://github.com/Cyan4973/xxHash) - Extremely fast non-cryptographic hash algorithm
