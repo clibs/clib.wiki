@@ -192,6 +192,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [mofosyne/minimal-multipart-form-data-parser-c](https://github.com/mofosyne/minimal-multipart-form-data-parser-c) - Minimal multipart/form-data Parser in C. Handles only one file, no validation. Targeting embedded systems, so aiming for small code size over speed or features.
  - [mofosyne/libyuarel](https://github.com/mofosyne/libyuarel) - Simple C library for parsing URLs with zero-copy and no mallocs, including querystring.
  - [mofosyne/kv_get_value.c](https://github.com/mofosyne/kv_get_value.c) - Simple ANSI C Key Value String Parser. Reads entire buffer/file to locate a specific key and return a value string. Good for small projects not caring about speed.
+ - [mofosyne/kv_parse.c](https://github.com/mofosyne/kv_parse.c) - Composible Key Value Parser C library for parsing key value strings with zero-copy and no mallocs
 
 ## Encoding/Decoding
 
