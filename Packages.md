@@ -158,8 +158,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/array](https://github.com/goodcleanfun/array) - Generic, dynamic arrays
  - [goodcleanfun/heap](https://github.com/goodcleanfun/heap) - Generic min/max heap based on a dynamic array
  - [goodcleanfun/circular_buffer](https://github.com/goodcleanfun/circular_buffer) - Generic, growable circular buffer implementation for deques
- - [goodcleanfun/memory_pool](https://github.com/goodcleanfun/memory_pool) - Generic, growable memory pool of fixed-sized objects (tree nodes, etc.)
- - [goodcleanfun/binary_tree](https://github.com/goodcleanfun/binary_tree) - General functions for making variour kinds of binary trees
+ - [goodcleanfun/memory_pool](https://github.com/goodcleanfun/memory_pool) - Generic, growable memory pool of fixed-sized objects (tree nodes, etc.). Includes thread-safe implementation using atomics and reader-writer locks.
+ - [goodcleanfun/binary_tree](https://github.com/goodcleanfun/binary_tree) - General functions for making various kinds of binary trees
  - [goodcleanfun/avl_tree](https://github.com/goodcleanfun/avl_tree) - AVL tree using a memory pool
  - [goodcleanfun/btree](https://github.com/goodcleanfun/btree) - efficient B+-tree implementation using memory pool
  - [goodcleanfun/weight_balanced_tree](https://github.com/goodcleanfun/weight_balanced_tree) - Weight-balanced tree using a memory pool
@@ -169,6 +169,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/matrix](https://github.com/goodcleanfun/matrix) - Generic dense matrix operations including BLAS
  - [goodcleanfun/sparse_matrix](https://github.com/goodcleanfun/sparse_matrix) - Sparse matrix operations including efficient sparse matrix-matrix multiply
  - [phoenixpinpoint/phoenixpinpoint](https://github.com/phoenixpinpoint/lsq) - A List, Stack and, Queue library based on a doubly linked list
+ - [goodcleanfun/weighted_sum_interval_tree](https://github.com/goodcleanfun/weighted_sum_interval_tree) - A dynamic, generic interval tree which keeps track of a set of intervals and evaluates the sum of all intervals containing a query point.
+ - [goodcleanfun/max_interval_tree](https://github.com/goodcleanfun/max_interval_tree) - Max-interval tree finds for a set of weighted intervals and a given query key, the max weight for the interval containing that key as well as maintaining a constant-time global maximum.
 
 ## Parsing
 
@@ -215,7 +217,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [sorribas/varint.c](https://github.com/sorribas/varint.c) - C library to encode/decode [protobuf-style varint](https://developers.google.com/protocol-buffers/docs/encoding#varints).
   - [goodcleanfun/byte_order](https://github.com/goodcleanfun/byte_order) - read/write numeric types specifying endianness
   - [goodcleanfun/lex_order](https://github.com/goodcleanfun/lex_order) - convert numeric types into binary-comparable representations that sort lexicographically
-  - [goodcleanfun/byte_struct](https://github.com/goodcleanfun/byte_struct) - a dynamic struct format (similar to Python's struct.pack/struc.unpack but with arrays and lexicographic sorting) useful for compound keys in trees/tries, prefix compression.
+  - [goodcleanfun/byte_struct](https://github.com/goodcleanfun/byte_struct) - a dynamic struct format (similar to Python's struct.pack/struct.unpack but with arrays and lexicographic sorting) useful for compound keys in trees/tries, prefix compression.
 
 ## Filesystem
  - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
