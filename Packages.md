@@ -218,6 +218,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
   - [goodcleanfun/byte_order](https://github.com/goodcleanfun/byte_order) - read/write numeric types specifying endianness
   - [goodcleanfun/lex_order](https://github.com/goodcleanfun/lex_order) - convert numeric types into binary-comparable representations that sort lexicographically
   - [goodcleanfun/byte_struct](https://github.com/goodcleanfun/byte_struct) - a dynamic struct format (similar to Python's struct.pack/struct.unpack but with arrays and lexicographic sorting) useful for compound keys in trees/tries, prefix compression.
+ - [mofosyne/char-utils.h](https://github.com/mofosyne/char-utils.h) - small C utility library macros and functions for char handling. e.g. conversion or checks for hex, digits and ascii values. Such as hex char to int and int to hex char.
 
 ## Filesystem
  - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
