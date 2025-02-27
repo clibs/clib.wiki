@@ -389,6 +389,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [tochinet/Posit](https://github.com/tochinet/Posit) - Posit arithmetic for embedded systems
  - [mofosyne/bound_and_clamp.c](https://github.com/mofosyne/bound_and_clamp.c) - Various macros and functions for validating and guarding signals in c (Bounds, Clamps, etc...) 
  - [goodcleanfun/vector_ops](https://github.com/goodcleanfun/vector_ops) - Vectorized operations for numeric arrays using OpenMP if available
+ - [mofosyne/linmap.h](https://github.com/mofosyne/linmap.h) - Lightweight Linear Mapping Library (e.g. ADC Conversion)
 
 ## AVR
 
