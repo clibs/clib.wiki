@@ -171,6 +171,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [phoenixpinpoint/phoenixpinpoint](https://github.com/phoenixpinpoint/lsq) - A List, Stack and, Queue library based on a doubly linked list
  - [goodcleanfun/weighted_sum_interval_tree](https://github.com/goodcleanfun/weighted_sum_interval_tree) - A dynamic, generic interval tree which keeps track of a set of intervals and evaluates the sum of all intervals containing a query point.
  - [goodcleanfun/max_interval_tree](https://github.com/goodcleanfun/max_interval_tree) - Max-interval tree finds for a set of weighted intervals and a given query key, the max weight for the interval containing that key as well as maintaining a constant-time global maximum.
+ - [mofosyne/cbuff.h](https://github.com/mofosyne/cbuff.h) - Malloc free, minimum overhead implementation of a circular buffer. Static inlined handlers for speed and ease of usage in various projects. Both index and pointer approach is provided.
 
 ## Parsing
 
