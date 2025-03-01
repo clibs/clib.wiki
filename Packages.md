@@ -196,6 +196,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [mofosyne/libyuarel](https://github.com/mofosyne/libyuarel) - Simple C library for parsing URLs with zero-copy and no mallocs, including querystring.
  - [mofosyne/kv_get_value.c](https://github.com/mofosyne/kv_get_value.c) - Simple ANSI C Key Value String Parser. Reads entire buffer/file to locate a specific key and return a value string. Good for small projects not caring about speed.
  - [mofosyne/kv_parse.c](https://github.com/mofosyne/kv_parse.c) - Composible Key Value Parser C library for parsing key value strings with zero-copy and no mallocs. (Can support INI style config files)
+ - [aperezdc/sixpack](https://github.com/aperezdc/sixpack/) - Small HiPack parser, may be configured to avoid allocations and target embedded devices.
 
 ## Encoding/Decoding
 
