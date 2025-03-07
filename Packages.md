@@ -46,6 +46,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/char_array](https://github.com/goodcleanfun/char_array) - safe, dynamic character arrays with string join operations
  - [goodcleanfun/cstring_array](https://github.com/goodcleanfun/cstring_array) - stores many C NUL-terminated strings as one contiguous, dynamic/resizable array or characters with index pointers, good for e.g. tokenized strings.
  - [goodcleanfun/semiformal](https://github.com/goodcleanfun/semiformal) - a fast tokenizer/lexer for text using unicode.org's TR-29 segmentation rules, built with re2c
+ - [c-sdk/strnstr](https://github.com/c-sdk/strnstr) - strnstr(3) implementation polyfill.
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
