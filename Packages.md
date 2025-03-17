@@ -237,6 +237,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [likle/cwalk](https://github.com/likle/cwalk) - Path library for C/C++. Cross-Platform for Windows, MacOS and Linux. Supports UNIX and Windows path styles on those platforms.
  - [goodcleanfun/file_utils](https://github.com/goodcleanfun/file_utils) - endian-agnostic file I/O for numeric types and arrays
  - [goodcleanfun/mapped_file](https://github.com/goodcleanfun/mapped_file) - cross-platform mapped file (mmap) implementation
+ - [rswinkle/file_browser](https://github.com/rswinkle/file_browser) - single-header cross-platform file browsing for any UI system
 
 ## Hashing
  - [Cyan4973/xxHash](https://github.com/Cyan4973/xxHash) - Extremely fast non-cryptographic hash algorithm
