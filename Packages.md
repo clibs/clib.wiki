@@ -310,6 +310,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [willemt/uv_multiplex](https://github.com/willemt/uv_multiplex) - Let's share one TCP socket across multiple threads
  - [willemt/bmon](https://github.com/willemt/bmon) - Batch work from multiple threads
  - [guillermocalvo/exceptions4c](https://github.com/guillermocalvo/exceptions4c) - An exception handling library for C
+ - [guillermocalvo/resultlib](https://github.com/guillermocalvo/resultlib) - Elegant error handling in C
  - [Mobiushorizons/closure_module](https://github.com/MobiusHorizons/closure_module) - Standardized callback interface.
  - [aperezdc/autocleanup](https://github.com/aperezdc/autocleanup) - Utility macros for typesafe RAII-style scoped cleanups for variables.
  - [goodcleanfun/threading](https://github.com/goodcleanfun/threading) - cross-platform C11 threads.h implementation that works on Linux, Mac, and Windows, plus a cross-platform read-write lock
