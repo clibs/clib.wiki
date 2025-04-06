@@ -107,6 +107,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [phoenixpinpoint/Surveyor](https://github.com/phoenixpinpoint/Surveyor) - A dependency build management tool for clib
  - [mofosyne/sexp_prettify](https://github.com/mofosyne/sexp_prettify) - Prettifies S-expressions (Based On KiCAD formatting)
  - [rswinkle/clnk](https://github.com/rswinkle/clnk) - single-header library to extract the path from windows shortcut files (.lnk files)
+ - [goodcleanfun/sort](https://github.com/goodcleanfun/sort) - Generic sort algorithms from [klib](https://github.com/attractivechaos/klib) including heapsort, introsort, ksmall, mergesort, radixsort and random shuffle
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
