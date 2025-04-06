@@ -108,6 +108,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [mofosyne/sexp_prettify](https://github.com/mofosyne/sexp_prettify) - Prettifies S-expressions (Based On KiCAD formatting)
  - [rswinkle/clnk](https://github.com/rswinkle/clnk) - single-header library to extract the path from windows shortcut files (.lnk files)
  - [goodcleanfun/sort](https://github.com/goodcleanfun/sort) - Generic sort algorithms from [klib](https://github.com/attractivechaos/klib) including heapsort, introsort, ksmall, mergesort, radixsort and random shuffle
+ - [goodcleanfun/bit_utils](https://github.com/goodcleanfun/bit_utils) - Cross-platform popcount/ctz/clz using C11 _Generic for different sizes
+ - [goodcleanfun/geohash](https://github.com/goodcleanfun/geohash) - efficient and correct implementation of geohash algorithm based on [skeeto/geohash](https://github.com/skeeto/geohash) with a few improvements and a function to get bounds for a given geohash
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
