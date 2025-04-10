@@ -110,6 +110,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/sort](https://github.com/goodcleanfun/sort) - Generic sort algorithms from [klib](https://github.com/attractivechaos/klib) including heapsort, introsort, ksmall, mergesort, radixsort and random shuffle
  - [goodcleanfun/bit_utils](https://github.com/goodcleanfun/bit_utils) - Cross-platform popcount/ctz/clz using C11 _Generic for different sizes
  - [goodcleanfun/geohash](https://github.com/goodcleanfun/geohash) - efficient and correct implementation of geohash algorithm based on [skeeto/geohash](https://github.com/skeeto/geohash) with a few improvements and a function to get bounds for a given geohash
+- [goodcleanfun/random](https://github.com/goodcleanfun/random) - simple, fast, space-efficient, statistically good algorithms for random number generation using the [PCG family](https://www.pcg-random.org/).
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
@@ -169,7 +170,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/btree](https://github.com/goodcleanfun/btree) - efficient B+-tree implementation using memory pool
  - [goodcleanfun/weight_balanced_tree](https://github.com/goodcleanfun/weight_balanced_tree) - Weight-balanced tree using a memory pool
  - [goodcleanfun/red_black_tree](https://github.com/goodcleanfun/red_black_tree) - Red-black tree using a memory pool
- - [goodcleanfun/skip_list](https://github.com/goodcleanfun/skip_list) - Randomized skip-list using memory pool
+ - [goodcleanfun/skip_list](https://github.com/goodcleanfun/skip_list) - Randomized skip-list using memory pool, PCG for random number generation, and the bit counting trick to reduce calls to rand
  - [goodcleanfun/splay_tree](https://github.com/goodcleanfun/splay_tree) - Splay tree, an adaptive binary search tree with query time proportional to the entropy of access patterns, using a memory pool
  - [goodcleanfun/matrix](https://github.com/goodcleanfun/matrix) - Generic dense matrix operations including BLAS
  - [goodcleanfun/sparse_matrix](https://github.com/goodcleanfun/sparse_matrix) - Sparse matrix operations including efficient sparse matrix-matrix multiply
