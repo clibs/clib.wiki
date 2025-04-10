@@ -110,7 +110,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/sort](https://github.com/goodcleanfun/sort) - Generic sort algorithms from [klib](https://github.com/attractivechaos/klib) including heapsort, introsort, ksmall, mergesort, radixsort and random shuffle
  - [goodcleanfun/bit_utils](https://github.com/goodcleanfun/bit_utils) - Cross-platform popcount/ctz/clz using C11 _Generic for different sizes
  - [goodcleanfun/geohash](https://github.com/goodcleanfun/geohash) - efficient and correct implementation of geohash algorithm based on [skeeto/geohash](https://github.com/skeeto/geohash) with a few improvements and a function to get bounds for a given geohash
-- [goodcleanfun/random](https://github.com/goodcleanfun/random) - simple, fast, space-efficient, statistically good algorithms for random number generation using the [PCG family](https://www.pcg-random.org/).
+- [goodcleanfun/random](https://github.com/goodcleanfun/random) - simple, fast, space-efficient, statistically good algorithms for random number generation using the [PCG family](https://www.pcg-random.org/). Includes cross-platform function get OS entropy from either /dev/urandom if available or address-space randomization if not.
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
@@ -322,6 +322,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [Mobiushorizons/closure_module](https://github.com/MobiusHorizons/closure_module) - Standardized callback interface.
  - [aperezdc/autocleanup](https://github.com/aperezdc/autocleanup) - Utility macros for typesafe RAII-style scoped cleanups for variables.
  - [goodcleanfun/threading](https://github.com/goodcleanfun/threading) - cross-platform C11 threads.h implementation that works on Linux, Mac, and Windows, plus a cross-platform read-write lock
+ - [goodcleanfun/spinlock](https://github.com/goodcleanfun/spinlock) - simple spinlock implementation using C11 atomic_flag test-and-set
 
 
 ## Serialization
