@@ -403,8 +403,9 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [erstan/ceval](https://github.com/erstan/ceval) - Parse and evaluate math expressions
  - [tochinet/Posit](https://github.com/tochinet/Posit) - Posit arithmetic for embedded systems
  - [mofosyne/bound_and_clamp.c](https://github.com/mofosyne/bound_and_clamp.c) - Various macros and functions for validating and guarding signals in c (Bounds, Clamps, etc...) 
- - [goodcleanfun/vector_ops](https://github.com/goodcleanfun/vector_ops) - Vectorized operations for numeric arrays using OpenMP if available
+ - [goodcleanfun/vectorized](https://github.com/goodcleanfun/vectorized) - Vectorized operations for numeric arrays using OpenMP if available
  - [mofosyne/linmap.h](https://github.com/mofosyne/linmap.h) - Lightweight Linear Mapping Library (e.g. ADC Conversion)
+ - [goodcleanfun/simde_avx2](https://github.com/goodcleanfun/simde_avx2) - pulls latest release from SIMD Everywhere, a well-tested header-only library which implements SIMD instruction sets for systems which don't natively support them. This clib package only pulls in the necessary headers for supporting AVX2 instructions.
 
 ## AVR
 
