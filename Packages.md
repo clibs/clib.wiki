@@ -403,9 +403,10 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [erstan/ceval](https://github.com/erstan/ceval) - Parse and evaluate math expressions
  - [tochinet/Posit](https://github.com/tochinet/Posit) - Posit arithmetic for embedded systems
  - [mofosyne/bound_and_clamp.c](https://github.com/mofosyne/bound_and_clamp.c) - Various macros and functions for validating and guarding signals in c (Bounds, Clamps, etc...) 
- - [goodcleanfun/vectorized](https://github.com/goodcleanfun/vectorized) - Vectorized operations for numeric arrays using OpenMP if available
+ - [goodcleanfun/vectorized](https://github.com/goodcleanfun/vectorized) - Vectorized operations for numeric arrays using OpenMP if available. Includes cross-platform (via SIMDe) AVX2 vectorized implementations of exp, log, sin and cos.
  - [mofosyne/linmap.h](https://github.com/mofosyne/linmap.h) - Lightweight Linear Mapping Library (e.g. ADC Conversion)
- - [goodcleanfun/simde_avx2](https://github.com/goodcleanfun/simde_avx2) - pulls latest release from SIMD Everywhere, a well-tested header-only library which implements SIMD instruction sets for systems which don't natively support them. This clib package only pulls in the necessary headers for supporting AVX2 instructions.
+ - [goodcleanfun/simde_avx2](https://github.com/goodcleanfun/simde_avx2) - pulls latest release from SIMD Everywhere, a well-tested header-only library which implements SIMD instruction sets for systems which don't natively support them e.g. will allow using AVX2 code on any platform and will generate the appropriate instructions, say NEON on Apple's M chips. This clib package only pulls in the necessary headers for supporting AVX2 instructions.
+ - [goodcleanfun/simde_sse2](https://github.com/goodcleanfun/simde_sse2) - pulls latest release from SIMD Everywhere, a well-tested header-only library which implements SIMD instruction sets for systems which don't natively support them e.g. will allow using SSE2 code on any platform and will generate the appropriate instructions, say NEON on Apple's M chips. This clib package only pulls in the necessary headers for supporting SSE2 instructions.
 
 ## AVR
 
