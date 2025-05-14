@@ -111,6 +111,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/bit_utils](https://github.com/goodcleanfun/bit_utils) - Cross-platform popcount/ctz/clz using C11 _Generic for different sizes
  - [goodcleanfun/geohash](https://github.com/goodcleanfun/geohash) - efficient and correct implementation of geohash algorithm based on [skeeto/geohash](https://github.com/skeeto/geohash) with a few improvements and a function to get bounds for a given geohash
 - [goodcleanfun/random](https://github.com/goodcleanfun/random) - simple, fast, space-efficient, statistically good algorithms for random number generation using the [PCG family](https://www.pcg-random.org/). Includes cross-platform function get OS entropy from either /dev/urandom if available or address-space randomization if not.
+- [mofosyne/sensor_smoother.c](https://github.com/mofosyne/sensor_smoother.c) - Smoothing filter intended for sensors in embedded applications
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
