@@ -48,6 +48,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/semiformal](https://github.com/goodcleanfun/semiformal) - a fast tokenizer/lexer for text using unicode.org's TR-29 segmentation rules, built with re2c
  - [c-sdk/strnstr](https://github.com/c-sdk/strnstr) - strnstr(3) implementation polyfill.
  - [goodcleanfun/simd_utf8](https://github.com/goodcleanfun/simd_utf8) - fast UTF-8 validation using the range algorithm with AVX2 instructions, made cross-platform via SIMDe
+ - [goodcleanfun/simd_transcoding](https://github.com/goodcleanfun/simd_transcoding) - Transcoding UTF-8/Latin-1/UTF-16/UTF-32 with SIMDe AVX2 functions, port of [simdutf](https://github.com/simdutf/simdutf) AVX2 transcoding routines to C, with a safer API.
+
 
 ## Utilities
  - [clibs/rgba](https://github.com/clibs/rgba) - rgba color string parser
