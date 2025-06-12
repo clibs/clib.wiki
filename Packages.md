@@ -115,6 +115,10 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/geohash](https://github.com/goodcleanfun/geohash) - efficient and correct implementation of geohash algorithm based on [skeeto/geohash](https://github.com/skeeto/geohash) with a few improvements and a function to get bounds for a given geohash
 - [goodcleanfun/random](https://github.com/goodcleanfun/random) - simple, fast, space-efficient, statistically good algorithms for random number generation using the [PCG family](https://www.pcg-random.org/). Includes cross-platform function get OS entropy from either /dev/urandom if available or address-space randomization if not.
 - [mofosyne/sensor_smoother.c](https://github.com/mofosyne/sensor_smoother.c) - Smoothing filter intended for sensors in embedded applications
+- [goodcleanfun/likely](https://github.com/goodcleanfun/likely) cross-platform branch prediction macros
+- [goodcleanfun/aligned](https://github.com/goodcleanfun/aligned) cross-platform aligned malloc/free and an aligned realloc implementation for dynamic structures
+- [goodcleanfun/pointer_tag](https://github.com/goodcleanfun/pointer_tag) utilities for pointer tagging/untagging using the least significant bits
+- [goodcleanfun/cpu_relax](https://github.com/goodcleanfun/cpu_relax) cross-platform intrinsics/inline Assembly for a hardware pause/NOP, used to minimize busy waiting in spinlocks and other lock-free contexts
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
@@ -182,10 +186,11 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/weighted_sum_interval_tree](https://github.com/goodcleanfun/weighted_sum_interval_tree) - A dynamic, generic interval tree which keeps track of a set of intervals and evaluates the sum of all intervals containing a query point.
  - [goodcleanfun/max_interval_tree](https://github.com/goodcleanfun/max_interval_tree) - Max-interval tree finds for a set of weighted intervals and a given query key, the max weight for the interval containing that key as well as maintaining a constant-time global maximum.
  - [mofosyne/cbuff.h](https://github.com/mofosyne/cbuff.h) - Malloc free, minimum overhead implementation of a circular buffer. Static inlined handlers for speed and ease of usage in various projects. Both index and pointer approach is provided.
- - [goodcleanfun/stack](https://github.com/goodcleanfun/linked_list) - Generic stack using a singly linked list with a memory pool for nodes. Includes thread-safe mode using atomics/compare-and-swap. Mostly lock-free except for the lock held on the memory pool when allocating a new block of nodes.
+ - [goodcleanfun/stack](https://github.com/goodcleanfun/stack) - Generic stack using a singly linked list with a memory pool for nodes. Includes thread-safe mode using atomics/compare-and-swap. Mostly lock-free except for the lock held on the memory pool when allocating a new block of nodes.
  - [goodcleanfun/khash](https://github.com/goodcleanfun/khash) - clib pointer to efficient hashtable implementation in [klib](https://github.com/attractivechaos/klib)
  - [goodcleanfun/set](https://github.com/goodcleanfun/set) - Generic set container with intersection/union/difference, etc. built on khash
  - [goodcleanfun/dict](https://github.com/goodcleanfun/dict) - Generic dictionary built on khash
+ 
 
 ## Parsing
 
@@ -407,7 +412,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [erstan/ceval](https://github.com/erstan/ceval) - Parse and evaluate math expressions
  - [tochinet/Posit](https://github.com/tochinet/Posit) - Posit arithmetic for embedded systems
  - [mofosyne/bound_and_clamp.c](https://github.com/mofosyne/bound_and_clamp.c) - Various macros and functions for validating and guarding signals in c (Bounds, Clamps, etc...) 
- - [goodcleanfun/vectorized](https://github.com/goodcleanfun/vectorized) - Vectorized operations for numeric arrays using OpenMP if available. Includes cross-platform (via SIMDe) AVX2 vectorized implementations of exp, log, sin and cos.
+ - [goodcleanfun/vectorized](https://github.com/goodcleanfun/vectorized) - Vectorized operations for numeric arrays using multithreading on larger arrays and SIMD in all cases if compiled with OpenMP. Includes cross-platform (via SIMDe) AVX2 vectorized implementations of exp, log, sin and cos.
  - [mofosyne/linmap.h](https://github.com/mofosyne/linmap.h) - Lightweight Linear Mapping Library (e.g. ADC Conversion)
  - [goodcleanfun/simde_avx2](https://github.com/goodcleanfun/simde_avx2) - pulls latest release from SIMD Everywhere, a well-tested header-only library which implements SIMD instruction sets for systems which don't natively support them e.g. will allow using AVX2 code on any platform and will generate the appropriate instructions, say NEON on Apple's M chips. This clib package only pulls in the necessary headers for supporting AVX2 instructions.
  - [goodcleanfun/simde_sse2](https://github.com/goodcleanfun/simde_sse2) - pulls latest release from SIMD Everywhere, a well-tested header-only library which implements SIMD instruction sets for systems which don't natively support them e.g. will allow using SSE2 code on any platform and will generate the appropriate instructions, say NEON on Apple's M chips. This clib package only pulls in the necessary headers for supporting SSE2 instructions.
