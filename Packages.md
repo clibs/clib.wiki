@@ -333,7 +333,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [aperezdc/autocleanup](https://github.com/aperezdc/autocleanup) - Utility macros for typesafe RAII-style scoped cleanups for variables.
  - [goodcleanfun/threading](https://github.com/goodcleanfun/threading) - cross-platform C11 threads.h implementation that works on Linux, Mac, and Windows, plus a cross-platform read-write lock
  - [goodcleanfun/spinlock](https://github.com/goodcleanfun/spinlock) - simple spinlock implementation using C11 atomic_flag test-and-set
-
+ - [goodcleanfun/seqlock](https://github.com/goodcleanfun/seqlock) - a cross-platform sequence lock, an efficient reader-writer synchronization mechanism for updating shared data (but not pointer-based structures) where reads vastly outnumber writes while also avoiding writer starvation.
 
 ## Serialization
  - [willemt/heapless-bencode](https://github.com/willemt/heapless-bencode) - Bencode reader that doesn't use the heap
