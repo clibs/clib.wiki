@@ -332,7 +332,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [Mobiushorizons/closure_module](https://github.com/MobiusHorizons/closure_module) - Standardized callback interface.
  - [aperezdc/autocleanup](https://github.com/aperezdc/autocleanup) - Utility macros for typesafe RAII-style scoped cleanups for variables.
  - [goodcleanfun/threading](https://github.com/goodcleanfun/threading) - cross-platform C11 threads.h implementation that works on Linux, Mac, and Windows, plus a cross-platform read-write lock
- - [goodcleanfun/spinlock](https://github.com/goodcleanfun/spinlock) - simple spinlock implementation using C11 atomic_flag test-and-set
+ - [goodcleanfun/spinlock](https://github.com/goodcleanfun/spinlock) - simple test-and-test-and-set (TTAS) spinlock implementation using C11 atomics
  - [goodcleanfun/seqlock](https://github.com/goodcleanfun/seqlock) - a cross-platform sequence lock, an efficient reader-writer synchronization mechanism for updating shared data (but not pointer-based structures) where reads vastly outnumber writes while also avoiding writer starvation.
 
 ## Serialization
