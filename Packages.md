@@ -334,6 +334,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/threading](https://github.com/goodcleanfun/threading) - cross-platform C11 threads.h implementation that works on Linux, Mac, and Windows, plus a cross-platform read-write lock
  - [goodcleanfun/spinlock](https://github.com/goodcleanfun/spinlock) - simple test-and-test-and-set (TTAS) spinlock implementation using C11 atomics
  - [goodcleanfun/seqlock](https://github.com/goodcleanfun/seqlock) - a cross-platform sequence lock, an efficient reader-writer synchronization mechanism for updating shared data (but not pointer-based structures) where reads vastly outnumber writes while also avoiding writer starvation.
+ - [goodcleanfun/random_backoff](https://github.com/goodcleanfun/random_backoff) Exponential backoff strategy with thread-local randomization to avoid contention. Can be used as part of any lock implementation or multi-threaded program.
 
 ## Serialization
  - [willemt/heapless-bencode](https://github.com/willemt/heapless-bencode) - Bencode reader that doesn't use the heap
