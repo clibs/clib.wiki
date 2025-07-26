@@ -335,6 +335,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/spinlock](https://github.com/goodcleanfun/spinlock) - simple test-and-test-and-set (TTAS) spinlock implementation using C11 atomics
  - [goodcleanfun/seqlock](https://github.com/goodcleanfun/seqlock) - a cross-platform sequence lock, an efficient reader-writer synchronization mechanism for updating shared data (but not pointer-based structures) where reads vastly outnumber writes while also avoiding writer starvation.
  - [goodcleanfun/random_backoff](https://github.com/goodcleanfun/random_backoff) Exponential backoff strategy with thread-local randomization to avoid contention. Can be used as part of any lock implementation or multi-threaded program.
+ - [goodcleanfun/mcs_spinlock](https://github.com/goodcleanfun/mcs_spinlock) a Mellor-Crummey Scott queued spinlock which requires threads to spin only on their local node, better suited to NUMA architectures.
+
 
 ## Serialization
  - [willemt/heapless-bencode](https://github.com/willemt/heapless-bencode) - Bencode reader that doesn't use the heap
