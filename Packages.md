@@ -178,7 +178,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/btree](https://github.com/goodcleanfun/btree) - efficient B+-tree implementation using memory pool
  - [goodcleanfun/weight_balanced_tree](https://github.com/goodcleanfun/weight_balanced_tree) - Weight-balanced tree using a memory pool
  - [goodcleanfun/red_black_tree](https://github.com/goodcleanfun/red_black_tree) - Red-black tree using a memory pool
- - [goodcleanfun/skip_list](https://github.com/goodcleanfun/skip_list) - Randomized skip-list using memory pool, PCG for random number generation, and the bit counting trick to reduce calls to rand to once per insert vs. once per level inserted. Includes a thread-safe mode. Mostly lock-free except for the lock held on the memory pool when allocating a new block of nodes.
+ - [goodcleanfun/skip_list](https://github.com/goodcleanfun/skip_list) - Skip list, randomized with an expected O(log n) for search/insert/delete. Uses memory pool for nodes and O(1) level generation from [Skip Lists Done Right](https://ticki.github.io/blog/skip-lists-done-right/) to reduce random coin flips. Includes a lock-free (except for the lock held on the memory pool when allocating a new block of nodes) concurrent version.
  - [goodcleanfun/splay_tree](https://github.com/goodcleanfun/splay_tree) - Splay tree, an adaptive binary search tree with query time proportional to the entropy of access patterns, using a memory pool
  - [goodcleanfun/matrix](https://github.com/goodcleanfun/matrix) - Generic dense matrix operations including BLAS
  - [goodcleanfun/sparse_matrix](https://github.com/goodcleanfun/sparse_matrix) - Sparse matrix operations including efficient sparse matrix-matrix multiply
