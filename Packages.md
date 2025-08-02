@@ -333,9 +333,10 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [aperezdc/autocleanup](https://github.com/aperezdc/autocleanup) - Utility macros for typesafe RAII-style scoped cleanups for variables.
  - [goodcleanfun/threading](https://github.com/goodcleanfun/threading) - cross-platform C11 threads.h implementation that works on Linux, Mac, and Windows, plus a cross-platform read-write lock
  - [goodcleanfun/spinlock](https://github.com/goodcleanfun/spinlock) - simple test-and-test-and-set (TTAS) spinlock implementation using C11 atomics
- - [goodcleanfun/seqlock](https://github.com/goodcleanfun/seqlock) - a cross-platform sequence lock, an efficient reader-writer synchronization mechanism for updating shared data (but not pointer-based structures) where reads vastly outnumber writes while also avoiding writer starvation.
+ - [goodcleanfun/seqlock](https://github.com/goodcleanfun/seqlock) - a cross-platform sequence lock using C11 atomics, an efficient reader-writer synchronization mechanism for updating shared data (but not pointer-based structures) where reads vastly outnumber writes while also avoiding writer starvation.
  - [goodcleanfun/random_backoff](https://github.com/goodcleanfun/random_backoff) Exponential backoff strategy with thread-local randomization to avoid contention. Can be used as part of any lock implementation or multi-threaded program.
- - [goodcleanfun/mcs_spinlock](https://github.com/goodcleanfun/mcs_spinlock) a Mellor-Crummey Scott queued spinlock which requires threads to spin only on their local node, better suited to NUMA architectures.
+ - [goodcleanfun/mcs_spinlock](https://github.com/goodcleanfun/mcs_spinlock) a Mellor-Crummey Scott queued spinlock using C11 atomics, which requires threads to spin only on their local node, better suited to NUMA architectures.
+ - [goodcleanfun/ticket_spinlock](https://github.com/goodcleanfun/ticket_spinlock) a ticket lock for fair FIFO locking using C11 atomics where each lock acquisition is assigned a unique ticket number from an atomic counter and requests are served in order of their ticket, with each unlock incrementing the serving counter so that the next ticket can proceed.
 
 
 ## Serialization
