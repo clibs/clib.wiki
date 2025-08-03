@@ -337,7 +337,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/random_backoff](https://github.com/goodcleanfun/random_backoff) Exponential backoff strategy with thread-local randomization to avoid contention. Can be used as part of any lock implementation or multi-threaded program.
  - [goodcleanfun/mcs_spinlock](https://github.com/goodcleanfun/mcs_spinlock) a Mellor-Crummey Scott queued spinlock using C11 atomics, which requires threads to spin only on their local node, better suited to NUMA architectures.
  - [goodcleanfun/ticket_spinlock](https://github.com/goodcleanfun/ticket_spinlock) a ticket lock for fair FIFO locking using C11 atomics where each lock acquisition is assigned a unique ticket number from an atomic counter and requests are served in order of their ticket, with each unlock incrementing the serving counter so that the next ticket can proceed.
-
+ - [goodcleanfun/rw_ticket_spinlock](https://github.com/goodcleanfun/rw_ticket_spinlock) small (50x smaller than pthread_rwlock_t), fair, reader-writer ticket-based spinlock which allows many readers to acquire the lock at the same time while allowing only one writer at at time and serves requests in FIFO order to prevent starvation of writers and readers.
 
 ## Serialization
  - [willemt/heapless-bencode](https://github.com/willemt/heapless-bencode) - Bencode reader that doesn't use the heap
