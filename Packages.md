@@ -172,13 +172,13 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/array](https://github.com/goodcleanfun/array) - Generic, dynamic arrays
  - [goodcleanfun/heap](https://github.com/goodcleanfun/heap) - Generic min/max heap based on a dynamic array
  - [goodcleanfun/circular_buffer](https://github.com/goodcleanfun/circular_buffer) - Generic, growable circular buffer implementation for deques
- - [goodcleanfun/memory_pool](https://github.com/goodcleanfun/memory_pool) - Generic, growable memory pool of fixed-sized objects (tree nodes, etc.). Includes thread-safe implementation using atomics and a single mutex held once per block allocation (almost lock-free).
+ - [goodcleanfun/memory_pool](https://github.com/goodcleanfun/memory_pool) - Generic, growable memory pool of fixed-sized objects (tree nodes, etc.). Includes thread-safe, lock-free implementation using C11 atomics and a single test-and-test-and-set spinlock (using trylock) once per block allocation.
  - [goodcleanfun/binary_tree](https://github.com/goodcleanfun/binary_tree) - General functions for making various kinds of binary trees
  - [goodcleanfun/avl_tree](https://github.com/goodcleanfun/avl_tree) - AVL tree using a memory pool
  - [goodcleanfun/btree](https://github.com/goodcleanfun/btree) - efficient B+-tree implementation using memory pool
  - [goodcleanfun/weight_balanced_tree](https://github.com/goodcleanfun/weight_balanced_tree) - Weight-balanced tree using a memory pool
  - [goodcleanfun/red_black_tree](https://github.com/goodcleanfun/red_black_tree) - Red-black tree using a memory pool
- - [goodcleanfun/skip_list](https://github.com/goodcleanfun/skip_list) - Skip list, randomized with an expected O(log n) for search/insert/delete. Uses memory pool for nodes and O(1) level generation from [Skip Lists Done Right](https://ticki.github.io/blog/skip-lists-done-right/) to reduce random coin flips. Includes a lock-free (except for the lock held on the memory pool when allocating a new block of nodes) concurrent version.
+ - [goodcleanfun/skip_list](https://github.com/goodcleanfun/skip_list) - Skip list, randomized with an expected O(log n) for search/insert/delete. Uses memory pool for nodes and O(1) level generation from [Skip Lists Done Right](https://ticki.github.io/blog/skip-lists-done-right/) to reduce random coin flips. Includes a lock-free concurrent version.
  - [goodcleanfun/splay_tree](https://github.com/goodcleanfun/splay_tree) - Splay tree, an adaptive binary search tree with query time proportional to the entropy of access patterns, using a memory pool
  - [goodcleanfun/matrix](https://github.com/goodcleanfun/matrix) - Generic dense matrix operations including BLAS
  - [goodcleanfun/sparse_matrix](https://github.com/goodcleanfun/sparse_matrix) - Sparse matrix stored in CSR/CSC format, including efficient sparse matrix-matrix multiply
@@ -186,7 +186,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/weighted_sum_interval_tree](https://github.com/goodcleanfun/weighted_sum_interval_tree) - A dynamic, generic interval tree which keeps track of a set of intervals and evaluates the sum of all intervals containing a query point.
  - [goodcleanfun/max_interval_tree](https://github.com/goodcleanfun/max_interval_tree) - Max-interval tree finds for a set of weighted intervals and a given query key, the max weight for the interval containing that key as well as maintaining a constant-time global maximum.
  - [mofosyne/cbuff.h](https://github.com/mofosyne/cbuff.h) - Malloc free, minimum overhead implementation of a circular buffer. Static inlined handlers for speed and ease of usage in various projects. Both index and pointer approach is provided.
- - [goodcleanfun/stack](https://github.com/goodcleanfun/stack) - Generic stack using a singly linked list with a memory pool for nodes. Includes thread-safe mode using atomics/compare-and-swap. Mostly lock-free except for the lock held on the memory pool when allocating a new block of nodes.
+ - [goodcleanfun/stack](https://github.com/goodcleanfun/stack) - Generic lock-free stack using a singly linked list with a memory pool for nodes. Includes thread-safe mode using atomics/compare-and-swap.
  - [goodcleanfun/khash](https://github.com/goodcleanfun/khash) - clib pointer to efficient hashtable implementation in [klib](https://github.com/attractivechaos/klib)
  - [goodcleanfun/set](https://github.com/goodcleanfun/set) - Generic set container with intersection/union/difference, etc. built on khash
  - [goodcleanfun/dict](https://github.com/goodcleanfun/dict) - Generic dictionary built on khash
