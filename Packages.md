@@ -190,7 +190,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/khash](https://github.com/goodcleanfun/khash) - clib pointer to efficient hashtable implementation in [klib](https://github.com/attractivechaos/klib)
  - [goodcleanfun/set](https://github.com/goodcleanfun/set) - Generic set container with intersection/union/difference, etc. built on khash
  - [goodcleanfun/dict](https://github.com/goodcleanfun/dict) - Generic dictionary built on khash
- 
+ - [goodcleanfun/concurrent_array](https://github.com/goodcleanfun/concurrent_array) - concurrent/thread-safe, generic, dynamic (push-only), contiguous array using a read-write spinlock and C11 atomics to ensure unique indices for each push or extend.
+
 
 ## Parsing
 
