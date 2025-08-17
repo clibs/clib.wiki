@@ -119,6 +119,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 - [goodcleanfun/aligned](https://github.com/goodcleanfun/aligned) cross-platform aligned malloc/free and an aligned realloc implementation for dynamic structures
 - [goodcleanfun/pointer_tag](https://github.com/goodcleanfun/pointer_tag) utilities for pointer tagging/untagging using the least significant bits
 - [goodcleanfun/cpu_relax](https://github.com/goodcleanfun/cpu_relax) cross-platform intrinsics/inline Assembly for a hardware pause/NOP, used to minimize busy waiting in spinlocks and other lock-free contexts
+- [goodcleanfun/really_inline](https://github.com/goodcleanfun/really_inline) cross-platform force inline
 
 ## Data structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
