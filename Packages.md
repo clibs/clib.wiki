@@ -192,7 +192,8 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/set](https://github.com/goodcleanfun/set) - Generic set container with intersection/union/difference, etc. built on khash
  - [goodcleanfun/dict](https://github.com/goodcleanfun/dict) - Generic dictionary built on khash
  - [goodcleanfun/concurrent_array](https://github.com/goodcleanfun/concurrent_array) - concurrent/thread-safe, generic, dynamic (push-only), contiguous array using a read-write spinlock and C11 atomics to ensure unique indices for each push or extend.
-
+ - [goodcleanfun/num_array](https://github.com/goodcleanfun/num_array) - numeric arrays for standard types using vectorized SIMD and OpenMP operations if available.
+ - [goodcleanfun/index_array](https://github.com/goodcleanfun/index_array) - aligned arrays for indexing, with a subset of vectorized array operations relevant for indexes (unsigned integers only).
 
 ## Parsing
 
