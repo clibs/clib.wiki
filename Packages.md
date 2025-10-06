@@ -194,6 +194,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/concurrent_array](https://github.com/goodcleanfun/concurrent_array) - concurrent/thread-safe, generic, dynamic (push-only), contiguous array using a read-write spinlock and C11 atomics to ensure unique indices for each push or extend.
  - [goodcleanfun/num_array](https://github.com/goodcleanfun/num_array) - numeric arrays for standard types using vectorized SIMD operations and OpenMP if available.
  - [goodcleanfun/index_array](https://github.com/goodcleanfun/index_array) - aligned arrays for indexing, with a subset of vectorized SIMD array operations/OpenMP if available, but only those relevant for indexes (unsigned integers).
+ - [goodcleanfun/trie](https://github.com/goodcleanfun/trie) - double-array trie for compactly storing large dictionaries. Stores all non-branching tails in a single contiguous character array, separated by NUL-bytes, allowing for simple serialization.
 
 ## Parsing
 
