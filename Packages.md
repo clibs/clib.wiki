@@ -196,6 +196,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/index_array](https://github.com/goodcleanfun/index_array) - aligned arrays for indexing, with a subset of vectorized SIMD array operations/OpenMP if available, but only those relevant for indexes (unsigned integers).
  - [goodcleanfun/trie](https://github.com/goodcleanfun/trie) - double-array trie for compactly storing large dictionaries. Stores all non-branching tails in a single contiguous character array, separated by NUL-bytes, allowing for simple serialization.
  - [goodcleanfun/union_find](https://github.com/goodcleanfun/union_find) - the union-find structure with O(1) inserts and O(log n/log log n) same_set and join operations.
+ - [goodcleanfun/lca_tree](https://github.com/goodcleanfun/lca_tree) - a rooted tree for finding lowest common ancestor (LCA) with exponential pointers up allowing for binary searching of levels.
 
 ## Parsing
 
