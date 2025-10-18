@@ -198,6 +198,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/union_find](https://github.com/goodcleanfun/union_find) - the union-find structure with O(1) inserts and O(log n/log log n) same_set and join operations.
  - [goodcleanfun/lca_tree](https://github.com/goodcleanfun/lca_tree) - a rooted tree for finding lowest common ancestor (LCA) with exponential pointers up allowing for binary searching of levels.
  - [goodcleanfun/minqueue](https://github.com/goodcleanfun/minqueue) - a double queue which maintains the minimum element in amortized O(1) under enqueues and dequeues.
+ - [goodcleanfun/packed_memory_array](https://github.com/goodcleanfun/packed_memory_array) - A packed memory array for maintaining a sorted contiguous array in $$O(n)$$ space under inserts and deletions, while maintaining a constant number of gaps (unused spaces containing a sentinel value) and requiring $$O(log(n)^2)$$ moves per `insert`/`delete` and allowing $$O(log(n))$$ `find` using a modified binary search.
 
 ## Parsing
 
