@@ -124,7 +124,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
 
 
 
-## Data structure
+## Data Structure
  - [jmi2k/disjoint.h](https://github.com/jmi2k/disjoint.h) - disjoint types (aka sum types)
  - [yrmt/ArrayList](https://github.com/yrmt/ArrayList) - doubly linked list based on BSD TAILQ
  - [clibs/hash](https://github.com/clibs/hash) - hash library built on zhash
@@ -205,6 +205,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [goodcleanfun/graph](https://github.com/goodcleanfun/graph) - Dynamic graph representation using per-node dynamic contiguous arrays of edges, efficiently indexable by vertex. Roughly the same memory as CSR sparse matrices but with $$O(1)$$ edge insertion.
  - [goodcleanfun/charpool](https://github.com/goodcleanfun/charpool) - a cache-friendly memory pool for strings, using adaptive free-lists.
  - [goodcleanfun/concurrent_charpool](https://github.com/goodcleanfun/concurrent_charpool) - concurrent, lock-free, cache-friendly memory pool for strings, using adaptive free-lists.
+ - [SIDDYISBACK/Stratum](https://github.com/SIDDYISBACK/Stratum) - A cache-aligned string arena utilizing CTZ bitmasks to eliminate strlen() and heap fragmentation.
 
 ## Parsing
 
