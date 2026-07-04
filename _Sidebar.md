@@ -16,6 +16,7 @@
 - [Data structure](https://github.com/clibs/clib/wiki/Packages#data-structure)
 - [Parsing](https://github.com/clibs/clib/wiki/Packages#parsing)
 - [Encoding/Decoding](https://github.com/clibs/clib/wiki/Packages#encodingdecoding)
+- [Subprocess](https://github.com/clibs/clib/wiki/Packages#subprocess)
 - [Filesystem](https://github.com/clibs/clib/wiki/Packages#filesystem)
 - [Hashing](https://github.com/clibs/clib/wiki/Packages#hashing)
 - [Encryption](https://github.com/clibs/clib/wiki/Packages#encryption)
