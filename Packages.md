@@ -258,6 +258,9 @@ List of available packages. This page is mined to populate `clib-search(1)`.
   - [goodcleanfun/byte_struct](https://github.com/goodcleanfun/byte_struct) - a dynamic struct format (similar to Python's struct.pack/struct.unpack but with arrays and lexicographic sorting) useful for compound keys in trees/tries, prefix compression.
  - [mofosyne/char-utils.h](https://github.com/mofosyne/char-utils.h) - small C utility library macros and functions for char handling. e.g. conversion or checks for hex, digits and ascii values. Such as hex char to int and int to hex char.
 
+## Subprocess
+ - [Neko-Box-Coder/System2](https://github.com/Neko-Box-Coder/System2) - Ability to call shell commands and subprocess just like the system function in C, with ability to query input/output asynchronously and other features 
+
 ## Filesystem
  - [jwerle/fs.c](https://github.com/jwerle/fs.c) - File system API much like Node's fs module
  - [stephenmathieson/mkdirp.c](https://github.com/stephenmathieson/mkdirp.c) - mkdir -p
