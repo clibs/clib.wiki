@@ -287,6 +287,7 @@ List of available packages. This page is mined to populate `clib-search(1)`.
  - [zackehh/siphash-c](https://github.com/zackehh/siphash-c) - SipHash hash algorithm
  - [catb0t/fnv-hash](https://github.com/catb0t/fnv-hash) - Fowler/Noll/Vo non-cryptographic hash algorithms
  - [exbotanical/libhash](https://github.com/exbotanical/libhash) - A simple open-addressed, double-hashed hash table.
+ - [goodcleanfun/rapidhash](https://github.com/goodcleanfun/rapidhash) - rapidhash algorithm for non-cryptographic, high quality, platform-independent hashing (among the fastest for small keys)
 
 ## Encryption
  - [veqtrus/vial_aes](https://github.com/veqtrus/vial_aes) - AES block cipher with ECB, CBC, CTR, EAX encryption/ decryption and CMAC authentication
